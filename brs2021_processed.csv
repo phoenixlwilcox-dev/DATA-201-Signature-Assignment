@@ -1,0 +1,1249 @@
+,respondent_id,religious,religious_service_attendance,spiritual,self_health,health_limit,exercise_days,sleep_trouble,rested,age,weight,race,gender,marital,education,income,region,sleep_trouble_rev,age_band,good_health,exercises_3plus,rel_group
+0,4334832264,4.0,2.0,3.0,4.0,0.0,0.0,3.0,3.0,40.0,0.614124004,Hispanic,Male,Separated,,,Northeast,2.0,18-44,1.0,0.0,Religious
+1,4334832278,4.0,7.0,3.0,3.0,0.0,0.0,1.0,,39.0,0.482571355,Hispanic,Female,Married,,,Northeast,4.0,18-44,0.0,0.0,Religious
+2,4334832283,3.0,6.0,2.0,2.0,1.0,0.0,4.0,3.0,46.0,2.058493967,Hispanic,Female,Single,HS or less,1.0,Northeast,1.0,45-64,0.0,0.0,Religious
+3,4334832291,,2.0,,4.0,1.0,0.0,4.0,3.0,68.0,0.267753466,White,Male,Single,Bachelors,5.0,Northeast,1.0,65+,1.0,0.0,
+4,4334832298,2.0,2.0,3.0,4.0,0.0,4.0,3.0,3.0,22.0,1.10908091,Hispanic,Male,Single,Bachelors,6.0,South,2.0,18-44,1.0,1.0,Religious
+5,4334832301,3.0,1.0,4.0,2.0,0.0,4.0,3.0,2.0,32.0,2.412281463,Hispanic,Male,Married,Some college/trade/associate,3.0,South,2.0,18-44,0.0,1.0,Religious
+6,4334832316,3.0,0.0,2.0,2.0,1.0,0.0,2.0,4.0,72.0,0.267753466,Hispanic,Female,Married,Bachelors,2.0,South,3.0,65+,0.0,0.0,Religious
+7,4334832317,2.0,0.0,3.0,4.0,0.0,2.0,2.0,4.0,32.0,1.571389343,Hispanic,Male,Separated,Some college/trade/associate,5.0,South,3.0,18-44,1.0,0.0,Religious
+8,4334832326,1.0,0.0,1.0,4.0,0.0,6.0,3.0,2.0,32.0,0.871502618,Hispanic,Female,Single,Bachelors,5.0,South,2.0,18-44,1.0,1.0,Neither
+9,4334832339,3.0,4.0,3.0,4.0,0.0,2.0,2.0,4.0,62.0,0.278483567,Hispanic,Female,Married,Postgraduate,5.0,South,3.0,45-64,1.0,0.0,Religious
+10,4334832375,3.0,5.0,3.0,3.0,0.0,3.0,2.0,3.0,26.0,3.288196854,Hispanic,Female,Single,HS or less,1.0,Midwest,3.0,18-44,0.0,1.0,Religious
+11,4334832382,3.0,3.0,3.0,2.0,,0.0,4.0,4.0,52.0,1.629724944,Hispanic,Female,Married,HS or less,5.0,Midwest,1.0,45-64,0.0,0.0,Religious
+12,4334832391,2.0,2.0,3.0,2.0,0.0,0.0,3.0,3.0,46.0,0.769023071,Hispanic,Male,Divorced,Some college/trade/associate,3.0,South,2.0,45-64,0.0,0.0,Religious
+13,4334832468,3.0,0.0,3.0,3.0,0.0,2.0,1.0,3.0,49.0,0.759343764,Hispanic,Male,Married,Some college/trade/associate,4.0,South,4.0,45-64,0.0,0.0,Religious
+14,4334832476,2.0,2.0,2.0,2.0,1.0,0.0,4.0,4.0,43.0,2.425059894,Hispanic,Female,Married,HS or less,1.0,South,1.0,18-44,0.0,0.0,Religious
+15,4334832478,3.0,5.0,4.0,4.0,0.0,4.0,4.0,3.0,51.0,0.604289203,Hispanic,Female,Divorced,Some college/trade/associate,3.0,South,1.0,45-64,1.0,1.0,Religious
+16,4334832506,4.0,6.0,4.0,4.0,0.0,3.0,3.0,4.0,47.0,0.445942113,Other,Female,Married,Some college/trade/associate,5.0,South,2.0,45-64,1.0,1.0,Religious
+17,4334832515,,0.0,,3.0,0.0,,1.0,4.0,66.0,0.362575817,Hispanic,Male,Divorced,Some college/trade/associate,2.0,South,4.0,65+,0.0,,
+18,4334832540,3.0,0.0,3.0,1.0,1.0,0.0,4.0,2.0,63.0,0.349939663,Hispanic,Male,Married,Bachelors,4.0,South,1.0,45-64,0.0,0.0,Religious
+19,4334832545,2.0,6.0,1.0,3.0,0.0,0.0,1.0,4.0,50.0,0.604289203,Hispanic,Female,Married,Some college/trade/associate,3.0,South,4.0,45-64,0.0,0.0,Religious
+20,4334832550,3.0,3.0,3.0,2.0,1.0,1.0,4.0,3.0,48.0,0.604289203,Hispanic,Female,Married,Some college/trade/associate,4.0,South,1.0,45-64,0.0,0.0,Religious
+21,4334832599,4.0,5.0,4.0,4.0,0.0,6.0,2.0,4.0,49.0,0.542773699,Hispanic,Male,Married,Bachelors,3.0,South,3.0,45-64,1.0,1.0,Religious
+22,4334832615,3.0,2.0,3.0,2.0,0.0,0.0,4.0,3.0,27.0,0.881524765,Hispanic,Female,Married,Bachelors,3.0,West,1.0,18-44,0.0,0.0,Religious
+23,4334832686,3.0,0.0,3.0,4.0,0.0,3.0,1.0,1.0,29.0,4.341378503,Hispanic,Female,Married,HS or less,1.0,West,4.0,18-44,1.0,1.0,Religious
+24,4334832698,2.0,0.0,2.0,4.0,1.0,0.0,2.0,2.0,51.0,1.587880472,White,Female,Separated,HS or less,3.0,West,3.0,45-64,1.0,0.0,Religious
+25,4334832756,4.0,6.0,4.0,4.0,0.0,1.0,1.0,4.0,80.0,0.267753466,Black,Female,Widowed,Bachelors,3.0,West,4.0,65+,1.0,0.0,Religious
+26,4334832771,2.0,0.0,2.0,2.0,1.0,0.0,3.0,2.0,82.0,0.267753466,Hispanic,Male,Widowed,Bachelors,3.0,West,2.0,65+,0.0,0.0,Religious
+27,4334832815,3.0,1.0,2.0,3.0,0.0,3.0,1.0,4.0,55.0,1.765440408,Hispanic,Male,Married,HS or less,5.0,West,4.0,45-64,0.0,1.0,Religious
+28,4334832827,2.0,5.0,2.0,4.0,0.0,1.0,3.0,4.0,57.0,0.507902678,Hispanic,Male,Married,Some college/trade/associate,6.0,West,2.0,45-64,1.0,0.0,Religious
+29,4334832914,3.0,3.0,4.0,1.0,0.0,0.0,4.0,3.0,34.0,1.48996013,Hispanic,Male,Single,Some college/trade/associate,,Northeast,1.0,18-44,0.0,0.0,Religious
+30,4334832916,3.0,0.0,3.0,1.0,1.0,7.0,3.0,2.0,59.0,1.654924116,Hispanic,Male,Single,HS or less,2.0,Northeast,2.0,45-64,0.0,1.0,Religious
+31,4334832927,1.0,0.0,,4.0,0.0,2.0,3.0,3.0,55.0,0.515856761,Hispanic,Male,Divorced,Bachelors,4.0,Northeast,2.0,45-64,1.0,0.0,
+32,4334832955,2.0,6.0,3.0,4.0,1.0,1.0,4.0,3.0,57.0,0.374120056,Hispanic,Female,Divorced,Some college/trade/associate,2.0,Northeast,1.0,45-64,1.0,0.0,Religious
+33,4334832976,1.0,0.0,1.0,4.0,0.0,4.0,3.0,3.0,66.0,0.355269899,Hispanic,Male,Married,Some college/trade/associate,3.0,South,2.0,65+,1.0,1.0,Neither
+34,4334832978,3.0,0.0,3.0,4.0,0.0,3.0,2.0,4.0,67.0,0.970367938,Hispanic,Female,Widowed,HS or less,7.0,South,3.0,65+,1.0,1.0,Religious
+35,4334832985,4.0,1.0,,3.0,0.0,0.0,3.0,2.0,82.0,0.267753466,Hispanic,Female,Widowed,Postgraduate,3.0,South,2.0,65+,0.0,0.0,Religious
+36,4334832992,4.0,0.0,4.0,4.0,1.0,2.0,4.0,4.0,68.0,0.428556469,Hispanic,Female,Married,Some college/trade/associate,2.0,South,1.0,65+,1.0,0.0,Religious
+37,4334832997,4.0,6.0,4.0,5.0,0.0,7.0,4.0,1.0,55.0,0.269437608,Hispanic,Female,Divorced,Postgraduate,7.0,South,1.0,45-64,1.0,1.0,Religious
+38,4334833000,4.0,6.0,4.0,3.0,1.0,0.0,3.0,3.0,85.0,0.355269899,Hispanic,Male,Married,Some college/trade/associate,3.0,South,2.0,65+,0.0,0.0,Religious
+39,4334833008,1.0,2.0,4.0,4.0,0.0,2.0,3.0,4.0,50.0,0.38753514,Other,Male,Married,Bachelors,4.0,South,2.0,45-64,1.0,0.0,Spiritual
+40,4334833017,3.0,0.0,3.0,3.0,0.0,2.0,1.0,3.0,,0.85901962,Hispanic,Male,Married,Some college/trade/associate,5.0,South,4.0,,0.0,0.0,Religious
+41,4334833025,2.0,2.0,2.0,2.0,1.0,3.0,3.0,4.0,63.0,0.37694488,Hispanic,Female,Divorced,Some college/trade/associate,1.0,South,2.0,45-64,0.0,1.0,Religious
+42,4334833029,1.0,0.0,1.0,2.0,1.0,1.0,4.0,3.0,56.0,0.381749773,Hispanic,Female,Divorced,Some college/trade/associate,2.0,South,1.0,45-64,0.0,0.0,Neither
+43,4334833045,3.0,5.0,2.0,5.0,0.0,2.0,3.0,3.0,45.0,1.576786718,Hispanic,Female,Married,HS or less,6.0,Midwest,2.0,45-64,1.0,0.0,Religious
+44,4334833055,3.0,3.0,4.0,3.0,0.0,0.0,3.0,3.0,56.0,0.381749773,Hispanic,Female,Married,Some college/trade/associate,6.0,South,2.0,45-64,0.0,0.0,Religious
+45,4334833073,3.0,6.0,3.0,2.0,1.0,5.0,3.0,3.0,73.0,0.545384246,Hispanic,Male,Married,Some college/trade/associate,4.0,South,2.0,65+,0.0,1.0,Religious
+46,4334833078,2.0,1.0,2.0,3.0,0.0,0.0,3.0,3.0,66.0,0.970367938,Hispanic,Female,Widowed,HS or less,5.0,South,2.0,65+,0.0,0.0,Religious
+47,4334833079,3.0,6.0,3.0,3.0,0.0,3.0,4.0,1.0,50.0,0.744042955,Hispanic,Male,Domestic Partnership,Some college/trade/associate,6.0,South,1.0,45-64,0.0,1.0,Religious
+48,4334833085,3.0,0.0,,,1.0,1.0,4.0,4.0,60.0,1.326940187,Hispanic,Female,Divorced,HS or less,2.0,South,1.0,45-64,,0.0,Religious
+49,4334833109,3.0,2.0,4.0,4.0,0.0,2.0,2.0,,63.0,0.269437608,Hispanic,Female,Divorced,Bachelors,6.0,South,3.0,45-64,1.0,0.0,Religious
+50,4334833114,3.0,6.0,3.0,3.0,0.0,0.0,4.0,1.0,57.0,1.326940187,Hispanic,Female,Married,HS or less,4.0,South,1.0,45-64,0.0,0.0,Religious
+51,4334833118,4.0,6.0,4.0,3.0,1.0,0.0,3.0,3.0,76.0,0.970367938,Hispanic,Female,Divorced,HS or less,1.0,South,2.0,65+,0.0,0.0,Religious
+52,4334833119,2.0,5.0,2.0,5.0,0.0,5.0,3.0,4.0,50.0,0.412650999,Hispanic,Female,Married,Postgraduate,3.0,South,2.0,45-64,1.0,1.0,Religious
+53,4334833129,1.0,7.0,4.0,5.0,0.0,4.0,2.0,3.0,48.0,0.744042955,Hispanic,Male,Married,Some college/trade/associate,5.0,South,3.0,45-64,1.0,1.0,Spiritual
+54,4334833131,2.0,0.0,3.0,3.0,0.0,1.0,3.0,2.0,70.0,1.234897674,Hispanic,Male,Domestic Partnership,HS or less,2.0,South,2.0,65+,0.0,0.0,Religious
+55,4334833132,1.0,0.0,1.0,2.0,0.0,0.0,2.0,2.0,29.0,0.843193667,Hispanic,Female,Single,Bachelors,3.0,South,3.0,18-44,0.0,0.0,Neither
+56,4334833133,1.0,1.0,4.0,3.0,1.0,2.0,3.0,3.0,78.0,0.267753466,White,Female,Married,Bachelors,5.0,South,2.0,65+,0.0,0.0,Spiritual
+57,4334833134,3.0,6.0,3.0,3.0,0.0,0.0,3.0,3.0,45.0,0.412650999,Hispanic,Female,Married,Bachelors,5.0,South,2.0,45-64,0.0,0.0,Religious
+58,4334833143,4.0,6.0,4.0,3.0,1.0,2.0,3.0,3.0,72.0,0.267753466,Hispanic,Male,Married,Bachelors,5.0,South,2.0,65+,0.0,0.0,Religious
+59,4334833150,3.0,6.0,3.0,3.0,0.0,0.0,1.0,4.0,75.0,0.279166871,Hispanic,Female,Married,Some college/trade/associate,5.0,South,4.0,65+,0.0,0.0,Religious
+60,4334833156,4.0,6.0,4.0,3.0,0.0,4.0,3.0,3.0,69.0,0.267753466,Hispanic,Female,Widowed,Bachelors,3.0,South,2.0,65+,0.0,1.0,Religious
+61,4334833164,2.0,0.0,1.0,4.0,0.0,5.0,2.0,4.0,39.0,0.675007424,Hispanic,Female,Married,Some college/trade/associate,4.0,South,3.0,18-44,1.0,1.0,Religious
+62,4334833172,,6.0,,3.0,1.0,0.0,3.0,4.0,78.0,0.267753466,White,Male,Married,Bachelors,6.0,South,2.0,65+,0.0,0.0,
+63,4334833175,3.0,6.0,4.0,4.0,0.0,5.0,3.0,4.0,60.0,0.269437608,Hispanic,Female,Married,Bachelors,5.0,South,2.0,45-64,1.0,1.0,Religious
+64,4334833181,3.0,6.0,3.0,4.0,0.0,5.0,3.0,4.0,57.0,0.381749773,Hispanic,Female,Single,Some college/trade/associate,4.0,South,2.0,45-64,1.0,1.0,Religious
+65,4334833202,3.0,3.0,3.0,4.0,0.0,0.0,1.0,3.0,69.0,0.970367938,Hispanic,Female,Married,HS or less,3.0,South,4.0,65+,1.0,0.0,Religious
+66,4334833231,3.0,6.0,3.0,2.0,1.0,0.0,2.0,4.0,76.0,0.267753466,Hispanic,Female,Divorced,Bachelors,4.0,West,3.0,65+,0.0,0.0,Religious
+67,4334833233,2.0,0.0,4.0,4.0,0.0,2.0,2.0,3.0,32.0,0.903125953,White,Female,Single,Some college/trade/associate,4.0,West,3.0,18-44,1.0,0.0,Religious
+68,4334833237,3.0,0.0,4.0,3.0,1.0,2.0,3.0,3.0,71.0,0.278823107,Hispanic,Female,Widowed,Some college/trade/associate,3.0,West,2.0,65+,0.0,0.0,Religious
+69,4334833240,1.0,0.0,3.0,3.0,1.0,1.0,4.0,3.0,30.0,1.19319876,Hispanic,Female,Married,Some college/trade/associate,5.0,West,1.0,18-44,0.0,0.0,Spiritual
+70,4334833244,3.0,6.0,3.0,3.0,0.0,5.0,3.0,3.0,56.0,1.342199797,Hispanic,Female,Married,HS or less,6.0,West,2.0,45-64,0.0,1.0,Religious
+71,4334833258,3.0,5.0,3.0,1.0,1.0,1.0,3.0,3.0,60.0,0.346831528,Hispanic,Male,Divorced,Postgraduate,4.0,West,2.0,45-64,0.0,0.0,Religious
+72,4334833259,1.0,0.0,2.0,4.0,0.0,4.0,1.0,3.0,43.0,0.739772143,Hispanic,Female,Married,Postgraduate,5.0,West,4.0,18-44,1.0,1.0,Spiritual
+73,4334833282,3.0,7.0,3.0,2.0,1.0,1.0,4.0,3.0,65.0,0.267753466,Hispanic,Male,Married,Bachelors,7.0,West,1.0,65+,0.0,0.0,Religious
+74,4334833304,2.0,1.0,3.0,4.0,1.0,1.0,3.0,2.0,56.0,0.386139837,Hispanic,Female,Married,Some college/trade/associate,6.0,West,2.0,45-64,1.0,0.0,Religious
+75,4334833346,3.0,,3.0,4.0,0.0,4.0,3.0,3.0,64.0,0.386139837,Hispanic,Female,Married,Some college/trade/associate,6.0,West,2.0,45-64,1.0,1.0,Religious
+76,4334833349,3.0,3.0,3.0,4.0,0.0,2.0,1.0,3.0,44.0,3.020240069,Hispanic,Male,Married,HS or less,7.0,West,4.0,18-44,1.0,0.0,Religious
+77,4334833371,3.0,2.0,3.0,4.0,0.0,1.0,3.0,4.0,67.0,0.267753466,White,Female,Married,Some college/trade/associate,4.0,West,2.0,65+,1.0,0.0,Religious
+78,4334833378,2.0,1.0,2.0,1.0,0.0,2.0,3.0,4.0,28.0,1.666218176,Hispanic,Male,Single,Bachelors,2.0,West,2.0,18-44,0.0,0.0,Religious
+79,4334833384,3.0,6.0,4.0,4.0,1.0,0.0,2.0,4.0,34.0,1.085394688,Hispanic,Male,Married,Bachelors,3.0,West,3.0,18-44,1.0,0.0,Religious
+80,4334833429,3.0,3.0,3.0,4.0,0.0,3.0,2.0,4.0,44.0,0.649386859,White,Male,Married,Some college/trade/associate,6.0,West,3.0,18-44,1.0,1.0,Religious
+81,4334833439,3.0,3.0,3.0,3.0,0.0,2.0,4.0,,78.0,0.981527022,Hispanic,Female,Separated,HS or less,2.0,West,1.0,65+,0.0,0.0,Religious
+82,4334833443,3.0,6.0,3.0,2.0,0.0,5.0,2.0,2.0,36.0,0.481896528,Hispanic,Female,Single,Bachelors,3.0,West,3.0,18-44,0.0,1.0,Religious
+83,4334833450,3.0,3.0,3.0,4.0,1.0,0.0,2.0,3.0,76.0,0.354832422,Hispanic,Male,Married,Some college/trade/associate,5.0,West,3.0,65+,1.0,0.0,Religious
+84,4334833480,2.0,0.0,3.0,4.0,0.0,2.0,4.0,2.0,21.0,1.272819707,Hispanic,Female,Single,Some college/trade/associate,2.0,Northeast,1.0,18-44,1.0,0.0,Religious
+85,4334833499,2.0,0.0,2.0,3.0,1.0,0.0,3.0,4.0,67.0,0.673459128,Hispanic,Female,Separated,HS or less,1.0,Northeast,2.0,65+,0.0,0.0,Religious
+86,4334833503,3.0,3.0,4.0,1.0,1.0,1.0,4.0,2.0,42.0,0.50758287,Hispanic,Female,Separated,Bachelors,5.0,Northeast,1.0,18-44,0.0,0.0,Religious
+87,4334833517,1.0,5.0,4.0,5.0,0.0,4.0,1.0,2.0,51.0,0.622905917,Hispanic,Female,Married,Some college/trade/associate,5.0,Northeast,4.0,45-64,1.0,1.0,Spiritual
+88,4334833559,3.0,6.0,3.0,4.0,0.0,2.0,1.0,4.0,57.0,0.344045532,Hispanic,Male,Married,Some college/trade/associate,5.0,South,4.0,45-64,1.0,0.0,Religious
+89,4334833591,1.0,0.0,1.0,3.0,1.0,5.0,4.0,3.0,,0.267753466,Hispanic,Male,Married,Bachelors,4.0,South,1.0,,0.0,1.0,Neither
+90,4334833625,1.0,1.0,3.0,4.0,0.0,5.0,2.0,4.0,43.0,0.429363489,Hispanic,Male,Married,Postgraduate,7.0,South,3.0,18-44,1.0,1.0,Spiritual
+91,4334833671,2.0,6.0,2.0,3.0,0.0,3.0,3.0,3.0,37.0,0.370892515,Hispanic,Female,Divorced,Some college/trade/associate,3.0,Midwest,2.0,18-44,0.0,1.0,Religious
+92,4334833741,2.0,6.0,4.0,5.0,,3.0,1.0,1.0,63.0,0.344045532,Hispanic,Male,Married,,4.0,South,4.0,45-64,1.0,1.0,Religious
+93,4334833753,1.0,0.0,4.0,5.0,0.0,5.0,1.0,3.0,28.0,1.076676032,Hispanic,Male,Married,Some college/trade/associate,5.0,South,4.0,18-44,1.0,1.0,Spiritual
+94,4334833756,2.0,6.0,3.0,4.0,0.0,3.0,2.0,3.0,30.0,0.759914046,Hispanic,Male,Married,Bachelors,5.0,South,3.0,18-44,1.0,1.0,Religious
+95,4334833773,1.0,0.0,3.0,3.0,0.0,0.0,3.0,2.0,18.0,0.835390579,Hispanic,Female,Single,Some college/trade/associate,6.0,South,2.0,18-44,0.0,0.0,Spiritual
+96,4334833798,4.0,0.0,4.0,4.0,1.0,0.0,2.0,4.0,66.0,0.267753466,White,Female,Widowed,Some college/trade/associate,1.0,South,3.0,65+,1.0,0.0,Religious
+97,4334833831,2.0,0.0,4.0,3.0,0.0,0.0,3.0,3.0,42.0,1.661589392,Hispanic,Female,Widowed,HS or less,4.0,South,2.0,18-44,0.0,0.0,Religious
+98,4334833834,3.0,6.0,3.0,2.0,1.0,7.0,4.0,2.0,50.0,0.292230474,Hispanic,Female,Single,Postgraduate,5.0,South,1.0,45-64,0.0,1.0,Religious
+99,4334833844,3.0,4.0,4.0,4.0,0.0,4.0,4.0,3.0,44.0,0.478025595,Hispanic,Female,Married,Some college/trade/associate,5.0,South,1.0,18-44,1.0,1.0,Religious
+100,4334833847,1.0,0.0,4.0,2.0,1.0,7.0,2.0,2.0,33.0,0.835390579,Hispanic,Other,Domestic Partnership,Some college/trade/associate,3.0,South,3.0,18-44,0.0,1.0,Spiritual
+101,4334833848,3.0,4.0,3.0,4.0,0.0,2.0,1.0,2.0,79.0,0.267753466,Hispanic,Male,Married,Postgraduate,2.0,South,4.0,65+,1.0,0.0,Religious
+102,4334833878,4.0,7.0,4.0,4.0,0.0,1.0,2.0,4.0,56.0,0.267753466,Hispanic,Male,Married,Postgraduate,7.0,South,3.0,45-64,1.0,0.0,Religious
+103,4334833886,1.0,3.0,1.0,4.0,0.0,4.0,1.0,4.0,36.0,0.478025595,Hispanic,Female,Married,Some college/trade/associate,7.0,South,4.0,18-44,1.0,1.0,Neither
+104,4334833897,3.0,6.0,3.0,4.0,0.0,0.0,3.0,2.0,48.0,1.43919167,Hispanic,Female,Married,HS or less,4.0,South,2.0,45-64,1.0,0.0,Religious
+105,4334833900,,0.0,,2.0,0.0,0.0,4.0,2.0,48.0,0.414043601,Hispanic,Female,Single,Some college/trade/associate,2.0,South,1.0,45-64,0.0,0.0,
+106,4334833907,3.0,2.0,3.0,1.0,1.0,0.0,4.0,3.0,66.0,0.267753466,Hispanic,Female,Married,Some college/trade/associate,1.0,South,1.0,65+,0.0,0.0,Religious
+107,4334833909,1.0,0.0,1.0,5.0,0.0,3.0,1.0,4.0,38.0,0.733829771,Hispanic,Female,Married,Some college/trade/associate,5.0,South,4.0,18-44,1.0,1.0,Neither
+108,4334833931,3.0,4.0,,3.0,0.0,2.0,3.0,3.0,,0.267753466,White,Female,Widowed,Some college/trade/associate,2.0,West,2.0,,0.0,0.0,Religious
+109,4334834001,4.0,6.0,4.0,3.0,1.0,6.0,2.0,4.0,50.0,0.29559108,Hispanic,Female,Married,Postgraduate,7.0,West,3.0,45-64,0.0,1.0,Religious
+110,4334834008,1.0,0.0,2.0,3.0,1.0,1.0,3.0,3.0,62.0,0.267753466,Hispanic,Female,Single,Bachelors,1.0,West,2.0,45-64,0.0,0.0,Spiritual
+111,4334834013,4.0,0.0,4.0,2.0,1.0,0.0,4.0,1.0,58.0,0.267753466,Hispanic,Female,Married,Postgraduate,4.0,West,1.0,45-64,0.0,0.0,Religious
+112,4334834040,1.0,0.0,3.0,4.0,0.0,2.0,3.0,3.0,36.0,0.483522817,Hispanic,Female,Single,Some college/trade/associate,4.0,West,2.0,18-44,1.0,0.0,Spiritual
+113,4334834042,4.0,6.0,4.0,4.0,0.0,0.0,2.0,4.0,27.0,0.60399836,Hispanic,Female,Domestic Partnership,Postgraduate,5.0,West,3.0,18-44,1.0,0.0,Religious
+114,4334834051,3.0,7.0,2.0,3.0,0.0,0.0,3.0,2.0,53.0,0.532974502,Hispanic,Male,Married,Some college/trade/associate,2.0,West,2.0,45-64,0.0,0.0,Religious
+115,4334834081,1.0,,1.0,5.0,0.0,2.0,2.0,3.0,49.0,0.281138582,White,Male,Married,Bachelors,7.0,West,3.0,45-64,1.0,0.0,Neither
+116,4334834099,2.0,0.0,4.0,4.0,1.0,7.0,2.0,3.0,35.0,0.477436958,Hispanic,Female,Married,Some college/trade/associate,6.0,West,3.0,18-44,1.0,1.0,Religious
+117,4334834190,3.0,5.0,3.0,4.0,0.0,3.0,2.0,4.0,29.0,2.974602189,Hispanic,Female,Married,HS or less,4.0,West,3.0,18-44,1.0,1.0,Religious
+118,4334834232,2.0,6.0,4.0,3.0,1.0,0.0,3.0,4.0,46.0,2.234748397,Hispanic,Female,Single,HS or less,3.0,West,2.0,45-64,0.0,0.0,Religious
+119,4334834262,3.0,0.0,3.0,3.0,0.0,3.0,2.0,3.0,39.0,0.615334842,Hispanic,Male,Married,Some college/trade/associate,4.0,West,3.0,18-44,0.0,1.0,Religious
+120,4334834337,3.0,0.0,3.0,2.0,1.0,0.0,4.0,1.0,31.0,0.425148282,Black,Female,Married,Bachelors,5.0,Northeast,1.0,18-44,0.0,0.0,Religious
+121,4334834355,1.0,0.0,1.0,4.0,0.0,3.0,1.0,1.0,32.0,0.35244454,White,Male,Married,Bachelors,6.0,Northeast,4.0,18-44,1.0,1.0,Neither
+122,4334834374,4.0,7.0,4.0,4.0,0.0,3.0,3.0,3.0,64.0,0.267753466,,Female,Married,Postgraduate,5.0,Northeast,2.0,45-64,1.0,1.0,Religious
+123,4334834384,1.0,0.0,2.0,3.0,0.0,0.0,3.0,2.0,29.0,0.276946737,White,Female,Single,Postgraduate,3.0,Northeast,2.0,18-44,0.0,0.0,Spiritual
+124,4334834386,1.0,1.0,4.0,5.0,1.0,4.0,2.0,4.0,55.0,0.267753466,Black,Male,Married,Bachelors,7.0,Northeast,3.0,45-64,1.0,1.0,Spiritual
+125,4334834387,1.0,1.0,3.0,4.0,0.0,0.0,1.0,4.0,40.0,0.267753466,White,Male,Married,Postgraduate,5.0,Northeast,4.0,18-44,1.0,0.0,Spiritual
+126,4334834393,,6.0,4.0,4.0,0.0,2.0,3.0,4.0,50.0,0.300804524,Black,Female,Domestic Partnership,Some college/trade/associate,5.0,South,2.0,45-64,1.0,0.0,
+127,4334834394,4.0,6.0,4.0,3.0,0.0,0.0,1.0,4.0,,0.267753466,Black,Female,Married,Postgraduate,,South,4.0,,0.0,0.0,Religious
+128,4334834400,3.0,6.0,4.0,4.0,0.0,5.0,1.0,3.0,29.0,0.359632211,White,Male,Single,Bachelors,5.0,South,4.0,18-44,1.0,1.0,Religious
+129,4334834418,2.0,5.0,4.0,4.0,0.0,0.0,4.0,2.0,38.0,0.267753466,Black,Female,Divorced,Postgraduate,5.0,South,1.0,18-44,1.0,0.0,Religious
+130,4334834428,1.0,0.0,1.0,5.0,0.0,0.0,3.0,3.0,34.0,0.279037846,Other,Female,Single,Bachelors,5.0,South,2.0,18-44,1.0,0.0,Neither
+131,4334834430,3.0,0.0,4.0,2.0,1.0,3.0,3.0,3.0,71.0,0.267753466,Hispanic,Male,Married,Postgraduate,1.0,South,2.0,65+,0.0,1.0,Religious
+132,4334834435,1.0,0.0,2.0,4.0,0.0,1.0,2.0,3.0,29.0,0.373360629,Hispanic,Female,Single,Bachelors,2.0,South,3.0,18-44,1.0,0.0,Spiritual
+133,4334834479,1.0,0.0,2.0,4.0,0.0,6.0,1.0,3.0,27.0,0.39534484,White,Male,Single,Some college/trade/associate,3.0,Midwest,4.0,18-44,1.0,1.0,Spiritual
+134,4334834502,4.0,6.0,4.0,4.0,0.0,5.0,2.0,3.0,25.0,0.509541025,White,Male,Single,Some college/trade/associate,5.0,South,3.0,18-44,1.0,1.0,Religious
+135,4334834507,3.0,7.0,3.0,4.0,0.0,2.0,3.0,3.0,42.0,0.267753466,Other,Male,Married,Postgraduate,2.0,South,2.0,18-44,1.0,0.0,Religious
+136,4334834516,4.0,1.0,4.0,4.0,0.0,0.0,2.0,4.0,67.0,0.267753466,Black,Female,Divorced,Bachelors,4.0,South,3.0,65+,1.0,0.0,Religious
+137,4334834532,3.0,3.0,3.0,3.0,0.0,1.0,3.0,3.0,45.0,0.300804524,Black,Female,Divorced,Some college/trade/associate,4.0,South,2.0,45-64,0.0,0.0,Religious
+138,4334834535,2.0,3.0,2.0,3.0,1.0,4.0,4.0,2.0,60.0,0.267753466,White,Female,Divorced,Some college/trade/associate,4.0,South,1.0,45-64,0.0,1.0,Religious
+139,4334834541,4.0,2.0,4.0,1.0,1.0,0.0,3.0,,65.0,0.267753466,White,Male,Married,Bachelors,4.0,South,2.0,65+,0.0,0.0,Religious
+140,4334834542,1.0,0.0,2.0,5.0,0.0,2.0,2.0,4.0,29.0,0.359632211,White,Male,Single,Bachelors,5.0,South,3.0,18-44,1.0,0.0,Spiritual
+141,4334834548,2.0,5.0,3.0,2.0,1.0,0.0,4.0,3.0,40.0,0.30269878,Hispanic,Female,Married,Some college/trade/associate,4.0,South,1.0,18-44,0.0,0.0,Religious
+142,4334834551,2.0,0.0,2.0,3.0,0.0,0.0,2.0,4.0,32.0,1.748842821,Other,Male,Married,HS or less,6.0,South,3.0,18-44,0.0,0.0,Religious
+143,4334834568,3.0,0.0,3.0,2.0,1.0,5.0,3.0,3.0,62.0,0.267753466,Hispanic,Female,Divorced,Some college/trade/associate,1.0,South,2.0,45-64,0.0,1.0,Religious
+144,4334834569,1.0,0.0,2.0,4.0,0.0,0.0,3.0,3.0,38.0,0.267753466,White,Female,Married,Bachelors,5.0,South,2.0,18-44,1.0,0.0,Spiritual
+145,4334834594,3.0,0.0,3.0,3.0,1.0,2.0,4.0,1.0,34.0,1.391737031,White,Female,Single,HS or less,1.0,South,1.0,18-44,0.0,0.0,Religious
+146,4334834626,1.0,0.0,1.0,3.0,0.0,7.0,2.0,2.0,42.0,1.012227607,White,Male,Single,HS or less,5.0,West,3.0,18-44,0.0,1.0,Neither
+147,4334834633,4.0,0.0,4.0,3.0,0.0,0.0,4.0,3.0,58.0,0.267753466,Hispanic,Female,Separated,Some college/trade/associate,2.0,West,1.0,45-64,0.0,0.0,Religious
+148,4334834639,1.0,0.0,2.0,4.0,0.0,3.0,2.0,4.0,34.0,0.363767927,White,Male,Single,Bachelors,4.0,West,3.0,18-44,1.0,1.0,Spiritual
+149,4334834658,1.0,0.0,4.0,3.0,1.0,0.0,3.0,4.0,63.0,0.565258989,Other,Male,Domestic Partnership,HS or less,5.0,West,2.0,45-64,0.0,0.0,Spiritual
+150,4334834660,3.0,6.0,3.0,4.0,1.0,1.0,2.0,3.0,70.0,0.267753466,Black,Female,Single,Some college/trade/associate,3.0,West,3.0,65+,1.0,0.0,Religious
+151,4334834661,4.0,5.0,2.0,2.0,1.0,2.0,3.0,4.0,,0.267753466,Hispanic,,Domestic Partnership,Some college/trade/associate,,West,2.0,,0.0,0.0,Religious
+152,4334834662,3.0,6.0,,3.0,1.0,0.0,4.0,3.0,66.0,0.267753466,White,Female,Married,Some college/trade/associate,4.0,West,1.0,65+,0.0,0.0,Religious
+153,4334834675,3.0,3.0,3.0,4.0,0.0,6.0,3.0,3.0,70.0,0.267753466,Hispanic,Female,Domestic Partnership,Bachelors,4.0,West,2.0,65+,1.0,1.0,Religious
+154,4334834677,2.0,1.0,3.0,2.0,0.0,0.0,4.0,2.0,32.0,0.28584452,White,Female,Married,Bachelors,4.0,West,1.0,18-44,0.0,0.0,Religious
+155,4334834685,3.0,,3.0,3.0,1.0,3.0,3.0,1.0,61.0,0.267753466,Black,Female,Married,Some college/trade/associate,5.0,West,2.0,45-64,0.0,1.0,Religious
+156,4334834698,,0.0,,5.0,0.0,5.0,2.0,4.0,36.0,0.287544245,Other,Male,Married,Some college/trade/associate,6.0,West,3.0,18-44,1.0,1.0,
+157,4334834703,1.0,0.0,1.0,2.0,1.0,1.0,4.0,2.0,32.0,0.40499573,White,Female,Married,Some college/trade/associate,5.0,West,1.0,18-44,0.0,0.0,Neither
+158,4334834711,3.0,7.0,4.0,4.0,0.0,7.0,4.0,3.0,64.0,0.267753466,Hispanic,Male,Married,Some college/trade/associate,5.0,West,1.0,45-64,1.0,1.0,Religious
+159,4334834716,4.0,3.0,4.0,4.0,0.0,0.0,1.0,2.0,34.0,0.438807505,Black,Female,Married,Postgraduate,7.0,West,4.0,18-44,1.0,0.0,Religious
+160,4334834722,2.0,0.0,2.0,5.0,0.0,0.0,2.0,3.0,47.0,0.267753466,White,Male,Single,Some college/trade/associate,5.0,West,3.0,45-64,1.0,0.0,Religious
+161,4334834741,3.0,6.0,4.0,3.0,0.0,3.0,3.0,3.0,55.0,0.267753466,White,Female,Divorced,Some college/trade/associate,2.0,West,2.0,45-64,0.0,1.0,Religious
+162,4334834749,1.0,0.0,1.0,3.0,0.0,2.0,2.0,2.0,26.0,0.363767927,White,Male,Single,Bachelors,6.0,West,3.0,18-44,0.0,0.0,Neither
+163,4334834772,4.0,1.0,3.0,4.0,1.0,0.0,3.0,4.0,64.0,0.267753466,White,Male,Married,,5.0,West,2.0,45-64,1.0,0.0,Religious
+164,4334834773,3.0,6.0,4.0,3.0,,2.0,3.0,4.0,63.0,0.267753466,White,Female,Married,Bachelors,5.0,West,2.0,45-64,0.0,0.0,Religious
+165,4334834775,2.0,2.0,2.0,2.0,1.0,2.0,3.0,3.0,65.0,0.284276985,White,Female,Separated,Postgraduate,6.0,Northeast,2.0,65+,0.0,0.0,Religious
+166,4334834782,2.0,1.0,3.0,4.0,0.0,0.0,3.0,3.0,87.0,1.781678622,White,Male,Widowed,HS or less,5.0,Northeast,2.0,65+,1.0,0.0,Religious
+167,4334834784,3.0,4.0,3.0,3.0,0.0,0.0,4.0,4.0,43.0,0.863733905,Other,Male,Married,Bachelors,6.0,Northeast,1.0,18-44,0.0,0.0,Religious
+168,4334834794,1.0,0.0,2.0,2.0,1.0,0.0,2.0,2.0,50.0,0.595362255,White,Female,Married,Postgraduate,6.0,Northeast,3.0,45-64,0.0,0.0,Spiritual
+169,4334834805,1.0,2.0,3.0,3.0,0.0,0.0,2.0,4.0,43.0,0.892583188,White,Male,Divorced,Bachelors,5.0,South,3.0,18-44,0.0,0.0,Spiritual
+170,4334834812,3.0,3.0,4.0,5.0,0.0,0.0,3.0,3.0,74.0,0.369150985,White,Male,Married,Bachelors,6.0,South,2.0,65+,1.0,0.0,Religious
+171,4334834813,2.0,1.0,3.0,4.0,0.0,6.0,3.0,4.0,66.0,0.290074464,White,Female,Married,Postgraduate,6.0,South,2.0,65+,1.0,1.0,Religious
+172,4334834819,3.0,3.0,3.0,5.0,0.0,0.0,1.0,3.0,37.0,0.938468236,Hispanic,Female,Married,Postgraduate,6.0,South,4.0,18-44,1.0,0.0,Religious
+173,4334834821,4.0,6.0,1.0,3.0,1.0,0.0,3.0,3.0,61.0,0.396665479,White,Female,Single,Bachelors,,South,2.0,45-64,0.0,0.0,Religious
+174,4334834825,1.0,0.0,1.0,3.0,0.0,0.0,3.0,4.0,88.0,2.432554475,Hispanic,Male,Widowed,HS or less,4.0,South,2.0,65+,0.0,0.0,Neither
+175,4334834837,1.0,0.0,1.0,2.0,1.0,0.0,2.0,3.0,62.0,0.391665987,White,Male,Divorced,Bachelors,3.0,Midwest,3.0,45-64,0.0,0.0,Neither
+176,4334834839,2.0,2.0,2.0,3.0,1.0,0.0,3.0,3.0,67.0,1.108407739,White,Female,Widowed,HS or less,2.0,Midwest,2.0,65+,0.0,0.0,Religious
+177,4334834842,4.0,7.0,4.0,4.0,0.0,0.0,2.0,4.0,48.0,0.471352714,White,Female,Married,Bachelors,5.0,Midwest,3.0,45-64,1.0,0.0,Religious
+178,4334834847,3.0,5.0,3.0,4.0,0.0,4.0,2.0,3.0,42.0,0.701381277,White,Female,Married,,4.0,South,3.0,18-44,1.0,1.0,Religious
+179,4334834854,3.0,0.0,3.0,3.0,1.0,0.0,2.0,3.0,55.0,0.562011213,White,Female,Married,Some college/trade/associate,5.0,South,3.0,45-64,0.0,0.0,Religious
+180,4334834873,3.0,5.0,3.0,3.0,1.0,6.0,3.0,3.0,71.0,0.523027598,White,Male,Married,Some college/trade/associate,7.0,South,2.0,65+,0.0,1.0,Religious
+181,4334834887,3.0,0.0,3.0,3.0,0.0,0.0,3.0,3.0,62.0,0.562011213,White,Female,Married,Some college/trade/associate,2.0,South,2.0,45-64,0.0,0.0,Religious
+182,4334834889,3.0,3.0,3.0,2.0,0.0,1.0,2.0,2.0,65.0,0.369150985,White,Male,Married,Bachelors,5.0,South,3.0,65+,0.0,0.0,Religious
+183,4334834892,4.0,6.0,3.0,2.0,1.0,0.0,,3.0,90.0,0.290074464,White,Female,Widowed,Postgraduate,5.0,South,,65+,0.0,0.0,Religious
+184,4334834894,4.0,6.0,4.0,4.0,0.0,0.0,2.0,4.0,60.0,0.396665479,White,Female,Single,Bachelors,4.0,South,3.0,45-64,1.0,0.0,Religious
+185,4334834897,2.0,3.0,4.0,4.0,1.0,3.0,1.0,4.0,64.0,3.033385022,Black,Female,Widowed,HS or less,3.0,West,4.0,45-64,1.0,1.0,Religious
+186,4334834910,1.0,0.0,1.0,3.0,0.0,3.0,3.0,3.0,37.0,0.902847759,White,Male,Married,Postgraduate,7.0,West,2.0,18-44,0.0,1.0,Neither
+187,4334834913,4.0,6.0,4.0,2.0,1.0,5.0,3.0,3.0,38.0,3.493921346,White,Female,Divorced,HS or less,1.0,West,2.0,18-44,0.0,1.0,Religious
+188,4334834941,1.0,0.0,1.0,4.0,0.0,1.0,2.0,4.0,65.0,0.368696416,Other,Male,Married,Postgraduate,5.0,West,3.0,65+,1.0,0.0,Neither
+189,4334834948,1.0,0.0,2.0,2.0,0.0,4.0,3.0,2.0,43.0,0.709447055,White,Female,Domestic Partnership,Postgraduate,5.0,West,2.0,18-44,0.0,1.0,Spiritual
+190,4334834952,4.0,7.0,3.0,2.0,1.0,1.0,3.0,3.0,72.0,0.638175415,Black,Female,Separated,Some college/trade/associate,5.0,West,2.0,65+,0.0,0.0,Religious
+191,4334834959,4.0,6.0,4.0,3.0,0.0,,,,40.0,1.279190124,White,Male,Married,Some college/trade/associate,3.0,West,,18-44,0.0,,Religious
+192,4334834967,1.0,0.0,3.0,3.0,0.0,4.0,2.0,4.0,68.0,0.529042336,White,Male,Single,Some college/trade/associate,5.0,West,3.0,65+,0.0,1.0,Spiritual
+193,4334834970,3.0,0.0,3.0,3.0,1.0,0.0,4.0,3.0,71.0,1.445002017,White,Female,Widowed,HS or less,3.0,West,1.0,65+,0.0,0.0,Religious
+194,4334834981,1.0,0.0,1.0,2.0,1.0,0.0,4.0,2.0,57.0,0.510604646,White,Male,Single,Bachelors,3.0,West,1.0,45-64,0.0,0.0,Neither
+195,4334834987,3.0,4.0,3.0,3.0,0.0,3.0,3.0,3.0,37.0,0.700517602,Other,Female,Domestic Partnership,Bachelors,5.0,West,2.0,18-44,0.0,1.0,Religious
+196,4334835000,1.0,0.0,2.0,1.0,0.0,0.0,3.0,3.0,24.0,1.524939531,Hispanic,Female,Single,Some college/trade/associate,3.0,Northeast,2.0,18-44,0.0,0.0,Spiritual
+197,4334835020,3.0,3.0,3.0,1.0,1.0,3.0,4.0,,82.0,0.806857751,Hispanic,Female,Widowed,HS or less,1.0,Northeast,1.0,65+,0.0,1.0,Religious
+198,4334835041,3.0,7.0,3.0,4.0,0.0,1.0,3.0,3.0,46.0,1.689804927,Hispanic,Female,Married,HS or less,3.0,Northeast,2.0,45-64,1.0,0.0,Religious
+199,4334835059,4.0,,3.0,4.0,0.0,5.0,2.0,3.0,60.0,0.285110548,Hispanic,Male,Married,Bachelors,4.0,Northeast,3.0,45-64,1.0,1.0,Religious
+200,4334835068,,0.0,3.0,4.0,0.0,5.0,4.0,3.0,22.0,2.580569724,White,Female,Single,HS or less,6.0,Northeast,1.0,18-44,1.0,1.0,
+201,4334835075,2.0,2.0,2.0,2.0,0.0,1.0,2.0,3.0,29.0,0.804389958,,Female,Divorced,Postgraduate,,Northeast,3.0,18-44,0.0,0.0,Religious
+202,4334835110,3.0,2.0,2.0,5.0,0.0,2.0,2.0,4.0,68.0,0.267753466,White,Female,Single,Postgraduate,6.0,Northeast,3.0,65+,1.0,0.0,Religious
+203,4334835116,4.0,3.0,4.0,5.0,0.0,2.0,3.0,3.0,45.0,1.262906397,White,Female,Married,HS or less,2.0,Northeast,2.0,45-64,1.0,0.0,Religious
+204,4334835117,1.0,0.0,2.0,4.0,0.0,2.0,2.0,3.0,27.0,0.523989355,White,Female,Married,Postgraduate,5.0,Northeast,3.0,18-44,1.0,0.0,Spiritual
+205,4334835120,3.0,2.0,3.0,2.0,1.0,,1.0,3.0,48.0,0.50097579,Black,Male,Married,Bachelors,5.0,Northeast,4.0,45-64,0.0,,Religious
+206,4334835121,1.0,0.0,1.0,4.0,0.0,5.0,3.0,3.0,29.0,0.701112763,Hispanic,Female,Married,Postgraduate,6.0,Northeast,2.0,18-44,1.0,1.0,Neither
+207,4334835128,1.0,0.0,1.0,3.0,0.0,0.0,4.0,2.0,36.0,0.376771147,White,Male,Single,Postgraduate,7.0,Northeast,1.0,18-44,0.0,0.0,Neither
+208,4334835136,,0.0,,4.0,1.0,0.0,1.0,3.0,66.0,0.338920405,Black,Male,Single,Some college/trade/associate,1.0,Northeast,4.0,65+,1.0,0.0,
+209,4334835137,1.0,0.0,2.0,3.0,0.0,2.0,3.0,3.0,40.0,0.643943632,Black,Female,Single,Some college/trade/associate,3.0,Northeast,2.0,18-44,0.0,0.0,Spiritual
+210,4334835150,1.0,1.0,2.0,3.0,0.0,3.0,2.0,3.0,26.0,0.534675471,White,Female,Single,Bachelors,5.0,South,3.0,18-44,0.0,1.0,Spiritual
+211,4334835173,3.0,6.0,2.0,5.0,0.0,0.0,3.0,3.0,28.0,1.044549368,Black,Male,Single,Bachelors,5.0,South,2.0,18-44,1.0,0.0,Religious
+212,4334835181,2.0,1.0,2.0,2.0,1.0,1.0,3.0,2.0,51.0,0.33299703,White,Male,Married,Postgraduate,7.0,South,2.0,45-64,0.0,0.0,Religious
+213,4334835212,3.0,3.0,2.0,4.0,0.0,5.0,3.0,3.0,34.0,0.910437638,Hispanic,Male,Single,Bachelors,5.0,South,2.0,18-44,1.0,1.0,Religious
+214,4334835263,3.0,3.0,3.0,2.0,1.0,0.0,2.0,4.0,63.0,0.267753466,White,Male,Single,Some college/trade/associate,2.0,Midwest,3.0,45-64,0.0,0.0,Religious
+215,4334835273,1.0,,2.0,3.0,0.0,1.0,4.0,2.0,,0.267753466,Other,Female,Single,Some college/trade/associate,1.0,Midwest,1.0,,0.0,0.0,Spiritual
+216,4334835312,4.0,6.0,4.0,4.0,0.0,3.0,2.0,3.0,22.0,0.964062895,White,Male,Married,Some college/trade/associate,4.0,South,3.0,18-44,1.0,1.0,Religious
+217,4334835319,1.0,1.0,1.0,3.0,1.0,0.0,4.0,1.0,54.0,0.33299703,White,Male,Single,Bachelors,3.0,South,1.0,45-64,0.0,0.0,Neither
+218,4334835339,2.0,0.0,3.0,4.0,0.0,0.0,3.0,3.0,51.0,0.569128816,Black,Female,Divorced,Some college/trade/associate,4.0,South,2.0,45-64,1.0,0.0,Religious
+219,4334835357,2.0,1.0,3.0,2.0,1.0,5.0,3.0,4.0,48.0,0.623340585,Hispanic,Male,Divorced,Some college/trade/associate,4.0,South,2.0,45-64,0.0,1.0,Religious
+220,4334835387,4.0,6.0,2.0,3.0,0.0,0.0,3.0,2.0,41.0,0.422639939,Other,Female,Single,Some college/trade/associate,1.0,South,2.0,18-44,0.0,0.0,Religious
+221,4334835388,,,3.0,2.0,0.0,1.0,3.0,3.0,68.0,0.267753466,,Male,Divorced,,2.0,South,2.0,65+,0.0,0.0,
+222,4334835421,2.0,4.0,2.0,3.0,0.0,2.0,2.0,2.0,30.0,0.910437638,Hispanic,Male,Married,Bachelors,,South,3.0,18-44,0.0,0.0,Religious
+223,4334835433,2.0,3.0,2.0,3.0,0.0,1.0,2.0,4.0,34.0,0.534675471,White,Female,Single,Postgraduate,5.0,South,3.0,18-44,0.0,0.0,Religious
+224,4334835444,2.0,5.0,3.0,3.0,0.0,1.0,3.0,2.0,45.0,2.194314649,Hispanic,Male,Divorced,HS or less,1.0,South,2.0,45-64,0.0,0.0,Religious
+225,4334835446,4.0,6.0,4.0,3.0,0.0,1.0,4.0,2.0,28.0,0.910437638,Hispanic,Male,Married,Bachelors,4.0,South,1.0,18-44,0.0,0.0,Religious
+226,4334835460,3.0,0.0,3.0,3.0,1.0,0.0,2.0,3.0,89.0,0.267753466,White,Female,Married,Bachelors,4.0,South,3.0,65+,0.0,0.0,Religious
+227,4334835466,1.0,0.0,1.0,2.0,0.0,0.0,3.0,1.0,41.0,0.38445493,White,Male,Married,Bachelors,6.0,South,2.0,18-44,0.0,0.0,Neither
+228,4334835478,3.0,3.0,3.0,5.0,0.0,2.0,3.0,4.0,48.0,1.639960899,White,Male,Married,HS or less,7.0,South,2.0,45-64,1.0,0.0,Religious
+229,4334835498,4.0,6.0,4.0,1.0,,1.0,3.0,3.0,70.0,0.823312619,Hispanic,Female,Widowed,HS or less,1.0,South,2.0,65+,0.0,0.0,Religious
+230,4334835510,1.0,6.0,4.0,4.0,1.0,5.0,2.0,4.0,38.0,0.301728118,Other,Female,Single,Bachelors,3.0,West,3.0,18-44,1.0,1.0,Spiritual
+231,4334835516,2.0,5.0,3.0,4.0,0.0,5.0,2.0,4.0,34.0,0.540824157,White,Female,Single,Postgraduate,5.0,West,3.0,18-44,1.0,1.0,Religious
+232,4334835526,1.0,0.0,2.0,3.0,0.0,1.0,3.0,2.0,46.0,0.471222281,Other,Male,Domestic Partnership,Some college/trade/associate,4.0,West,2.0,45-64,0.0,0.0,Spiritual
+233,4334835546,2.0,0.0,4.0,5.0,0.0,5.0,3.0,3.0,72.0,0.267753466,White,Female,Married,Postgraduate,7.0,West,2.0,65+,1.0,1.0,Religious
+234,4334835558,2.0,1.0,2.0,3.0,0.0,1.0,1.0,3.0,36.0,0.579298901,Hispanic,Female,Married,Some college/trade/associate,3.0,West,4.0,18-44,0.0,0.0,Religious
+235,4334835573,1.0,0.0,,4.0,0.0,,,,26.0,0.962875756,Other,Male,Married,Some college/trade/associate,5.0,West,,18-44,1.0,,
+236,4334835575,3.0,5.0,3.0,3.0,0.0,7.0,4.0,1.0,44.0,0.550974918,White,Male,Divorced,Some college/trade/associate,3.0,West,1.0,18-44,0.0,1.0,Religious
+237,4334835588,1.0,0.0,1.0,3.0,1.0,5.0,3.0,4.0,71.0,0.267753466,White,Male,Married,Some college/trade/associate,5.0,West,2.0,65+,0.0,1.0,Neither
+238,4334835590,3.0,1.0,4.0,4.0,0.0,1.0,1.0,4.0,64.0,0.294270619,Hispanic,Male,Married,Bachelors,5.0,West,4.0,45-64,1.0,0.0,Religious
+239,4334835595,2.0,0.0,2.0,3.0,0.0,0.0,4.0,1.0,52.0,1.722143164,Hispanic,Female,Married,HS or less,4.0,West,1.0,45-64,0.0,0.0,Religious
+240,4334835597,4.0,7.0,4.0,3.0,1.0,0.0,2.0,2.0,57.0,0.267753466,Black,Female,Divorced,Bachelors,4.0,West,3.0,45-64,0.0,0.0,Religious
+241,4334835604,3.0,0.0,4.0,3.0,0.0,5.0,3.0,3.0,51.0,1.744095213,Hispanic,Female,Married,HS or less,7.0,West,2.0,45-64,0.0,1.0,Religious
+242,4334835619,2.0,0.0,2.0,3.0,1.0,2.0,4.0,3.0,59.0,0.311603313,White,Male,Married,Some college/trade/associate,3.0,West,1.0,45-64,0.0,0.0,Religious
+243,4334835631,4.0,6.0,3.0,3.0,0.0,1.0,3.0,3.0,44.0,0.388876103,White,Male,Married,Postgraduate,7.0,West,2.0,18-44,0.0,0.0,Religious
+244,4334835632,,0.0,,5.0,0.0,2.0,3.0,4.0,34.0,0.534017076,Other,Female,Domestic Partnership,Postgraduate,7.0,West,2.0,18-44,1.0,0.0,
+245,4334835644,2.0,3.0,2.0,2.0,1.0,4.0,4.0,2.0,34.0,4.468918042,Hispanic,Male,Single,HS or less,1.0,West,1.0,18-44,0.0,1.0,Religious
+246,4334835650,,0.0,,3.0,0.0,0.0,3.0,2.0,24.0,1.012374335,Hispanic,Other,,Some college/trade/associate,2.0,West,2.0,18-44,0.0,0.0,
+247,4334835658,1.0,0.0,1.0,3.0,0.0,3.0,2.0,,69.0,0.955453071,Black,Female,Divorced,HS or less,1.0,West,3.0,65+,0.0,1.0,Neither
+248,4334835673,4.0,4.0,3.0,4.0,0.0,2.0,3.0,3.0,35.0,0.579298901,Hispanic,Female,Married,Some college/trade/associate,2.0,West,2.0,18-44,1.0,0.0,Religious
+249,4334835691,,,,3.0,1.0,6.0,2.0,4.0,59.0,0.267753466,Black,Female,Single,,,West,3.0,45-64,0.0,1.0,
+250,4334835696,3.0,1.0,3.0,4.0,0.0,6.0,2.0,4.0,39.0,0.305574227,White,Female,Married,Postgraduate,6.0,West,3.0,18-44,1.0,1.0,Religious
+251,4334835701,2.0,6.0,2.0,3.0,,4.0,3.0,3.0,53.0,0.450683429,Hispanic,Male,Married,Bachelors,5.0,West,2.0,45-64,0.0,1.0,Religious
+252,4334835723,3.0,6.0,4.0,3.0,0.0,1.0,4.0,3.0,59.0,0.267753466,White,Male,Divorced,Postgraduate,5.0,West,1.0,45-64,0.0,0.0,Religious
+253,4334835733,1.0,0.0,1.0,4.0,0.0,4.0,1.0,1.0,20.0,1.012374335,Hispanic,Female,Domestic Partnership,Some college/trade/associate,5.0,West,4.0,18-44,1.0,1.0,Neither
+254,4334835762,3.0,0.0,2.0,2.0,1.0,0.0,3.0,4.0,65.0,0.267753466,White,Male,,Some college/trade/associate,2.0,West,2.0,65+,0.0,0.0,Religious
+255,4334835773,1.0,5.0,,5.0,0.0,0.0,1.0,1.0,77.0,0.267753466,White,Other,Widowed,Postgraduate,2.0,West,4.0,65+,1.0,0.0,
+256,4334835774,,5.0,,4.0,0.0,7.0,1.0,1.0,33.0,1.025279007,Hispanic,Female,Married,Some college/trade/associate,3.0,West,4.0,18-44,1.0,1.0,
+257,4334835806,3.0,3.0,1.0,4.0,0.0,4.0,1.0,2.0,65.0,0.267753466,Other,Male,Married,Bachelors,1.0,West,4.0,65+,1.0,1.0,Religious
+258,4334835820,4.0,1.0,3.0,2.0,1.0,2.0,3.0,3.0,43.0,1.504907669,White,Female,Married,HS or less,1.0,West,2.0,18-44,0.0,0.0,Religious
+259,4334835838,3.0,7.0,3.0,3.0,0.0,3.0,3.0,2.0,58.0,0.375882156,Black,Female,Divorced,Some college/trade/associate,5.0,West,2.0,45-64,0.0,1.0,Religious
+260,4334835840,2.0,0.0,1.0,4.0,0.0,3.0,2.0,4.0,65.0,0.267753466,White,Female,Divorced,Postgraduate,6.0,West,3.0,65+,1.0,1.0,Religious
+261,4334835876,3.0,2.0,3.0,5.0,0.0,2.0,3.0,4.0,23.0,3.56381068,Hispanic,Female,Married,HS or less,,West,2.0,18-44,1.0,0.0,Religious
+262,4334835892,1.0,0.0,2.0,4.0,1.0,0.0,2.0,2.0,62.0,0.308187948,White,Male,Married,Some college/trade/associate,6.0,Northeast,3.0,45-64,1.0,0.0,Spiritual
+263,4334835906,3.0,3.0,3.0,4.0,0.0,0.0,3.0,2.0,35.0,0.298420991,,Other,Widowed,Bachelors,,Northeast,2.0,18-44,1.0,0.0,Religious
+264,4334835912,2.0,2.0,3.0,4.0,0.0,1.0,3.0,3.0,,0.267753466,White,Female,Domestic Partnership,Bachelors,7.0,Northeast,2.0,,1.0,0.0,Religious
+265,4334835920,1.0,1.0,2.0,3.0,0.0,0.0,4.0,,36.0,1.119321894,Hispanic,Male,Domestic Partnership,Some college/trade/associate,5.0,Northeast,1.0,18-44,0.0,0.0,Spiritual
+266,4334835932,3.0,6.0,4.0,3.0,0.0,1.0,2.0,4.0,34.0,0.821133636,Black,Female,Single,Bachelors,4.0,Northeast,3.0,18-44,0.0,0.0,Religious
+267,4334835939,1.0,4.0,3.0,3.0,1.0,2.0,3.0,2.0,31.0,0.53489639,White,Female,Single,Postgraduate,5.0,Northeast,2.0,18-44,0.0,0.0,Spiritual
+268,4334835942,2.0,3.0,3.0,3.0,1.0,2.0,3.0,3.0,32.0,0.53489639,White,Female,Domestic Partnership,Postgraduate,7.0,Northeast,2.0,18-44,0.0,0.0,Religious
+269,4334835956,,6.0,3.0,4.0,0.0,0.0,3.0,3.0,36.0,0.518509965,Hispanic,Male,Married,,5.0,South,2.0,18-44,1.0,0.0,
+270,4334835977,3.0,6.0,3.0,3.0,0.0,5.0,3.0,2.0,53.0,0.698227817,Hispanic,Male,Divorced,Postgraduate,6.0,South,2.0,45-64,0.0,1.0,Religious
+271,4334835987,3.0,2.0,4.0,4.0,0.0,0.0,3.0,,65.0,0.277407489,Black,Female,Married,Some college/trade/associate,3.0,South,2.0,65+,1.0,0.0,Religious
+272,4334835988,4.0,3.0,3.0,4.0,0.0,3.0,1.0,1.0,21.0,4.126432761,Black,Female,Single,HS or less,2.0,South,4.0,18-44,1.0,1.0,Religious
+273,4334836011,2.0,2.0,2.0,3.0,0.0,6.0,3.0,2.0,31.0,0.545804941,White,Female,Married,Bachelors,6.0,South,2.0,18-44,0.0,1.0,Religious
+274,4334836031,3.0,0.0,3.0,5.0,0.0,3.0,1.0,4.0,33.0,0.545804941,White,Female,Married,Postgraduate,7.0,South,4.0,18-44,1.0,1.0,Religious
+275,4334836071,4.0,7.0,4.0,3.0,1.0,5.0,2.0,4.0,51.0,0.521833238,Black,Male,Married,Bachelors,5.0,South,3.0,45-64,0.0,1.0,Religious
+276,4334836072,4.0,7.0,4.0,3.0,1.0,0.0,3.0,3.0,60.0,0.267753466,Black,Female,Married,Bachelors,7.0,South,2.0,45-64,0.0,0.0,Religious
+277,4334836090,1.0,6.0,4.0,5.0,0.0,3.0,3.0,4.0,71.0,0.353030896,Black,Male,Married,Some college/trade/associate,5.0,South,2.0,65+,1.0,1.0,Spiritual
+278,4334836100,1.0,0.0,4.0,4.0,0.0,0.0,2.0,4.0,56.0,0.379343887,Black,Female,Divorced,Some college/trade/associate,5.0,South,3.0,45-64,1.0,0.0,Spiritual
+279,4334836113,3.0,6.0,3.0,3.0,0.0,0.0,3.0,3.0,63.0,0.379343887,Black,Female,Widowed,Some college/trade/associate,4.0,South,2.0,45-64,0.0,0.0,Religious
+280,4334836126,2.0,0.0,3.0,3.0,0.0,,2.0,2.0,23.0,0.545804941,White,Female,Single,Bachelors,4.0,South,3.0,18-44,0.0,,Religious
+281,4334836131,3.0,5.0,4.0,3.0,0.0,4.0,2.0,2.0,53.0,0.410050366,Black,Female,Divorced,Bachelors,5.0,South,3.0,45-64,0.0,1.0,Religious
+282,4334836141,3.0,,4.0,5.0,0.0,,3.0,3.0,27.0,1.316794426,Hispanic,Male,Single,Some college/trade/associate,3.0,South,2.0,18-44,1.0,,Religious
+283,4334836159,4.0,1.0,3.0,4.0,1.0,4.0,4.0,3.0,63.0,0.267753466,Black,Female,Single,,1.0,South,1.0,45-64,1.0,1.0,Religious
+284,4334836168,1.0,1.0,2.0,5.0,0.0,0.0,3.0,4.0,62.0,0.507572985,Hispanic,Female,Divorced,Some college/trade/associate,4.0,South,2.0,45-64,1.0,0.0,Spiritual
+285,4334836181,1.0,0.0,3.0,3.0,0.0,1.0,3.0,2.0,27.0,0.773317853,White,Female,Married,Some college/trade/associate,3.0,South,2.0,18-44,0.0,0.0,Spiritual
+286,4334836235,4.0,6.0,4.0,5.0,0.0,0.0,3.0,1.0,62.0,1.318577468,Black,Female,Widowed,HS or less,,South,2.0,45-64,1.0,0.0,Religious
+287,4334836239,1.0,0.0,4.0,3.0,0.0,5.0,4.0,2.0,27.0,2.654175638,Other,Female,Single,HS or less,3.0,South,1.0,18-44,0.0,1.0,Spiritual
+288,4334836289,4.0,5.0,4.0,4.0,0.0,1.0,3.0,4.0,51.0,0.450769679,Black,Female,Divorced,Some college/trade/associate,4.0,Midwest,2.0,45-64,1.0,0.0,Religious
+289,4334836294,1.0,0.0,1.0,2.0,0.0,0.0,3.0,4.0,32.0,0.42348144,White,Female,Single,,5.0,Midwest,2.0,18-44,0.0,0.0,Neither
+290,4334836331,3.0,0.0,2.0,2.0,1.0,0.0,4.0,4.0,69.0,0.273911101,,Male,Single,Some college/trade/associate,1.0,Midwest,1.0,65+,0.0,0.0,Religious
+291,4334836333,3.0,1.0,3.0,2.0,1.0,0.0,4.0,1.0,33.0,0.921083772,Black,Female,Single,Some college/trade/associate,2.0,Midwest,1.0,18-44,0.0,0.0,Religious
+292,4334836337,,6.0,,4.0,0.0,,3.0,3.0,32.0,3.201634054,Black,Female,Single,HS or less,1.0,Midwest,2.0,18-44,1.0,,
+293,4334836352,3.0,0.0,3.0,3.0,1.0,0.0,3.0,3.0,72.0,0.267753466,Black,Female,Divorced,Some college/trade/associate,3.0,Midwest,2.0,65+,0.0,0.0,Religious
+294,4334836360,3.0,6.0,2.0,3.0,0.0,3.0,3.0,3.0,60.0,0.379343887,Black,Female,Married,Some college/trade/associate,3.0,South,2.0,45-64,0.0,1.0,Religious
+295,4334836361,2.0,3.0,2.0,3.0,1.0,0.0,1.0,1.0,48.0,0.580975446,Black,Female,Single,Some college/trade/associate,5.0,South,4.0,45-64,0.0,0.0,Religious
+296,4334836402,1.0,0.0,2.0,3.0,0.0,3.0,3.0,2.0,29.0,0.773317853,White,Female,Single,Some college/trade/associate,4.0,South,2.0,18-44,0.0,1.0,Spiritual
+297,4334836458,,0.0,3.0,3.0,0.0,0.0,4.0,3.0,62.0,0.911266405,Black,Female,Single,Some college/trade/associate,3.0,Northeast,1.0,45-64,0.0,0.0,
+298,4334836463,3.0,6.0,4.0,3.0,1.0,0.0,3.0,3.0,70.0,0.306383732,White,Female,Domestic Partnership,Bachelors,5.0,Northeast,2.0,65+,0.0,0.0,Religious
+299,4334836472,3.0,4.0,4.0,3.0,0.0,0.0,2.0,2.0,54.0,1.005118509,Black,Female,Single,Postgraduate,7.0,South,3.0,45-64,0.0,0.0,Religious
+300,4334836473,1.0,0.0,1.0,1.0,1.0,0.0,3.0,3.0,78.0,1.959391255,White,Male,Married,HS or less,2.0,South,2.0,65+,0.0,0.0,Neither
+301,4334836477,3.0,2.0,3.0,3.0,0.0,3.0,2.0,4.0,57.0,0.83519352,Black,Male,Divorced,Bachelors,7.0,South,3.0,45-64,0.0,1.0,Religious
+302,4334836478,3.0,6.0,3.0,3.0,0.0,0.0,3.0,3.0,39.0,1.160439076,Black,Female,Single,Postgraduate,5.0,South,2.0,18-44,0.0,0.0,Religious
+303,4334836486,4.0,6.0,4.0,4.0,0.0,4.0,2.0,4.0,75.0,0.479929752,Black,Female,Widowed,Postgraduate,5.0,South,3.0,65+,1.0,1.0,Religious
+304,4334836496,3.0,7.0,3.0,3.0,0.0,3.0,1.0,2.0,73.0,0.61076228,Black,Male,Married,Bachelors,5.0,South,4.0,65+,0.0,1.0,Religious
+305,4334836497,,0.0,,1.0,0.0,0.0,3.0,3.0,72.0,1.934729383,Other,,Married,HS or less,3.0,South,2.0,65+,0.0,0.0,
+306,4334836519,1.0,0.0,1.0,3.0,0.0,7.0,2.0,2.0,36.0,0.961994751,White,Male,Married,Postgraduate,6.0,South,3.0,18-44,0.0,1.0,Neither
+307,4334836552,4.0,6.0,4.0,2.0,0.0,3.0,3.0,3.0,69.0,0.679983301,Black,Female,Married,Some college/trade/associate,,South,2.0,65+,0.0,1.0,Religious
+308,4334836562,4.0,6.0,4.0,4.0,0.0,0.0,3.0,2.0,64.0,0.656285158,Black,Female,Single,Postgraduate,4.0,South,2.0,45-64,1.0,0.0,Religious
+309,4334836565,3.0,6.0,4.0,4.0,0.0,0.0,2.0,4.0,58.0,0.605715908,White,Female,Married,Some college/trade/associate,5.0,South,3.0,45-64,1.0,0.0,Religious
+310,4334836566,1.0,0.0,1.0,3.0,0.0,,3.0,2.0,25.0,4.468918042,White,Female,Single,HS or less,2.0,South,2.0,18-44,0.0,,Neither
+311,4334836572,1.0,0.0,1.0,3.0,0.0,4.0,3.0,4.0,41.0,0.961994751,White,Male,Married,Bachelors,5.0,South,2.0,18-44,0.0,1.0,Neither
+312,4334836610,4.0,6.0,4.0,5.0,0.0,5.0,1.0,4.0,58.0,2.105433555,,Female,Married,HS or less,,South,4.0,45-64,1.0,1.0,Religious
+313,4334836624,1.0,7.0,4.0,4.0,1.0,0.0,4.0,2.0,74.0,0.442949353,,Female,Married,Some college/trade/associate,6.0,South,1.0,65+,1.0,0.0,Spiritual
+314,4334836644,4.0,5.0,4.0,5.0,0.0,3.0,3.0,4.0,78.0,0.479929752,Black,Female,Divorced,,3.0,South,2.0,65+,1.0,1.0,Religious
+315,4334836648,4.0,0.0,4.0,2.0,1.0,0.0,3.0,3.0,66.0,2.333792605,Black,Male,Divorced,HS or less,2.0,Midwest,2.0,65+,0.0,0.0,Religious
+316,4334836654,4.0,6.0,,2.0,0.0,0.0,3.0,1.0,,1.833866535,,Female,Married,HS or less,,Midwest,2.0,,0.0,0.0,Religious
+317,4334836655,4.0,6.0,4.0,4.0,0.0,0.0,2.0,4.0,79.0,0.527588312,,Female,Married,Some college/trade/associate,3.0,Midwest,3.0,65+,1.0,0.0,Religious
+318,4334836660,4.0,7.0,4.0,4.0,0.0,2.0,1.0,4.0,44.0,0.900366364,Black,Female,Divorced,Postgraduate,5.0,Midwest,4.0,18-44,1.0,0.0,Religious
+319,4334836664,3.0,2.0,3.0,4.0,1.0,0.0,3.0,3.0,89.0,0.34,White,Female,Widowed,Some college/trade/associate,2.0,Midwest,2.0,65+,1.0,0.0,Religious
+320,4334836668,3.0,5.0,3.0,2.0,,0.0,2.0,2.0,78.0,0.267753466,White,Female,Widowed,Bachelors,7.0,Midwest,3.0,65+,0.0,0.0,Religious
+321,4334836669,3.0,6.0,3.0,4.0,0.0,3.0,2.0,4.0,75.0,0.527588312,Black,Female,Married,Some college/trade/associate,6.0,Midwest,3.0,65+,1.0,1.0,Religious
+322,4334836671,2.0,0.0,3.0,3.0,0.0,0.0,1.0,4.0,71.0,0.671412928,Black,Male,Married,Some college/trade/associate,5.0,Midwest,4.0,65+,0.0,0.0,Religious
+323,4334836684,1.0,1.0,3.0,4.0,1.0,0.0,3.0,2.0,56.0,0.598081587,White,Male,Domestic Partnership,Some college/trade/associate,5.0,Midwest,2.0,45-64,1.0,0.0,Spiritual
+324,4334836690,3.0,2.0,3.0,5.0,0.0,3.0,2.0,4.0,74.0,0.308691698,White,Male,Married,Postgraduate,7.0,Midwest,3.0,65+,1.0,1.0,Religious
+325,4334836695,1.0,0.0,4.0,2.0,1.0,0.0,3.0,3.0,40.0,1.275674388,Black,Female,Single,Some college/trade/associate,4.0,Midwest,2.0,18-44,0.0,0.0,Spiritual
+326,4334836698,3.0,5.0,3.0,2.0,1.0,7.0,2.0,3.0,71.0,0.527588312,Black,Female,Single,Some college/trade/associate,3.0,Midwest,3.0,65+,0.0,1.0,Religious
+327,4334836701,3.0,0.0,4.0,3.0,0.0,0.0,1.0,1.0,67.0,0.527588312,Black,Female,Widowed,Some college/trade/associate,4.0,Midwest,4.0,65+,0.0,0.0,Religious
+328,4334836703,3.0,0.0,3.0,3.0,,0.0,3.0,2.0,94.0,1.194602858,White,Female,Married,HS or less,5.0,Midwest,2.0,65+,0.0,0.0,Religious
+329,4334836707,3.0,3.0,3.0,4.0,0.0,2.0,4.0,2.0,66.0,0.527588312,Black,Female,Widowed,Some college/trade/associate,2.0,Midwest,1.0,65+,1.0,0.0,Religious
+330,4334836709,3.0,6.0,3.0,2.0,1.0,0.0,,,76.0,1.833866535,Black,Female,Married,HS or less,4.0,Midwest,,65+,0.0,0.0,Religious
+331,4334836711,3.0,7.0,4.0,4.0,0.0,0.0,2.0,4.0,66.0,0.37236992,Black,Female,Single,Bachelors,6.0,Midwest,3.0,65+,1.0,0.0,Religious
+332,4334836715,2.0,1.0,2.0,4.0,0.0,0.0,3.0,2.0,48.0,0.865042739,Hispanic,Female,Married,Bachelors,7.0,South,2.0,45-64,1.0,0.0,Religious
+333,4334836720,1.0,0.0,3.0,4.0,0.0,3.0,2.0,2.0,60.0,0.427512095,White,Female,Married,Postgraduate,6.0,South,3.0,45-64,1.0,1.0,Spiritual
+334,4334836726,4.0,4.0,4.0,4.0,0.0,2.0,2.0,2.0,68.0,0.865351959,Black,Male,Divorced,Some college/trade/associate,4.0,South,3.0,65+,1.0,0.0,Religious
+335,4334836727,4.0,5.0,4.0,3.0,1.0,2.0,2.0,3.0,70.0,0.442949353,White,Female,Divorced,Some college/trade/associate,3.0,South,3.0,65+,0.0,0.0,Religious
+336,4334836728,4.0,1.0,4.0,3.0,0.0,3.0,3.0,3.0,70.0,2.363582727,Black,Female,Single,HS or less,1.0,South,2.0,65+,0.0,1.0,Religious
+337,4334836731,3.0,3.0,3.0,3.0,0.0,0.0,4.0,2.0,82.0,0.442949353,White,Female,Widowed,Some college/trade/associate,4.0,South,1.0,65+,0.0,0.0,Religious
+338,4334836737,4.0,2.0,4.0,2.0,1.0,1.0,3.0,4.0,72.0,0.865351959,Black,Male,Married,Some college/trade/associate,2.0,South,2.0,65+,0.0,0.0,Religious
+339,4334836754,,1.0,,2.0,0.0,1.0,2.0,2.0,59.0,3.269275636,Black,Female,Married,HS or less,4.0,West,3.0,45-64,0.0,0.0,
+340,4334836780,2.0,3.0,2.0,5.0,0.0,0.0,2.0,3.0,31.0,0.764693948,Black,Female,Married,Bachelors,3.0,Northeast,3.0,18-44,1.0,0.0,Religious
+341,4334836801,4.0,6.0,4.0,3.0,1.0,5.0,2.0,3.0,,0.346209599,,Female,Separated,Some college/trade/associate,1.0,Northeast,3.0,,0.0,1.0,Religious
+342,4334836844,3.0,2.0,3.0,3.0,1.0,0.0,2.0,4.0,65.0,0.267753466,Other,Female,Widowed,Some college/trade/associate,2.0,Northeast,3.0,65+,0.0,0.0,Religious
+343,4334836845,4.0,6.0,4.0,4.0,0.0,0.0,3.0,3.0,46.0,0.530229385,Black,Female,Married,Some college/trade/associate,7.0,Northeast,2.0,45-64,1.0,0.0,Religious
+344,4334836905,1.0,0.0,2.0,3.0,0.0,,4.0,3.0,24.0,0.646853314,White,Male,Single,Bachelors,5.0,South,1.0,18-44,0.0,,Spiritual
+345,4334836942,,,,2.0,0.0,3.0,3.0,4.0,,0.780288938,,Female,Divorced,,,South,2.0,,0.0,1.0,
+346,4334836953,3.0,6.0,3.0,4.0,0.0,3.0,3.0,2.0,63.0,0.317307883,Black,Male,Married,Postgraduate,7.0,South,2.0,45-64,1.0,1.0,Religious
+347,4334836973,3.0,1.0,4.0,3.0,1.0,3.0,3.0,2.0,55.0,0.267753466,,Female,Separated,Bachelors,4.0,South,2.0,45-64,0.0,1.0,Religious
+348,4334836986,1.0,0.0,2.0,3.0,0.0,0.0,2.0,4.0,22.0,0.508289659,White,Female,Domestic Partnership,Bachelors,2.0,South,3.0,18-44,0.0,0.0,Spiritual
+349,4334836988,4.0,0.0,4.0,5.0,0.0,0.0,4.0,4.0,40.0,0.440875626,Black,Female,Divorced,,6.0,South,1.0,18-44,1.0,0.0,Religious
+350,4334836990,3.0,3.0,4.0,2.0,1.0,4.0,2.0,3.0,55.0,0.449574257,Black,Male,Single,Some college/trade/associate,2.0,South,3.0,45-64,0.0,1.0,Religious
+351,4334837021,,0.0,,4.0,0.0,4.0,3.0,4.0,65.0,0.267753466,White,Male,Divorced,Bachelors,2.0,South,2.0,65+,1.0,1.0,
+352,4334837022,2.0,1.0,2.0,3.0,0.0,3.0,3.0,3.0,26.0,1.105543979,Black,Female,Single,Some college/trade/associate,1.0,South,2.0,18-44,0.0,1.0,Religious
+353,4334837024,3.0,1.0,3.0,2.0,1.0,0.0,4.0,2.0,40.0,0.624649883,Black,Female,,Some college/trade/associate,2.0,South,1.0,18-44,0.0,0.0,Religious
+354,4334837033,1.0,0.0,4.0,4.0,0.0,3.0,2.0,4.0,43.0,0.365482382,White,Male,Married,Postgraduate,5.0,South,3.0,18-44,1.0,1.0,Spiritual
+355,4334837045,2.0,0.0,2.0,2.0,0.0,0.0,3.0,3.0,52.0,0.541042758,Black,Female,Separated,Some college/trade/associate,1.0,South,2.0,45-64,0.0,0.0,Religious
+356,4334837068,3.0,3.0,3.0,4.0,0.0,,,,71.0,0.439897947,,Male,Divorced,Some college/trade/associate,3.0,South,,65+,1.0,,Religious
+357,4334837073,4.0,0.0,4.0,3.0,1.0,0.0,3.0,3.0,60.0,0.292858112,White,Male,Divorced,Some college/trade/associate,5.0,South,2.0,45-64,0.0,0.0,Religious
+358,4334837079,,6.0,,5.0,0.0,2.0,3.0,4.0,,2.171246958,Black,Female,Single,HS or less,,South,2.0,,1.0,0.0,
+359,4334837087,4.0,6.0,4.0,3.0,1.0,0.0,1.0,3.0,71.0,0.267753466,White,Male,Single,Postgraduate,2.0,South,4.0,65+,0.0,0.0,Religious
+360,4334837113,2.0,0.0,4.0,2.0,1.0,1.0,4.0,2.0,27.0,0.780288938,Black,Female,Single,Bachelors,4.0,South,1.0,18-44,0.0,0.0,Religious
+361,4334837118,2.0,0.0,4.0,3.0,0.0,0.0,4.0,4.0,35.0,0.624649883,,Female,Divorced,Some college/trade/associate,4.0,South,1.0,18-44,0.0,0.0,Religious
+362,4334837127,3.0,6.0,4.0,2.0,1.0,2.0,4.0,3.0,42.0,0.624649883,Black,Female,Married,Some college/trade/associate,6.0,South,1.0,18-44,0.0,0.0,Religious
+363,4334837130,3.0,1.0,2.0,4.0,0.0,3.0,3.0,2.0,65.0,0.267753466,White,Female,Divorced,Some college/trade/associate,5.0,South,2.0,65+,1.0,1.0,Religious
+364,4334837136,,1.0,3.0,3.0,0.0,0.0,3.0,2.0,32.0,1.406923739,Black,Male,Single,Some college/trade/associate,5.0,South,2.0,18-44,0.0,0.0,
+365,4334837139,3.0,6.0,4.0,3.0,0.0,0.0,4.0,3.0,47.0,0.38186602,,Female,,Postgraduate,,South,1.0,45-64,0.0,0.0,Religious
+366,4334837168,4.0,6.0,4.0,4.0,0.0,0.0,1.0,4.0,66.0,0.267753466,Black,Female,Divorced,Some college/trade/associate,2.0,South,4.0,65+,1.0,0.0,Religious
+367,4334837200,4.0,7.0,4.0,4.0,0.0,3.0,3.0,1.0,71.0,0.267753466,Black,Female,Widowed,Bachelors,2.0,South,2.0,65+,1.0,1.0,Religious
+368,4334837202,3.0,3.0,4.0,4.0,0.0,3.0,3.0,3.0,60.0,1.56269418,Black,Male,Single,HS or less,3.0,South,2.0,45-64,1.0,1.0,Religious
+369,4334837216,3.0,3.0,2.0,4.0,0.0,0.0,2.0,3.0,37.0,2.763145516,Black,Male,Single,HS or less,1.0,South,3.0,18-44,1.0,0.0,Religious
+370,4334837225,,0.0,3.0,1.0,1.0,0.0,1.0,4.0,77.0,0.267753466,Black,Female,Divorced,Some college/trade/associate,2.0,South,4.0,65+,0.0,0.0,
+371,4334837230,4.0,3.0,4.0,1.0,1.0,0.0,3.0,2.0,51.0,0.541042758,Black,Female,Single,Some college/trade/associate,1.0,South,2.0,45-64,0.0,0.0,Religious
+372,4334837244,4.0,,4.0,4.0,0.0,7.0,1.0,1.0,,0.711100378,,,,Some college/trade/associate,,South,4.0,,1.0,1.0,Religious
+373,4334837278,3.0,3.0,3.0,4.0,,0.0,3.0,,79.0,0.267753466,Black,Male,Widowed,,,South,2.0,65+,1.0,0.0,Religious
+374,4334837284,3.0,3.0,4.0,1.0,1.0,0.0,4.0,3.0,64.0,0.449574257,Black,Male,Single,Some college/trade/associate,1.0,South,1.0,45-64,0.0,0.0,Religious
+375,4334837294,4.0,1.0,,2.0,1.0,3.0,3.0,3.0,65.0,0.897975634,Black,Female,Widowed,HS or less,1.0,South,2.0,65+,0.0,1.0,Religious
+376,4334837309,3.0,1.0,,2.0,1.0,1.0,4.0,4.0,52.0,0.541042758,Black,Female,Single,Some college/trade/associate,1.0,South,1.0,45-64,0.0,0.0,Religious
+377,4334837329,2.0,2.0,4.0,3.0,0.0,0.0,3.0,2.0,70.0,1.142770672,Black,Male,Single,HS or less,,South,2.0,65+,0.0,0.0,Religious
+378,4334837342,3.0,5.0,3.0,2.0,1.0,0.0,2.0,3.0,60.0,0.353270116,Black,Female,Single,Some college/trade/associate,3.0,South,3.0,45-64,0.0,0.0,Religious
+379,4334837392,3.0,6.0,4.0,4.0,0.0,2.0,1.0,4.0,38.0,0.624649883,Black,Female,Single,Some college/trade/associate,,South,4.0,18-44,1.0,0.0,Religious
+380,4334837410,4.0,3.0,4.0,3.0,0.0,7.0,1.0,4.0,71.0,0.897975634,Black,Female,Divorced,HS or less,1.0,South,4.0,65+,0.0,1.0,Religious
+381,4334837412,3.0,1.0,3.0,3.0,0.0,2.0,3.0,3.0,35.0,0.440875626,Black,Female,Domestic Partnership,Bachelors,1.0,South,2.0,18-44,0.0,0.0,Religious
+382,4334837421,,3.0,4.0,4.0,0.0,3.0,2.0,4.0,86.0,0.577579577,White,Male,Widowed,HS or less,1.0,Midwest,3.0,65+,1.0,1.0,
+383,4334837425,4.0,6.0,4.0,3.0,0.0,0.0,3.0,4.0,82.0,0.577579577,White,Male,Divorced,HS or less,2.0,Midwest,2.0,65+,0.0,0.0,Religious
+384,4334837435,3.0,,3.0,3.0,1.0,0.0,3.0,4.0,39.0,0.616776921,Black,Male,Divorced,Some college/trade/associate,4.0,Midwest,2.0,18-44,0.0,0.0,Religious
+385,4334837439,2.0,3.0,4.0,4.0,0.0,2.0,3.0,4.0,65.0,0.267753466,Black,Female,Single,Some college/trade/associate,2.0,Midwest,2.0,65+,1.0,0.0,Religious
+386,4334837448,4.0,0.0,4.0,3.0,0.0,0.0,3.0,3.0,68.0,0.267753466,White,Male,Single,Some college/trade/associate,3.0,Midwest,2.0,65+,0.0,0.0,Religious
+387,4334837457,2.0,6.0,2.0,3.0,0.0,5.0,3.0,4.0,,0.267753466,,Female,Divorced,Postgraduate,4.0,Midwest,2.0,,0.0,1.0,Religious
+388,4334837461,3.0,5.0,4.0,2.0,1.0,1.0,4.0,2.0,79.0,0.886657729,Black,Male,Divorced,HS or less,1.0,Midwest,1.0,65+,0.0,0.0,Religious
+389,4334837474,,2.0,4.0,4.0,0.0,3.0,4.0,3.0,49.0,0.296283818,Black,Female,Divorced,Bachelors,4.0,Midwest,1.0,45-64,1.0,1.0,
+390,4334837485,,,,2.0,1.0,,,,62.0,0.267753466,,Female,Separated,,1.0,Midwest,,45-64,0.0,,
+391,4334837504,1.0,1.0,1.0,2.0,1.0,0.0,4.0,3.0,73.0,0.267753466,White,Male,Divorced,Postgraduate,3.0,Midwest,1.0,65+,0.0,0.0,Neither
+392,4334837515,2.0,1.0,2.0,3.0,0.0,0.0,3.0,3.0,41.0,0.34206844,Black,Female,Single,Bachelors,4.0,Midwest,2.0,18-44,0.0,0.0,Religious
+393,4334837533,,,4.0,3.0,0.0,1.0,3.0,3.0,,0.267753466,,,Married,Some college/trade/associate,3.0,Midwest,2.0,,0.0,0.0,
+394,4334837549,3.0,0.0,4.0,2.0,0.0,5.0,1.0,3.0,47.0,1.85693029,Black,Male,Married,HS or less,7.0,Midwest,4.0,45-64,0.0,1.0,Religious
+395,4334837552,3.0,6.0,4.0,5.0,0.0,0.0,1.0,4.0,,0.435318918,Black,Male,Divorced,Postgraduate,5.0,Midwest,4.0,,1.0,0.0,Religious
+396,4334837624,3.0,6.0,4.0,4.0,0.0,5.0,3.0,4.0,58.0,0.267753466,Black,Female,Married,Postgraduate,6.0,South,2.0,45-64,1.0,1.0,Religious
+397,4334837627,3.0,7.0,3.0,3.0,1.0,0.0,2.0,3.0,52.0,0.68853516,Black,Male,Married,Some college/trade/associate,5.0,South,3.0,45-64,0.0,0.0,Religious
+398,4334837700,3.0,0.0,4.0,4.0,0.0,4.0,2.0,4.0,,0.292858112,,Other,,Some college/trade/associate,3.0,South,3.0,,1.0,1.0,Religious
+399,4334837718,,0.0,,4.0,1.0,0.0,4.0,3.0,54.0,0.541042758,Black,Female,Single,Some college/trade/associate,1.0,South,1.0,45-64,1.0,0.0,
+400,4334837732,1.0,2.0,3.0,4.0,1.0,5.0,3.0,4.0,51.0,0.448520137,White,Male,Divorced,Some college/trade/associate,5.0,South,2.0,45-64,1.0,1.0,Spiritual
+401,4334837740,,0.0,,2.0,1.0,7.0,1.0,4.0,39.0,2.763145516,Black,Male,Separated,HS or less,1.0,South,4.0,18-44,0.0,1.0,
+402,4334837741,3.0,0.0,3.0,3.0,0.0,3.0,3.0,2.0,58.0,0.267753466,Other,Female,Divorced,Some college/trade/associate,3.0,West,2.0,45-64,0.0,1.0,Religious
+403,4334837760,3.0,6.0,3.0,3.0,0.0,0.0,1.0,4.0,79.0,0.404732359,White,Male,Married,Postgraduate,7.0,Northeast,4.0,65+,0.0,0.0,Religious
+404,4334837762,2.0,2.0,2.0,5.0,0.0,6.0,3.0,3.0,60.0,0.434898894,White,Female,Married,Bachelors,7.0,Northeast,2.0,45-64,1.0,1.0,Religious
+405,4334837768,1.0,0.0,1.0,4.0,0.0,0.0,3.0,2.0,34.0,1.732016239,White,Male,Single,Postgraduate,6.0,Northeast,2.0,18-44,1.0,0.0,Neither
+406,4334837774,4.0,6.0,4.0,3.0,0.0,0.0,4.0,2.0,59.0,0.616181814,White,Female,Married,Some college/trade/associate,6.0,Northeast,1.0,45-64,0.0,0.0,Religious
+407,4334837776,2.0,0.0,2.0,2.0,0.0,0.0,3.0,1.0,24.0,1.928315088,White,Female,Domestic Partnership,Some college/trade/associate,5.0,Northeast,2.0,18-44,0.0,0.0,Religious
+408,4334837778,1.0,0.0,1.0,5.0,0.0,5.0,2.0,4.0,33.0,1.732016239,White,Male,Domestic Partnership,Postgraduate,4.0,Northeast,3.0,18-44,1.0,1.0,Neither
+409,4334837783,2.0,2.0,3.0,3.0,1.0,1.0,2.0,4.0,74.0,0.404732359,White,Male,Married,Postgraduate,6.0,Northeast,3.0,65+,0.0,0.0,Religious
+410,4334837791,1.0,1.0,1.0,4.0,0.0,5.0,3.0,3.0,33.0,1.360997808,White,Female,Single,Postgraduate,5.0,Northeast,2.0,18-44,1.0,1.0,Neither
+411,4334837794,1.0,0.0,2.0,4.0,0.0,3.0,3.0,2.0,30.0,1.360997808,White,Female,Married,Bachelors,7.0,Northeast,2.0,18-44,1.0,1.0,Spiritual
+412,4334837800,,0.0,2.0,4.0,0.0,1.0,1.0,3.0,29.0,1.710216221,Other,Male,Single,Postgraduate,5.0,Northeast,4.0,18-44,1.0,0.0,
+413,4334837814,1.0,0.0,4.0,4.0,0.0,4.0,3.0,3.0,31.0,1.360997808,White,Female,Married,Bachelors,7.0,Northeast,2.0,18-44,1.0,1.0,Spiritual
+414,4334837845,1.0,0.0,2.0,3.0,0.0,3.0,3.0,3.0,41.0,1.855233517,Hispanic,Male,Single,Some college/trade/associate,5.0,Northeast,2.0,18-44,0.0,1.0,Spiritual
+415,4334837849,2.0,0.0,4.0,4.0,0.0,0.0,1.0,3.0,32.0,1.343867613,Other,Female,Single,Postgraduate,5.0,Northeast,4.0,18-44,1.0,0.0,Religious
+416,4334837855,2.0,3.0,2.0,4.0,0.0,4.0,3.0,4.0,59.0,0.434898894,White,Female,Married,Postgraduate,7.0,Northeast,2.0,45-64,1.0,1.0,Religious
+417,4334837861,1.0,0.0,1.0,3.0,0.0,3.0,2.0,4.0,52.0,4.468918042,Black,Male,Married,HS or less,6.0,Northeast,3.0,45-64,0.0,1.0,Neither
+418,4334837865,1.0,1.0,3.0,5.0,0.0,7.0,2.0,4.0,34.0,1.360997808,White,Female,Married,Bachelors,6.0,Northeast,3.0,18-44,1.0,1.0,Spiritual
+419,4334837869,1.0,0.0,4.0,3.0,0.0,0.0,2.0,3.0,55.0,0.434898894,White,Female,Separated,Bachelors,3.0,Northeast,3.0,45-64,0.0,0.0,Spiritual
+420,4334837874,2.0,1.0,3.0,4.0,0.0,3.0,2.0,2.0,33.0,1.360997808,White,Female,Married,Bachelors,6.0,Northeast,3.0,18-44,1.0,1.0,Religious
+421,4334837880,2.0,2.0,2.0,3.0,1.0,0.0,3.0,4.0,74.0,0.404732359,White,Male,Married,Bachelors,5.0,Northeast,2.0,65+,0.0,0.0,Religious
+422,4334837886,3.0,6.0,4.0,4.0,0.0,0.0,2.0,1.0,80.0,0.318033885,White,Female,Widowed,Postgraduate,,Northeast,3.0,65+,1.0,0.0,Religious
+423,4334837888,2.0,3.0,2.0,5.0,0.0,0.0,2.0,4.0,59.0,2.725686923,White,Male,Married,HS or less,6.0,Northeast,3.0,45-64,1.0,0.0,Religious
+424,4334837889,1.0,1.0,4.0,3.0,1.0,0.0,2.0,4.0,64.0,0.434898894,White,Female,Widowed,Bachelors,5.0,Northeast,3.0,45-64,0.0,0.0,Spiritual
+425,4334837890,3.0,4.0,3.0,3.0,0.0,0.0,1.0,4.0,63.0,0.784157699,White,Male,Married,Some college/trade/associate,6.0,Northeast,4.0,45-64,0.0,0.0,Religious
+426,4334837892,2.0,1.0,2.0,4.0,0.0,0.0,3.0,2.0,51.0,1.200958771,White,Male,Married,Some college/trade/associate,7.0,Northeast,2.0,45-64,1.0,0.0,Religious
+427,4334837900,3.0,1.0,3.0,4.0,0.0,0.0,4.0,3.0,30.0,4.468918042,White,Female,Married,HS or less,6.0,Northeast,1.0,18-44,1.0,0.0,Religious
+428,4334837902,2.0,0.0,2.0,3.0,0.0,0.0,3.0,2.0,35.0,0.768985348,White,Female,Single,Bachelors,7.0,Northeast,2.0,18-44,0.0,0.0,Religious
+429,4334837915,2.0,0.0,4.0,5.0,0.0,2.0,2.0,3.0,57.0,0.849624472,Black,Male,Divorced,Postgraduate,6.0,Northeast,3.0,45-64,1.0,0.0,Religious
+430,4334837922,4.0,4.0,4.0,4.0,0.0,1.0,4.0,3.0,63.0,0.553455665,White,Male,Married,Postgraduate,5.0,Northeast,1.0,45-64,1.0,0.0,Religious
+431,4334837930,1.0,0.0,3.0,4.0,0.0,5.0,2.0,4.0,51.0,0.679642905,White,Female,Married,Postgraduate,7.0,South,3.0,45-64,1.0,1.0,Spiritual
+432,4334837931,2.0,0.0,3.0,2.0,1.0,2.0,4.0,2.0,28.0,1.388753678,White,Female,Domestic Partnership,Bachelors,5.0,South,1.0,18-44,0.0,0.0,Religious
+433,4334837934,1.0,0.0,3.0,3.0,1.0,0.0,1.0,2.0,57.0,0.557634577,Other,Male,Married,Postgraduate,5.0,South,4.0,45-64,0.0,0.0,Spiritual
+434,4334837938,1.0,0.0,3.0,3.0,1.0,2.0,2.0,3.0,75.0,0.412986376,White,Male,Married,Postgraduate,7.0,South,3.0,65+,0.0,0.0,Spiritual
+435,4334837944,1.0,0.0,1.0,2.0,0.0,1.0,4.0,3.0,27.0,4.468918042,White,Female,Single,HS or less,2.0,South,1.0,18-44,0.0,0.0,Neither
+436,4334837970,1.0,0.0,1.0,5.0,0.0,7.0,2.0,4.0,59.0,0.44376812,White,Female,Married,Bachelors,2.0,South,3.0,45-64,1.0,1.0,Neither
+437,4334837972,4.0,6.0,3.0,3.0,0.0,6.0,3.0,3.0,33.0,1.388753678,White,Female,Divorced,Postgraduate,4.0,South,2.0,18-44,0.0,1.0,Religious
+438,4334837983,4.0,0.0,4.0,5.0,0.0,4.0,1.0,1.0,54.0,1.043337851,Black,Female,Single,,1.0,South,4.0,45-64,1.0,1.0,Religious
+439,4334838001,2.0,3.0,3.0,4.0,0.0,3.0,3.0,4.0,23.0,1.388753678,White,Female,Married,Bachelors,5.0,South,2.0,18-44,1.0,1.0,Religious
+440,4334838012,1.0,0.0,2.0,3.0,0.0,2.0,2.0,3.0,54.0,1.225450843,White,Male,Married,Some college/trade/associate,6.0,South,3.0,45-64,0.0,0.0,Spiritual
+441,4334838015,2.0,0.0,2.0,3.0,0.0,7.0,4.0,2.0,38.0,3.864372611,White,Female,Domestic Partnership,HS or less,1.0,South,1.0,18-44,0.0,1.0,Religious
+442,4334838028,3.0,5.0,4.0,2.0,1.0,2.0,3.0,2.0,54.0,4.259596436,White,Male,Married,HS or less,3.0,South,2.0,45-64,0.0,0.0,Religious
+443,4334838034,4.0,6.0,4.0,4.0,0.0,0.0,1.0,4.0,50.0,0.962944731,White,Female,Married,Some college/trade/associate,7.0,South,4.0,45-64,1.0,0.0,Religious
+444,4334838036,4.0,6.0,3.0,5.0,0.0,4.0,1.0,3.0,26.0,1.388753678,White,Female,Married,Bachelors,7.0,South,4.0,18-44,1.0,1.0,Religious
+445,4334838038,3.0,0.0,3.0,3.0,0.0,,3.0,3.0,61.0,0.628748082,White,Female,Married,Some college/trade/associate,6.0,South,2.0,45-64,0.0,,Religious
+446,4334838040,2.0,1.0,2.0,4.0,1.0,0.0,2.0,4.0,72.0,0.412986376,White,Male,Married,Bachelors,6.0,South,3.0,65+,1.0,0.0,Religious
+447,4334838042,,3.0,,2.0,1.0,3.0,4.0,3.0,53.0,1.478241999,Black,Female,Divorced,Some college/trade/associate,2.0,South,1.0,45-64,0.0,1.0,
+448,4334838050,1.0,0.0,1.0,5.0,0.0,4.0,1.0,4.0,28.0,1.967640694,White,Female,Domestic Partnership,Some college/trade/associate,5.0,South,4.0,18-44,1.0,1.0,Neither
+449,4334838059,1.0,0.0,3.0,2.0,1.0,2.0,4.0,1.0,30.0,1.967640694,White,Female,Married,Some college/trade/associate,3.0,South,1.0,18-44,0.0,0.0,Spiritual
+450,4334838068,4.0,7.0,4.0,2.0,1.0,0.0,2.0,4.0,80.0,0.412986376,White,Male,Married,Postgraduate,5.0,South,3.0,65+,0.0,0.0,Religious
+451,4334838073,4.0,6.0,4.0,4.0,0.0,2.0,3.0,2.0,29.0,2.131912609,Black,Female,Single,Bachelors,4.0,South,2.0,18-44,1.0,0.0,Religious
+452,4334838075,3.0,3.0,4.0,3.0,0.0,3.0,1.0,4.0,42.0,1.204564438,Black,Female,Single,Postgraduate,6.0,South,4.0,18-44,0.0,1.0,Religious
+453,4334838080,4.0,6.0,4.0,4.0,0.0,5.0,2.0,3.0,29.0,2.504034624,White,Male,Married,Some college/trade/associate,6.0,South,3.0,18-44,1.0,1.0,Religious
+454,4334838088,3.0,2.0,3.0,4.0,0.0,6.0,2.0,3.0,52.0,0.909381671,Hispanic,Female,Married,Bachelors,6.0,South,3.0,45-64,1.0,1.0,Religious
+455,4334838091,3.0,6.0,3.0,4.0,0.0,0.0,2.0,4.0,72.0,0.407788324,Other,Male,Married,Bachelors,5.0,South,3.0,65+,1.0,0.0,Religious
+456,4334838094,1.0,1.0,2.0,4.0,0.0,1.0,4.0,3.0,22.0,1.767338572,White,Male,Single,Postgraduate,7.0,South,1.0,18-44,1.0,0.0,Spiritual
+457,4334838101,1.0,0.0,1.0,4.0,0.0,5.0,4.0,4.0,23.0,2.472517599,Other,Male,Single,Some college/trade/associate,3.0,South,1.0,18-44,1.0,1.0,Neither
+458,4334838102,1.0,0.0,1.0,4.0,0.0,5.0,3.0,3.0,32.0,1.388753678,White,Female,Married,Postgraduate,5.0,South,2.0,18-44,1.0,1.0,Neither
+459,4334838114,,3.0,4.0,3.0,0.0,3.0,3.0,3.0,31.0,4.468918042,White,Female,Domestic Partnership,HS or less,1.0,South,2.0,18-44,0.0,1.0,
+460,4334838115,3.0,6.0,2.0,4.0,0.0,3.0,2.0,4.0,39.0,0.774791635,,Other,Married,Postgraduate,6.0,South,3.0,18-44,1.0,1.0,Religious
+461,4334838117,3.0,6.0,3.0,2.0,1.0,2.0,3.0,2.0,70.0,0.898256719,Black,Male,Married,Some college/trade/associate,6.0,South,2.0,65+,0.0,0.0,Religious
+462,4334838129,3.0,6.0,3.0,3.0,0.0,0.0,1.0,4.0,71.0,0.412986376,White,Male,Married,Postgraduate,5.0,South,4.0,65+,0.0,0.0,Religious
+463,4334838130,4.0,3.0,4.0,4.0,0.0,4.0,2.0,1.0,62.0,0.800149627,White,Male,Divorced,Some college/trade/associate,5.0,South,3.0,45-64,1.0,1.0,Religious
+464,4334838139,3.0,6.0,4.0,3.0,0.0,0.0,3.0,2.0,34.0,3.844009973,Black,Male,Married,Some college/trade/associate,5.0,South,2.0,18-44,0.0,0.0,Religious
+465,4334838143,1.0,0.0,2.0,3.0,1.0,3.0,3.0,4.0,35.0,0.784667855,White,Female,Divorced,Postgraduate,5.0,South,2.0,18-44,0.0,1.0,Spiritual
+466,4334848182,1.0,0.0,1.0,4.0,0.0,1.0,1.0,3.0,26.0,1.388753678,White,Female,Married,Bachelors,4.0,South,4.0,18-44,1.0,0.0,Neither
+467,4334848188,3.0,0.0,2.0,3.0,0.0,0.0,3.0,1.0,53.0,0.747133619,White,Female,Married,Some college/trade/associate,4.0,Midwest,2.0,45-64,0.0,0.0,Religious
+468,4334848198,2.0,3.0,2.0,3.0,1.0,1.0,2.0,3.0,64.0,0.438174956,White,Male,Married,Postgraduate,6.0,Midwest,3.0,45-64,0.0,0.0,Religious
+469,4334848211,3.0,3.0,3.0,3.0,0.0,0.0,3.0,3.0,62.0,0.487835714,White,Female,Married,Some college/trade/associate,4.0,Midwest,2.0,45-64,0.0,0.0,Religious
+470,4334848212,1.0,0.0,2.0,5.0,0.0,5.0,2.0,1.0,30.0,1.077512061,White,Female,Domestic Partnership,Postgraduate,6.0,Midwest,3.0,18-44,1.0,1.0,Spiritual
+471,4334848216,2.0,3.0,2.0,4.0,1.0,2.0,2.0,3.0,59.0,0.344312681,White,Female,Married,Postgraduate,6.0,Midwest,3.0,45-64,1.0,0.0,Religious
+472,4334848230,4.0,6.0,3.0,4.0,0.0,0.0,2.0,2.0,55.0,0.487835714,White,Female,Married,Some college/trade/associate,3.0,Midwest,3.0,45-64,1.0,0.0,Religious
+473,4334848231,3.0,2.0,3.0,3.0,0.0,1.0,3.0,3.0,35.0,0.774778059,White,Male,Married,Bachelors,6.0,Midwest,2.0,18-44,0.0,0.0,Religious
+474,4334848232,3.0,6.0,3.0,1.0,1.0,0.0,3.0,2.0,63.0,0.487835714,White,Female,Married,Some college/trade/associate,5.0,Midwest,2.0,45-64,0.0,0.0,Religious
+475,4334848235,4.0,7.0,4.0,5.0,0.0,4.0,1.0,4.0,68.0,0.386529179,Black,Female,Single,Bachelors,2.0,Midwest,4.0,65+,1.0,1.0,Religious
+476,4334848247,2.0,1.0,1.0,5.0,0.0,3.0,2.0,4.0,48.0,0.950807968,White,Male,Married,Some college/trade/associate,5.0,Midwest,3.0,45-64,1.0,1.0,Religious
+477,4334848269,3.0,6.0,3.0,4.0,0.0,0.0,2.0,2.0,40.0,0.608811405,White,Female,Married,Bachelors,5.0,Midwest,3.0,18-44,1.0,0.0,Religious
+478,4334848276,3.0,6.0,4.0,4.0,0.0,7.0,3.0,4.0,56.0,0.438174956,White,Male,Married,Bachelors,7.0,Midwest,2.0,45-64,1.0,1.0,Religious
+479,4334848280,2.0,2.0,2.0,4.0,0.0,0.0,2.0,4.0,26.0,1.077512061,White,Female,Single,Bachelors,4.0,Midwest,3.0,18-44,1.0,0.0,Religious
+480,4334848281,1.0,0.0,1.0,3.0,0.0,2.0,4.0,3.0,64.0,0.460700227,Hispanic,Female,Married,Bachelors,6.0,Midwest,1.0,45-64,0.0,0.0,Neither
+481,4334848283,2.0,0.0,3.0,,0.0,,3.0,4.0,35.0,3.815666833,White,Male,Single,HS or less,3.0,Midwest,2.0,18-44,,,Religious
+482,4334848293,1.0,2.0,4.0,5.0,0.0,3.0,1.0,4.0,54.0,0.527324203,White,Female,Divorced,Postgraduate,7.0,Midwest,4.0,45-64,1.0,1.0,Spiritual
+483,4334848294,4.0,6.0,4.0,2.0,0.0,3.0,3.0,2.0,28.0,1.077512061,White,Female,Divorced,Postgraduate,4.0,Midwest,2.0,18-44,0.0,1.0,Religious
+484,4334848299,3.0,2.0,4.0,3.0,1.0,2.0,4.0,2.0,59.0,0.487835714,White,Female,Married,Some college/trade/associate,5.0,Midwest,1.0,45-64,0.0,0.0,Religious
+485,4334848303,3.0,0.0,3.0,3.0,0.0,1.0,4.0,2.0,28.0,1.654117347,Black,Female,Domestic Partnership,Bachelors,4.0,Midwest,1.0,18-44,0.0,0.0,Religious
+486,4334848307,4.0,4.0,4.0,2.0,1.0,0.0,1.0,4.0,75.0,0.453997244,White,Male,Widowed,Some college/trade/associate,1.0,Midwest,4.0,65+,0.0,0.0,Religious
+487,4334848312,3.0,5.0,4.0,4.0,0.0,2.0,2.0,3.0,34.0,1.52666136,White,Female,Married,Some college/trade/associate,5.0,Midwest,3.0,18-44,1.0,0.0,Religious
+488,4334848316,2.0,1.0,1.0,3.0,0.0,0.0,3.0,3.0,56.0,2.157946558,White,Male,Married,HS or less,5.0,Midwest,2.0,45-64,0.0,0.0,Religious
+489,4334848323,3.0,6.0,3.0,4.0,0.0,0.0,1.0,1.0,61.0,0.487835714,White,Female,Married,Some college/trade/associate,4.0,Midwest,4.0,45-64,1.0,0.0,Religious
+490,4334848331,2.0,2.0,3.0,3.0,0.0,0.0,1.0,4.0,60.0,0.620823467,White,Male,Married,Some college/trade/associate,5.0,Midwest,4.0,45-64,0.0,0.0,Religious
+491,4334848338,1.0,6.0,4.0,4.0,0.0,5.0,1.0,4.0,35.0,0.862587883,White,Female,Married,Some college/trade/associate,4.0,Midwest,4.0,18-44,1.0,1.0,Spiritual
+492,4334848340,4.0,5.0,4.0,3.0,0.0,1.0,3.0,2.0,46.0,0.687458695,White,Female,Married,Bachelors,6.0,West,2.0,45-64,0.0,0.0,Religious
+493,4334848342,1.0,1.0,2.0,4.0,0.0,3.0,2.0,4.0,42.0,1.010057778,White,Male,Single,Bachelors,3.0,West,3.0,18-44,1.0,1.0,Spiritual
+494,4334848343,,6.0,4.0,3.0,0.0,3.0,2.0,4.0,65.0,0.356745647,White,Female,Widowed,Some college/trade/associate,5.0,Midwest,3.0,65+,0.0,1.0,
+495,4334848345,,4.0,3.0,5.0,1.0,5.0,1.0,4.0,56.0,0.438174956,White,Male,Married,Postgraduate,7.0,Midwest,4.0,45-64,1.0,1.0,
+496,4334848350,,3.0,3.0,4.0,1.0,3.0,2.0,4.0,71.0,0.267753466,White,Female,Married,Postgraduate,5.0,Midwest,3.0,65+,1.0,1.0,
+497,4334848357,1.0,2.0,1.0,4.0,0.0,3.0,1.0,4.0,55.0,0.432659868,Other,Male,Married,Postgraduate,6.0,Midwest,4.0,45-64,1.0,1.0,Neither
+498,4334848361,1.0,1.0,2.0,3.0,1.0,0.0,3.0,2.0,33.0,1.371250105,White,Male,Domestic Partnership,Bachelors,5.0,Midwest,2.0,18-44,0.0,0.0,Spiritual
+499,4334848373,1.0,0.0,2.0,4.0,0.0,4.0,3.0,3.0,24.0,1.077512061,White,Female,Single,Postgraduate,3.0,Midwest,2.0,18-44,1.0,1.0,Spiritual
+500,4334848382,4.0,6.0,4.0,3.0,0.0,0.0,2.0,3.0,33.0,1.077512061,White,Female,Married,Bachelors,5.0,Midwest,3.0,18-44,0.0,0.0,Religious
+501,4334848384,3.0,0.0,4.0,4.0,0.0,1.0,1.0,4.0,59.0,2.157946558,White,Male,Married,HS or less,5.0,Midwest,4.0,45-64,1.0,0.0,Religious
+502,4334848392,3.0,6.0,3.0,4.0,0.0,3.0,3.0,3.0,56.0,0.344312681,White,Female,Married,Bachelors,7.0,Midwest,2.0,45-64,1.0,1.0,Religious
+503,4334848397,2.0,1.0,3.0,3.0,1.0,0.0,3.0,2.0,56.0,0.487835714,White,Female,Married,Some college/trade/associate,6.0,Midwest,2.0,45-64,0.0,0.0,Religious
+504,4334848399,4.0,6.0,4.0,5.0,0.0,5.0,1.0,3.0,30.0,1.371250105,White,Male,Married,Bachelors,7.0,Midwest,4.0,18-44,1.0,1.0,Religious
+505,4334848406,1.0,2.0,3.0,4.0,0.0,5.0,3.0,4.0,65.0,0.267753466,White,Female,Married,Bachelors,6.0,Midwest,2.0,65+,1.0,1.0,Spiritual
+506,4334848414,1.0,3.0,3.0,5.0,0.0,2.0,2.0,2.0,26.0,1.371250105,White,Male,Single,Bachelors,6.0,Midwest,3.0,18-44,1.0,0.0,Spiritual
+507,4334848419,,6.0,4.0,5.0,0.0,4.0,3.0,4.0,72.0,0.320429611,White,Male,Married,Bachelors,5.0,Midwest,2.0,65+,1.0,1.0,
+508,4334848421,3.0,0.0,4.0,3.0,0.0,0.0,3.0,4.0,72.0,0.324519793,White,Female,Widowed,Postgraduate,5.0,South,2.0,65+,0.0,0.0,Religious
+509,4334848434,1.0,0.0,1.0,3.0,0.0,0.0,4.0,2.0,28.0,1.967640694,White,Other,Separated,Some college/trade/associate,4.0,South,1.0,18-44,0.0,0.0,Neither
+510,4334848435,1.0,0.0,3.0,2.0,0.0,4.0,2.0,2.0,55.0,0.746131034,Hispanic,Male,Divorced,Bachelors,5.0,South,3.0,45-64,0.0,1.0,Spiritual
+511,4334848456,1.0,0.0,4.0,3.0,1.0,0.0,4.0,1.0,31.0,1.94287499,Other,Female,Married,Some college/trade/associate,5.0,South,1.0,18-44,0.0,0.0,Spiritual
+512,4334848466,3.0,4.0,4.0,4.0,0.0,1.0,3.0,4.0,28.0,1.388753678,White,Female,Married,Bachelors,6.0,South,2.0,18-44,1.0,0.0,Religious
+513,4334848467,3.0,2.0,3.0,3.0,0.0,0.0,2.0,4.0,77.0,0.412986376,White,Male,Married,Bachelors,5.0,South,3.0,65+,0.0,0.0,Religious
+514,4334848470,1.0,0.0,1.0,4.0,0.0,0.0,4.0,1.0,28.0,1.388753678,White,Female,Married,Postgraduate,7.0,South,1.0,18-44,1.0,0.0,Neither
+515,4334848475,4.0,6.0,3.0,4.0,0.0,2.0,2.0,1.0,52.0,1.225450843,White,Male,Single,Some college/trade/associate,2.0,South,3.0,45-64,1.0,0.0,Religious
+516,4334848484,4.0,,4.0,,,0.0,2.0,4.0,73.0,0.585135299,White,Male,Married,Some college/trade/associate,,South,3.0,65+,,0.0,Religious
+517,4334848485,3.0,6.0,3.0,3.0,1.0,3.0,4.0,4.0,62.0,0.965207859,Black,Female,Divorced,Some college/trade/associate,2.0,South,1.0,45-64,0.0,1.0,Religious
+518,4334848504,3.0,1.0,3.0,3.0,1.0,1.0,3.0,3.0,61.0,0.56474271,White,Male,Married,Bachelors,6.0,South,2.0,45-64,0.0,0.0,Religious
+519,4334848511,3.0,6.0,4.0,3.0,0.0,4.0,2.0,4.0,63.0,0.620834346,,Female,Divorced,Some college/trade/associate,4.0,South,3.0,45-64,0.0,1.0,Religious
+520,4334848516,1.0,0.0,1.0,4.0,0.0,0.0,4.0,2.0,29.0,2.504034624,White,Male,Single,Some college/trade/associate,4.0,South,1.0,18-44,1.0,0.0,Neither
+521,4334848524,4.0,6.0,4.0,4.0,0.0,2.0,2.0,2.0,29.0,1.858192193,Hispanic,Female,Single,Postgraduate,6.0,South,3.0,18-44,1.0,0.0,Religious
+522,4334848526,3.0,5.0,3.0,2.0,1.0,2.0,3.0,3.0,73.0,2.033896545,White,Male,Married,HS or less,4.0,South,2.0,65+,0.0,0.0,Religious
+523,4334848536,1.0,0.0,1.0,4.0,0.0,0.0,3.0,3.0,65.0,0.412986376,White,Male,Married,Postgraduate,7.0,South,2.0,65+,1.0,0.0,Neither
+524,4334848541,1.0,0.0,3.0,4.0,1.0,0.0,4.0,2.0,68.0,0.584414768,Other,Male,Married,Some college/trade/associate,,West,1.0,65+,1.0,0.0,Spiritual
+525,4334848572,1.0,0.0,4.0,2.0,0.0,0.0,2.0,3.0,28.0,1.990268262,White,Female,Separated,Some college/trade/associate,1.0,West,3.0,18-44,0.0,0.0,Spiritual
+526,4334848573,4.0,6.0,4.0,4.0,0.0,4.0,2.0,4.0,66.0,0.417735656,White,Male,Married,Bachelors,,West,3.0,65+,1.0,1.0,Religious
+527,4334848577,2.0,0.0,2.0,4.0,1.0,2.0,2.0,4.0,27.0,1.787662697,White,Male,Married,Bachelors,5.0,West,3.0,18-44,1.0,0.0,Religious
+528,4334848592,1.0,0.0,1.0,3.0,1.0,0.0,4.0,4.0,66.0,1.616590962,White,Female,Widowed,HS or less,5.0,West,1.0,65+,0.0,0.0,Neither
+529,4334848593,1.0,0.0,1.0,4.0,0.0,4.0,4.0,1.0,25.0,1.765162285,Other,Male,Single,Postgraduate,5.0,West,1.0,18-44,1.0,1.0,Neither
+530,4334848596,3.0,6.0,3.0,4.0,0.0,6.0,3.0,3.0,72.0,0.591864266,White,Male,Married,Some college/trade/associate,7.0,West,2.0,65+,1.0,1.0,Religious
+531,4334848598,1.0,1.0,2.0,5.0,0.0,3.0,3.0,3.0,31.0,1.404724134,White,Female,Single,Bachelors,2.0,West,2.0,18-44,1.0,1.0,Spiritual
+532,4334848611,1.0,1.0,2.0,3.0,0.0,1.0,2.0,1.0,29.0,2.156429279,Black,Female,Single,Bachelors,6.0,West,3.0,18-44,0.0,0.0,Spiritual
+533,4334848612,2.0,1.0,3.0,4.0,0.0,,3.0,2.0,33.0,1.387043577,Other,Female,Married,Bachelors,5.0,West,2.0,18-44,1.0,,Religious
+534,4334848613,2.0,0.0,1.0,4.0,0.0,1.0,3.0,3.0,22.0,2.361837689,Hispanic,Male,Married,Bachelors,4.0,West,2.0,18-44,1.0,0.0,Religious
+535,4334848627,1.0,0.0,2.0,4.0,0.0,7.0,3.0,4.0,33.0,1.787662697,White,Male,Single,Postgraduate,7.0,West,2.0,18-44,1.0,1.0,Spiritual
+536,4334848631,2.0,2.0,2.0,5.0,0.0,5.0,3.0,4.0,29.0,1.879561121,Hispanic,Female,Married,Bachelors,7.0,West,2.0,18-44,1.0,1.0,Religious
+537,4334848632,1.0,0.0,3.0,4.0,0.0,0.0,2.0,3.0,33.0,2.500951175,Other,Male,Married,Some college/trade/associate,7.0,West,3.0,18-44,1.0,0.0,Spiritual
+538,4334848646,1.0,2.0,1.0,4.0,1.0,3.0,2.0,3.0,32.0,1.387043577,Other,Female,Domestic Partnership,Bachelors,6.0,West,3.0,18-44,1.0,1.0,Neither
+539,4334848648,1.0,0.0,2.0,3.0,0.0,0.0,4.0,2.0,51.0,0.874865203,White,Male,Married,Bachelors,7.0,West,1.0,45-64,0.0,0.0,Spiritual
+540,4334848653,1.0,0.0,2.0,4.0,0.0,2.0,2.0,4.0,34.0,1.404724134,White,Female,Married,Bachelors,7.0,West,3.0,18-44,1.0,0.0,Spiritual
+541,4334848662,2.0,0.0,2.0,4.0,0.0,2.0,1.0,3.0,31.0,1.404724134,White,Female,Domestic Partnership,Bachelors,7.0,West,4.0,18-44,1.0,0.0,Religious
+542,4334848667,3.0,6.0,3.0,4.0,0.0,1.0,1.0,4.0,25.0,3.671936505,Hispanic,Male,Single,Bachelors,5.0,West,4.0,18-44,1.0,0.0,Religious
+543,4334848676,1.0,0.0,2.0,3.0,0.0,4.0,3.0,4.0,76.0,0.328251722,White,Female,Single,Bachelors,5.0,West,2.0,65+,0.0,1.0,Spiritual
+544,4334848677,4.0,1.0,4.0,4.0,1.0,5.0,2.0,4.0,64.0,0.571237165,White,Male,Married,Bachelors,7.0,West,3.0,45-64,1.0,1.0,Religious
+545,4334848683,4.0,2.0,4.0,4.0,0.0,5.0,3.0,3.0,46.0,0.687458695,,Female,Married,Postgraduate,7.0,West,2.0,45-64,1.0,1.0,Religious
+546,4334848686,1.0,0.0,1.0,4.0,0.0,2.0,3.0,4.0,57.0,0.809351226,White,Male,Married,Some college/trade/associate,7.0,West,2.0,45-64,1.0,0.0,Neither
+547,4334848688,1.0,2.0,4.0,3.0,0.0,3.0,3.0,3.0,68.0,0.417735656,White,Male,Married,Postgraduate,6.0,West,2.0,65+,0.0,1.0,Spiritual
+548,4334848703,1.0,0.0,1.0,4.0,0.0,1.0,3.0,4.0,35.0,1.010057778,White,Male,Married,Postgraduate,7.0,West,2.0,18-44,1.0,0.0,Neither
+549,4334848705,1.0,0.0,2.0,3.0,1.0,2.0,2.0,3.0,67.0,0.328251722,White,Female,Divorced,Bachelors,2.0,West,3.0,65+,0.0,0.0,Spiritual
+550,4334848711,2.0,0.0,1.0,4.0,0.0,3.0,1.0,4.0,70.0,2.057286045,White,Male,Married,HS or less,4.0,West,4.0,65+,1.0,1.0,Religious
+551,4334848716,2.0,0.0,2.0,3.0,0.0,5.0,1.0,3.0,39.0,1.010057778,White,Male,Married,Bachelors,6.0,West,4.0,18-44,0.0,1.0,Religious
+552,4334848717,3.0,6.0,3.0,4.0,0.0,4.0,2.0,3.0,34.0,4.468918042,White,,Married,HS or less,5.0,West,3.0,18-44,1.0,1.0,Religious
+553,4334848719,3.0,3.0,4.0,2.0,0.0,0.0,4.0,2.0,64.0,0.56404729,Other,Male,Married,Bachelors,7.0,West,1.0,45-64,0.0,0.0,Religious
+554,4334848723,1.0,0.0,1.0,1.0,1.0,2.0,4.0,4.0,32.0,1.990268262,White,Female,Single,Some college/trade/associate,4.0,West,1.0,18-44,0.0,0.0,Neither
+555,4334848725,3.0,1.0,4.0,5.0,0.0,5.0,3.0,2.0,27.0,1.879561121,Hispanic,Female,Married,Bachelors,5.0,West,2.0,18-44,1.0,1.0,Religious
+556,4334848730,3.0,6.0,3.0,4.0,1.0,7.0,2.0,4.0,56.0,0.809351226,White,Male,Married,Some college/trade/associate,6.0,West,3.0,45-64,1.0,1.0,Religious
+557,4334848733,2.0,1.0,3.0,4.0,0.0,6.0,1.0,2.0,33.0,1.387043577,Other,Female,Married,Bachelors,7.0,West,4.0,18-44,1.0,1.0,Religious
+558,4334848740,3.0,4.0,3.0,3.0,0.0,0.0,3.0,3.0,21.0,1.990268262,White,Female,Single,Some college/trade/associate,1.0,West,2.0,18-44,0.0,0.0,Religious
+559,4334848744,2.0,3.0,2.0,3.0,1.0,0.0,2.0,3.0,56.0,3.685640638,White,Male,Domestic Partnership,HS or less,5.0,Northeast,3.0,45-64,0.0,0.0,Religious
+560,4334848753,3.0,,3.0,3.0,1.0,0.0,2.0,4.0,77.0,0.775399504,White,Male,Married,Some college/trade/associate,5.0,Northeast,3.0,65+,0.0,0.0,Religious
+561,4334848755,4.0,6.0,3.0,5.0,0.0,2.0,2.0,4.0,39.0,2.031392254,Black,Male,Married,Postgraduate,5.0,Northeast,3.0,18-44,1.0,0.0,Religious
+562,4334848767,1.0,0.0,1.0,3.0,0.0,2.0,2.0,4.0,51.0,1.146158137,White,Male,Married,Bachelors,7.0,Northeast,3.0,45-64,0.0,0.0,Neither
+563,4334848777,3.0,0.0,1.0,2.0,1.0,0.0,2.0,3.0,88.0,0.609299729,White,Female,Married,Some college/trade/associate,,Northeast,3.0,65+,0.0,0.0,Religious
+564,4334848778,3.0,0.0,3.0,4.0,0.0,4.0,3.0,3.0,41.0,1.323273502,White,Male,Married,Bachelors,7.0,Northeast,2.0,18-44,1.0,1.0,Religious
+565,4334848782,4.0,7.0,3.0,4.0,0.0,2.0,2.0,3.0,55.0,0.748376004,White,Male,Married,Postgraduate,7.0,Northeast,3.0,45-64,1.0,0.0,Religious
+566,4334848783,2.0,2.0,4.0,5.0,0.0,1.0,2.0,3.0,37.0,1.039812616,White,Female,Married,Postgraduate,7.0,Northeast,3.0,18-44,1.0,0.0,Religious
+567,4334848791,1.0,0.0,1.0,5.0,0.0,5.0,3.0,4.0,38.0,4.468918042,White,Female,Married,HS or less,6.0,Northeast,2.0,18-44,1.0,1.0,Neither
+568,4334848795,2.0,2.0,,3.0,0.0,2.0,2.0,4.0,69.0,0.775399504,White,Male,Married,Some college/trade/associate,,Northeast,3.0,65+,0.0,0.0,Religious
+569,4334848798,3.0,0.0,3.0,2.0,0.0,1.0,2.0,1.0,37.0,1.473247307,White,Female,Domestic Partnership,Some college/trade/associate,4.0,Northeast,3.0,18-44,0.0,0.0,Religious
+570,4334848799,4.0,6.0,3.0,3.0,1.0,2.0,2.0,2.0,69.0,0.430041543,White,Female,Married,Bachelors,6.0,Northeast,3.0,65+,0.0,0.0,Religious
+571,4334848800,1.0,0.0,2.0,3.0,1.0,3.0,4.0,2.0,77.0,0.775399504,White,Male,Divorced,Some college/trade/associate,3.0,Northeast,1.0,65+,0.0,1.0,Spiritual
+572,4334848804,2.0,0.0,2.0,3.0,1.0,3.0,3.0,3.0,58.0,3.685640638,White,Male,Divorced,HS or less,3.0,Northeast,2.0,45-64,0.0,1.0,Religious
+573,4334848822,4.0,7.0,4.0,5.0,1.0,2.0,2.0,2.0,60.0,2.896132678,White,Female,Married,HS or less,6.0,Northeast,3.0,45-64,1.0,0.0,Religious
+574,4334848830,3.0,6.0,3.0,4.0,0.0,3.0,2.0,4.0,75.0,0.775399504,White,Male,Married,Some college/trade/associate,4.0,Northeast,3.0,65+,1.0,1.0,Religious
+575,4334848831,3.0,6.0,3.0,4.0,0.0,3.0,1.0,4.0,67.0,0.430041543,White,Female,Divorced,Bachelors,5.0,Northeast,4.0,65+,1.0,1.0,Religious
+576,4334848850,1.0,0.0,1.0,3.0,0.0,0.0,3.0,3.0,24.0,2.312533531,Other,Male,Single,Bachelors,5.0,Northeast,2.0,18-44,0.0,0.0,Neither
+577,4334848853,2.0,3.0,3.0,3.0,0.0,2.0,2.0,4.0,62.0,1.060328483,White,Male,Married,,7.0,Northeast,3.0,45-64,0.0,0.0,Religious
+578,4334848865,2.0,2.0,2.0,5.0,0.0,0.0,3.0,3.0,44.0,1.971247089,Hispanic,Female,Married,Some college/trade/associate,7.0,Northeast,2.0,18-44,1.0,0.0,Religious
+579,4334848869,1.0,0.0,4.0,3.0,1.0,4.0,4.0,1.0,42.0,1.874865812,White,Male,Single,Some college/trade/associate,5.0,Northeast,1.0,18-44,0.0,1.0,Spiritual
+580,4334848882,3.0,6.0,3.0,3.0,0.0,5.0,2.0,3.0,61.0,1.060328483,White,Male,Married,Some college/trade/associate,7.0,Northeast,3.0,45-64,0.0,1.0,Religious
+581,4334848883,1.0,0.0,2.0,3.0,0.0,5.0,3.0,3.0,65.0,0.430041543,White,Female,Married,Postgraduate,5.0,Northeast,2.0,65+,0.0,1.0,Spiritual
+582,4334848889,2.0,1.0,2.0,4.0,0.0,0.0,1.0,1.0,70.0,0.430041543,White,Female,Married,Bachelors,6.0,Northeast,4.0,65+,1.0,0.0,Religious
+583,4334848892,1.0,0.0,1.0,4.0,0.0,1.0,2.0,4.0,56.0,0.748376004,White,Male,Single,Bachelors,5.0,Northeast,3.0,45-64,1.0,0.0,Neither
+584,4334848897,2.0,2.0,2.0,4.0,0.0,1.0,2.0,3.0,54.0,0.900637463,,Female,Married,Bachelors,6.0,Northeast,3.0,45-64,1.0,0.0,Religious
+585,4334848904,1.0,2.0,3.0,4.0,1.0,6.0,1.0,4.0,67.0,0.430041543,White,Female,Divorced,Postgraduate,5.0,Northeast,4.0,65+,1.0,1.0,Spiritual
+586,4334848909,1.0,0.0,1.0,4.0,0.0,3.0,4.0,4.0,55.0,0.748376004,White,Male,Married,Bachelors,7.0,Northeast,1.0,45-64,1.0,1.0,Neither
+587,4334848916,4.0,6.0,4.0,4.0,0.0,2.0,4.0,3.0,50.0,1.146158137,White,Male,Married,Postgraduate,7.0,Northeast,1.0,45-64,1.0,0.0,Religious
+588,4334848919,3.0,7.0,2.0,4.0,1.0,2.0,4.0,2.0,66.0,0.430041543,White,Female,Divorced,Postgraduate,4.0,Northeast,1.0,65+,1.0,0.0,Religious
+589,4334848922,2.0,0.0,1.0,3.0,1.0,0.0,2.0,4.0,67.0,0.430041543,White,Female,Married,Postgraduate,7.0,Northeast,3.0,65+,0.0,0.0,Religious
+590,4334848925,3.0,,3.0,4.0,1.0,1.0,2.0,4.0,71.0,0.430041543,White,Female,Divorced,Bachelors,5.0,Northeast,3.0,65+,1.0,0.0,Religious
+591,4334848928,1.0,2.0,,3.0,0.0,3.0,3.0,2.0,36.0,1.391299059,Hispanic,Female,Domestic Partnership,Bachelors,6.0,Northeast,2.0,18-44,0.0,1.0,
+592,4334848933,1.0,5.0,1.0,2.0,1.0,0.0,3.0,4.0,54.0,2.172853893,Hispanic,Male,Married,Some college/trade/associate,4.0,Northeast,2.0,45-64,0.0,0.0,Neither
+593,4334848935,3.0,2.0,4.0,2.0,1.0,0.0,2.0,,83.0,0.609299729,White,Female,Widowed,Some college/trade/associate,3.0,Northeast,3.0,65+,0.0,0.0,Religious
+594,4334848944,3.0,3.0,3.0,4.0,0.0,0.0,2.0,4.0,56.0,1.060328483,White,Male,Married,Some college/trade/associate,5.0,Northeast,3.0,45-64,1.0,0.0,Religious
+595,4334848945,3.0,0.0,2.0,4.0,0.0,0.0,1.0,4.0,48.0,1.759497759,Black,Male,Married,Postgraduate,6.0,Northeast,4.0,45-64,1.0,0.0,Religious
+596,4334848947,2.0,3.0,2.0,3.0,0.0,2.0,2.0,3.0,54.0,1.146158137,White,Male,Married,Bachelors,6.0,Northeast,3.0,45-64,0.0,0.0,Religious
+597,4334848948,2.0,0.0,2.0,3.0,,3.0,3.0,3.0,60.0,0.748376004,White,Male,Married,,4.0,Northeast,2.0,45-64,0.0,1.0,Religious
+598,4334848954,3.0,0.0,3.0,4.0,0.0,2.0,3.0,3.0,45.0,0.900637463,White,Female,Married,Postgraduate,4.0,Northeast,2.0,45-64,1.0,0.0,Religious
+599,4334848957,3.0,3.0,3.0,3.0,1.0,0.0,4.0,3.0,87.0,2.11789071,White,Female,Widowed,HS or less,4.0,Northeast,1.0,65+,0.0,0.0,Religious
+600,4334848959,2.0,2.0,2.0,5.0,0.0,7.0,2.0,4.0,50.0,0.900637463,White,Female,Married,Postgraduate,7.0,Northeast,3.0,45-64,1.0,1.0,Religious
+601,4334848964,3.0,6.0,4.0,4.0,0.0,5.0,3.0,4.0,73.0,0.430041543,White,Female,Married,Postgraduate,6.0,Northeast,2.0,65+,1.0,1.0,Religious
+602,4334848968,4.0,6.0,4.0,4.0,0.0,0.0,3.0,3.0,66.0,0.430041543,White,Female,Married,Postgraduate,,Northeast,2.0,65+,1.0,0.0,Religious
+603,4334848970,1.0,0.0,2.0,3.0,1.0,3.0,4.0,3.0,45.0,4.4355057,White,Female,Domestic Partnership,HS or less,4.0,Northeast,1.0,45-64,0.0,1.0,Spiritual
+604,4334848975,4.0,6.0,4.0,3.0,1.0,2.0,2.0,3.0,72.0,0.547274163,White,Male,Married,Bachelors,5.0,Northeast,3.0,65+,0.0,0.0,Religious
+605,4334848980,1.0,0.0,1.0,4.0,0.0,2.0,1.0,4.0,78.0,0.547274163,White,Male,Married,Postgraduate,6.0,Northeast,4.0,65+,1.0,0.0,Neither
+606,4334848982,4.0,6.0,4.0,3.0,1.0,3.0,3.0,2.0,41.0,1.039812616,White,Female,Married,Bachelors,6.0,Northeast,2.0,18-44,0.0,1.0,Religious
+607,4334848987,2.0,1.0,2.0,4.0,0.0,2.0,2.0,4.0,46.0,1.146158137,White,Male,Married,Bachelors,3.0,Northeast,3.0,45-64,1.0,0.0,Religious
+608,4334848994,3.0,5.0,3.0,4.0,0.0,2.0,1.0,3.0,62.0,0.83319354,White,Female,Married,Some college/trade/associate,6.0,Northeast,4.0,45-64,1.0,0.0,Religious
+609,4334849010,,7.0,,3.0,0.0,5.0,3.0,,69.0,0.66016818,Black,Female,Divorced,Bachelors,1.0,Northeast,2.0,65+,0.0,1.0,
+610,4334849012,3.0,4.0,4.0,2.0,1.0,0.0,4.0,2.0,48.0,0.900637463,White,Female,Married,Bachelors,6.0,Northeast,1.0,45-64,0.0,0.0,Religious
+611,4334849013,2.0,0.0,2.0,3.0,0.0,1.0,4.0,3.0,42.0,1.473247307,White,Female,Divorced,Some college/trade/associate,4.0,Northeast,1.0,18-44,0.0,0.0,Religious
+612,4334849022,4.0,3.0,4.0,4.0,0.0,7.0,1.0,4.0,67.0,2.695243946,White,Male,Married,HS or less,5.0,Northeast,4.0,65+,1.0,1.0,Religious
+613,4334849028,3.0,6.0,3.0,3.0,1.0,0.0,2.0,4.0,56.0,1.060328483,White,Male,Married,Some college/trade/associate,3.0,Northeast,3.0,45-64,0.0,0.0,Religious
+614,4334849032,4.0,6.0,4.0,3.0,0.0,0.0,2.0,4.0,77.0,0.609299729,White,Female,Married,Some college/trade/associate,3.0,Northeast,3.0,65+,0.0,0.0,Religious
+615,4334849040,1.0,0.0,4.0,4.0,0.0,2.0,2.0,4.0,74.0,0.609299729,White,Female,Single,Some college/trade/associate,5.0,Northeast,3.0,65+,1.0,0.0,Spiritual
+616,4334849047,3.0,6.0,3.0,4.0,0.0,2.0,2.0,4.0,67.0,0.609299729,White,Female,Married,Some college/trade/associate,6.0,Northeast,3.0,65+,1.0,0.0,Religious
+617,4334849048,3.0,2.0,3.0,4.0,1.0,0.0,3.0,3.0,52.0,1.146158137,White,Male,Married,Bachelors,5.0,Northeast,2.0,45-64,1.0,0.0,Religious
+618,4334849050,3.0,7.0,4.0,2.0,1.0,0.0,3.0,3.0,57.0,0.902754155,Black,Female,Married,Bachelors,4.0,Northeast,2.0,45-64,0.0,0.0,Religious
+619,4334849052,3.0,7.0,3.0,4.0,0.0,,2.0,1.0,78.0,0.775399504,White,Male,Married,,4.0,Northeast,3.0,65+,1.0,,Religious
+620,4334849056,3.0,0.0,4.0,3.0,0.0,0.0,2.0,4.0,54.0,1.276058491,White,Female,Divorced,Some college/trade/associate,6.0,Northeast,3.0,45-64,0.0,0.0,Religious
+621,4334849057,4.0,6.0,4.0,4.0,1.0,4.0,4.0,3.0,63.0,0.588064984,White,Female,Married,Bachelors,5.0,Northeast,1.0,45-64,1.0,1.0,Religious
+622,4334849060,1.0,0.0,1.0,4.0,1.0,3.0,1.0,4.0,44.0,1.323273502,White,Male,Single,Bachelors,5.0,Northeast,4.0,18-44,1.0,1.0,Neither
+623,4334849064,3.0,6.0,3.0,3.0,1.0,0.0,3.0,4.0,85.0,2.11789071,White,Female,Widowed,HS or less,3.0,Northeast,2.0,65+,0.0,0.0,Religious
+624,4334849066,2.0,0.0,2.0,1.0,1.0,0.0,4.0,1.0,63.0,2.896132678,White,Female,Divorced,HS or less,3.0,Northeast,1.0,45-64,0.0,0.0,Religious
+625,4334849075,3.0,1.0,4.0,5.0,0.0,7.0,3.0,4.0,71.0,0.609299729,White,Female,Married,Some college/trade/associate,4.0,Northeast,2.0,65+,1.0,1.0,Religious
+626,4334849089,3.0,5.0,3.0,5.0,0.0,5.0,2.0,4.0,57.0,0.588064984,White,Female,Married,Postgraduate,7.0,Northeast,3.0,45-64,1.0,1.0,Religious
+627,4334849092,4.0,6.0,3.0,4.0,0.0,0.0,2.0,4.0,62.0,0.588064984,,Female,Married,Bachelors,5.0,Northeast,3.0,45-64,1.0,0.0,Religious
+628,4334849097,2.0,1.0,3.0,4.0,0.0,4.0,2.0,3.0,51.0,0.919004852,White,Female,Married,Bachelors,5.0,South,3.0,45-64,1.0,1.0,Religious
+629,4334849107,2.0,3.0,2.0,3.0,0.0,0.0,1.0,3.0,41.0,1.06101831,White,Female,Married,Postgraduate,7.0,South,4.0,18-44,0.0,0.0,Religious
+630,4334849115,1.0,0.0,1.0,4.0,0.0,4.0,1.0,3.0,48.0,0.919004852,White,Female,Divorced,Postgraduate,6.0,South,4.0,45-64,1.0,1.0,Neither
+631,4334849116,4.0,6.0,4.0,5.0,1.0,3.0,1.0,4.0,65.0,0.558435144,White,Male,Married,Bachelors,6.0,South,4.0,65+,1.0,1.0,Religious
+632,4334849118,4.0,6.0,4.0,4.0,0.0,2.0,2.0,4.0,76.0,0.43881171,White,Female,Divorced,Postgraduate,5.0,South,3.0,65+,1.0,0.0,Religious
+633,4334849127,3.0,0.0,3.0,3.0,1.0,0.0,2.0,4.0,88.0,2.750210119,White,Male,Widowed,HS or less,7.0,South,3.0,65+,0.0,0.0,Religious
+634,4334849133,1.0,1.0,2.0,4.0,0.0,1.0,3.0,3.0,43.0,1.06101831,White,Female,Married,Postgraduate,6.0,South,2.0,18-44,1.0,0.0,Spiritual
+635,4334849134,1.0,0.0,1.0,4.0,0.0,2.0,3.0,3.0,66.0,0.558435144,White,Male,Married,Postgraduate,4.0,South,2.0,65+,1.0,0.0,Neither
+636,4334849138,4.0,3.0,4.0,3.0,0.0,5.0,4.0,2.0,55.0,0.600057843,White,Female,Widowed,Bachelors,3.0,South,1.0,45-64,0.0,1.0,Religious
+637,4334849139,1.0,0.0,2.0,3.0,0.0,1.0,2.0,3.0,79.0,0.558435144,White,Male,Widowed,Bachelors,3.0,South,3.0,65+,0.0,0.0,Spiritual
+638,4334849140,4.0,6.0,4.0,3.0,1.0,4.0,2.0,4.0,70.0,0.558435144,White,Male,Married,Bachelors,3.0,South,3.0,65+,0.0,1.0,Religious
+639,4334849145,1.0,0.0,1.0,3.0,1.0,0.0,1.0,4.0,84.0,0.43881171,White,Female,Married,Bachelors,6.0,South,4.0,65+,0.0,0.0,Neither
+640,4334849148,1.0,0.0,1.0,4.0,0.0,0.0,2.0,4.0,66.0,0.558435144,White,Male,Married,Postgraduate,6.0,South,3.0,65+,1.0,0.0,Neither
+641,4334849154,2.0,0.0,2.0,4.0,0.0,2.0,2.0,4.0,67.0,0.621725645,White,Female,Married,Some college/trade/associate,5.0,South,3.0,65+,1.0,0.0,Religious
+642,4334849160,1.0,0.0,1.0,3.0,1.0,0.0,3.0,3.0,71.0,0.79121282,White,Male,Married,Some college/trade/associate,5.0,South,2.0,65+,0.0,0.0,Neither
+643,4334849162,4.0,6.0,3.0,4.0,0.0,3.0,3.0,4.0,,0.621725645,White,Female,Married,Some college/trade/associate,,South,2.0,,1.0,1.0,Religious
+644,4334849166,3.0,0.0,2.0,3.0,1.0,2.0,2.0,4.0,81.0,0.79121282,White,Male,Married,Some college/trade/associate,5.0,South,3.0,65+,0.0,0.0,Religious
+645,4334849169,1.0,3.0,1.0,4.0,1.0,6.0,3.0,3.0,78.0,0.558435144,White,Male,Married,Bachelors,6.0,South,2.0,65+,1.0,1.0,Neither
+646,4334849170,4.0,6.0,4.0,4.0,0.0,4.0,2.0,4.0,66.0,0.43881171,White,,Married,Postgraduate,7.0,South,3.0,65+,1.0,1.0,Religious
+647,4334849175,3.0,0.0,3.0,3.0,0.0,0.0,3.0,4.0,67.0,0.79121282,White,Male,Married,Some college/trade/associate,6.0,South,2.0,65+,0.0,0.0,Religious
+648,4334849184,3.0,6.0,4.0,3.0,1.0,0.0,1.0,3.0,83.0,2.750210119,White,Other,Divorced,HS or less,2.0,South,4.0,65+,0.0,0.0,Religious
+649,4334849187,4.0,6.0,4.0,4.0,0.0,3.0,3.0,4.0,54.0,0.919004852,White,Female,Married,Postgraduate,5.0,South,2.0,45-64,1.0,1.0,Religious
+650,4334849190,1.0,7.0,4.0,3.0,0.0,1.0,3.0,3.0,47.0,1.636183369,Other,Male,Married,,7.0,South,2.0,45-64,0.0,0.0,Spiritual
+651,4334849193,2.0,0.0,2.0,2.0,1.0,0.0,2.0,3.0,45.0,1.657039694,White,Male,Single,Some college/trade/associate,2.0,South,3.0,45-64,0.0,0.0,Religious
+652,4334849196,1.0,0.0,1.0,4.0,0.0,7.0,2.0,3.0,60.0,0.763638209,White,Male,Married,Postgraduate,6.0,South,3.0,45-64,1.0,1.0,Neither
+653,4334849197,3.0,0.0,4.0,2.0,1.0,1.0,4.0,1.0,67.0,0.79121282,White,Male,Domestic Partnership,Some college/trade/associate,4.0,South,1.0,65+,0.0,0.0,Religious
+654,4334849199,3.0,3.0,3.0,3.0,0.0,0.0,2.0,4.0,42.0,1.350260032,White,Male,Married,Postgraduate,7.0,South,3.0,18-44,0.0,0.0,Religious
+655,4334849209,4.0,6.0,4.0,1.0,1.0,0.0,4.0,4.0,67.0,2.161082477,White,Female,Married,HS or less,3.0,South,1.0,65+,0.0,0.0,Religious
+656,4334849213,4.0,6.0,4.0,5.0,0.0,5.0,2.0,4.0,58.0,0.763638209,White,Male,Married,Postgraduate,6.0,South,3.0,45-64,1.0,1.0,Religious
+657,4334849217,2.0,0.0,2.0,4.0,0.0,1.0,3.0,4.0,52.0,0.919004852,White,Female,Married,Postgraduate,6.0,South,2.0,45-64,1.0,0.0,Religious
+658,4334849220,2.0,5.0,2.0,3.0,0.0,0.0,2.0,3.0,36.0,1.913101386,White,Male,Married,Some college/trade/associate,5.0,South,3.0,18-44,0.0,0.0,Religious
+659,4334849224,1.0,0.0,1.0,5.0,0.0,7.0,1.0,4.0,51.0,0.919004852,White,Female,Divorced,Bachelors,6.0,South,4.0,45-64,1.0,1.0,Neither
+660,4334849228,3.0,7.0,3.0,3.0,0.0,0.0,3.0,4.0,71.0,4.221920506,Black,Male,Married,HS or less,5.0,South,2.0,65+,0.0,0.0,Religious
+661,4334849234,1.0,0.0,2.0,3.0,0.0,2.0,4.0,3.0,44.0,1.06101831,White,Female,Single,Bachelors,4.0,South,1.0,18-44,0.0,0.0,Spiritual
+662,4334849238,2.0,0.0,2.0,2.0,1.0,1.0,3.0,3.0,63.0,0.850185493,White,Female,Married,Some college/trade/associate,7.0,South,2.0,45-64,0.0,0.0,Religious
+663,4334849240,1.0,0.0,3.0,4.0,0.0,7.0,1.0,4.0,65.0,0.433288607,Other,Female,Married,Bachelors,7.0,South,4.0,65+,1.0,1.0,Spiritual
+664,4334849252,1.0,0.0,,4.0,0.0,3.0,1.0,3.0,69.0,0.558435144,White,Male,Married,Postgraduate,7.0,South,4.0,65+,1.0,1.0,
+665,4334849256,3.0,2.0,2.0,4.0,0.0,1.0,3.0,3.0,67.0,2.161082477,White,Female,Married,HS or less,4.0,South,2.0,65+,1.0,0.0,Religious
+666,4334849265,,5.0,,4.0,0.0,4.0,1.0,4.0,74.0,0.621725645,White,Female,Widowed,Some college/trade/associate,6.0,South,4.0,65+,1.0,1.0,
+667,4334849266,1.0,3.0,3.0,2.0,1.0,0.0,3.0,4.0,75.0,0.43881171,White,Female,Married,Bachelors,7.0,South,2.0,65+,0.0,0.0,Spiritual
+668,4334849275,1.0,0.0,2.0,4.0,0.0,1.0,2.0,4.0,63.0,0.763638209,White,Male,Single,Postgraduate,5.0,South,3.0,45-64,1.0,0.0,Spiritual
+669,4334849276,4.0,6.0,4.0,4.0,0.0,5.0,2.0,3.0,50.0,0.919004852,White,Female,Married,Postgraduate,7.0,South,3.0,45-64,1.0,1.0,Religious
+670,4334849293,,3.0,,3.0,0.0,4.0,2.0,4.0,48.0,1.169532617,White,Male,Single,Bachelors,4.0,South,3.0,45-64,0.0,1.0,
+671,4334849295,3.0,6.0,4.0,3.0,0.0,3.0,3.0,3.0,78.0,2.161082477,White,Female,Married,HS or less,5.0,South,2.0,65+,0.0,1.0,Religious
+672,4334849297,1.0,0.0,3.0,4.0,0.0,2.0,2.0,4.0,70.0,0.558435144,White,Male,Married,Postgraduate,5.0,South,3.0,65+,1.0,0.0,Spiritual
+673,4334849298,1.0,1.0,1.0,5.0,0.0,7.0,3.0,4.0,68.0,0.558435144,White,Male,Married,Postgraduate,6.0,South,2.0,65+,1.0,1.0,Neither
+674,4334849301,3.0,,3.0,3.0,1.0,0.0,3.0,3.0,,0.621725645,White,Female,,Some college/trade/associate,6.0,South,2.0,,0.0,0.0,Religious
+675,4334849303,3.0,0.0,3.0,3.0,1.0,3.0,1.0,3.0,78.0,0.79121282,White,Male,Married,Some college/trade/associate,4.0,South,4.0,65+,0.0,1.0,Religious
+676,4334849304,1.0,0.0,1.0,3.0,1.0,2.0,3.0,3.0,30.0,1.877855798,White,Female,Single,Bachelors,4.0,South,2.0,18-44,0.0,0.0,Neither
+677,4334849311,3.0,5.0,3.0,3.0,1.0,0.0,3.0,4.0,70.0,0.79121282,White,Male,Married,Some college/trade/associate,6.0,South,2.0,65+,0.0,0.0,Religious
+678,4334849312,3.0,2.0,3.0,4.0,0.0,1.0,1.0,4.0,86.0,0.558435144,White,Male,Widowed,Bachelors,5.0,South,4.0,65+,1.0,0.0,Religious
+679,4334849318,4.0,6.0,4.0,4.0,0.0,0.0,1.0,4.0,43.0,1.913101386,White,Male,Married,Some college/trade/associate,7.0,South,4.0,18-44,1.0,0.0,Religious
+680,4334849320,4.0,0.0,4.0,4.0,1.0,5.0,2.0,4.0,66.0,0.79121282,White,Male,Widowed,Some college/trade/associate,3.0,South,3.0,65+,1.0,1.0,Religious
+681,4334849322,2.0,3.0,2.0,4.0,0.0,3.0,3.0,4.0,74.0,0.43881171,White,Female,Widowed,Bachelors,7.0,South,2.0,65+,1.0,1.0,Religious
+682,4334849326,4.0,5.0,4.0,3.0,0.0,2.0,3.0,4.0,69.0,3.317535034,Black,Female,Widowed,HS or less,2.0,South,2.0,65+,0.0,0.0,Religious
+683,4334849327,3.0,6.0,4.0,5.0,0.0,2.0,1.0,4.0,57.0,0.850185493,White,Female,Married,Some college/trade/associate,6.0,South,4.0,45-64,1.0,0.0,Religious
+684,4334849329,2.0,4.0,2.0,4.0,0.0,4.0,3.0,3.0,26.0,2.389773678,White,Male,Married,Postgraduate,6.0,South,2.0,18-44,1.0,1.0,Religious
+685,4334849331,4.0,6.0,4.0,4.0,1.0,0.0,2.0,4.0,94.0,0.43881171,White,Female,Widowed,Bachelors,,South,3.0,65+,1.0,0.0,Religious
+686,4334849346,4.0,6.0,4.0,4.0,0.0,1.0,3.0,4.0,60.0,0.850185493,White,Female,Married,Some college/trade/associate,3.0,South,2.0,45-64,1.0,0.0,Religious
+687,4334849347,3.0,0.0,4.0,3.0,0.0,0.0,2.0,3.0,62.0,1.305142303,Black,Female,Married,Some college/trade/associate,5.0,South,3.0,45-64,0.0,0.0,Religious
+688,4334849367,1.0,5.0,4.0,3.0,1.0,0.0,3.0,2.0,55.0,0.763638209,White,Male,Married,Bachelors,5.0,South,2.0,45-64,0.0,0.0,Spiritual
+689,4334849376,3.0,6.0,4.0,3.0,1.0,2.0,2.0,4.0,73.0,0.587142634,Hispanic,Female,Married,Postgraduate,6.0,South,3.0,65+,0.0,0.0,Religious
+690,4334849377,3.0,5.0,4.0,4.0,1.0,2.0,1.0,4.0,62.0,1.081952574,White,Male,Married,Some college/trade/associate,4.0,South,4.0,45-64,1.0,0.0,Religious
+691,4334849390,1.0,0.0,1.0,4.0,0.0,4.0,3.0,4.0,72.0,0.558435144,White,Male,Single,Postgraduate,3.0,South,2.0,65+,1.0,1.0,Neither
+692,4334849394,3.0,0.0,3.0,4.0,0.0,0.0,2.0,3.0,56.0,1.081952574,White,Male,Married,Some college/trade/associate,6.0,South,3.0,45-64,1.0,0.0,Religious
+693,4334849398,2.0,2.0,1.0,4.0,1.0,0.0,3.0,4.0,73.0,0.621725645,White,Female,Domestic Partnership,Some college/trade/associate,,South,2.0,65+,1.0,0.0,Religious
+694,4334849400,2.0,1.0,3.0,4.0,0.0,2.0,1.0,4.0,55.0,1.081952574,White,Male,Single,Some college/trade/associate,5.0,South,4.0,45-64,1.0,0.0,Religious
+695,4334849403,2.0,0.0,2.0,4.0,0.0,0.0,2.0,3.0,61.0,1.447683529,Hispanic,Male,Married,Some college/trade/associate,4.0,South,3.0,45-64,1.0,0.0,Religious
+696,4334849405,3.0,4.0,3.0,4.0,1.0,3.0,1.0,4.0,77.0,0.79121282,White,Male,Married,,5.0,South,4.0,65+,1.0,1.0,Religious
+697,4334849406,4.0,1.0,2.0,3.0,1.0,0.0,3.0,4.0,94.0,0.857268603,,Male,Widowed,Bachelors,5.0,South,2.0,65+,0.0,0.0,Religious
+698,4334849417,3.0,3.0,4.0,4.0,0.0,7.0,3.0,3.0,55.0,0.850185493,White,Female,Married,Some college/trade/associate,6.0,South,2.0,45-64,1.0,1.0,Religious
+699,4334849425,3.0,6.0,3.0,3.0,0.0,3.0,2.0,4.0,,1.081952574,White,Male,Married,Some college/trade/associate,,South,3.0,,0.0,1.0,Religious
+700,4334849434,3.0,6.0,3.0,3.0,0.0,0.0,4.0,3.0,72.0,0.558435144,White,Male,Single,Bachelors,3.0,South,1.0,65+,0.0,0.0,Religious
+701,4334849447,1.0,0.0,3.0,4.0,0.0,2.0,3.0,3.0,47.0,0.919004852,White,Female,Married,Bachelors,6.0,South,2.0,45-64,1.0,0.0,Spiritual
+702,4334849450,2.0,3.0,4.0,3.0,0.0,5.0,3.0,2.0,32.0,3.157339218,Hispanic,Male,Married,Bachelors,6.0,South,2.0,18-44,0.0,1.0,Religious
+703,4334849452,4.0,6.0,4.0,3.0,1.0,1.0,3.0,3.0,91.0,2.750210119,White,Male,Married,HS or less,3.0,South,2.0,65+,0.0,0.0,Religious
+704,4334849458,3.0,,3.0,4.0,1.0,4.0,3.0,3.0,70.0,2.750210119,White,Male,Married,HS or less,4.0,South,2.0,65+,1.0,1.0,Religious
+705,4334849459,1.0,0.0,2.0,4.0,1.0,3.0,2.0,4.0,81.0,0.79121282,White,Male,Married,Some college/trade/associate,4.0,South,3.0,65+,1.0,1.0,Spiritual
+706,4334849463,2.0,2.0,3.0,5.0,0.0,6.0,3.0,4.0,48.0,2.217166567,Hispanic,Male,Divorced,Some college/trade/associate,2.0,South,2.0,45-64,1.0,1.0,Religious
+707,4334849468,3.0,1.0,4.0,4.0,0.0,7.0,3.0,4.0,37.0,1.503292367,White,Female,Married,Some college/trade/associate,5.0,South,2.0,18-44,1.0,1.0,Religious
+708,4334849472,1.0,0.0,1.0,3.0,0.0,3.0,4.0,3.0,53.0,1.657039694,White,Male,Domestic Partnership,Some college/trade/associate,6.0,South,1.0,45-64,0.0,1.0,Neither
+709,4334849473,2.0,0.0,2.0,4.0,0.0,3.0,2.0,4.0,60.0,1.081952574,White,Male,Married,Some college/trade/associate,7.0,South,3.0,45-64,1.0,1.0,Religious
+710,4334849485,4.0,6.0,4.0,3.0,1.0,0.0,2.0,3.0,75.0,0.621725645,White,Female,Married,Some college/trade/associate,4.0,South,3.0,65+,0.0,0.0,Religious
+711,4334849487,3.0,0.0,3.0,3.0,0.0,0.0,3.0,4.0,51.0,4.468918042,Hispanic,,Married,,5.0,South,2.0,45-64,0.0,0.0,Religious
+712,4334849491,3.0,2.0,3.0,4.0,0.0,2.0,2.0,4.0,66.0,2.161082477,White,Female,Married,HS or less,5.0,South,3.0,65+,1.0,0.0,Religious
+713,4334849494,3.0,2.0,3.0,3.0,1.0,0.0,2.0,3.0,71.0,0.79121282,White,Male,Married,Some college/trade/associate,5.0,South,3.0,65+,0.0,0.0,Religious
+714,4334849497,4.0,6.0,3.0,3.0,1.0,0.0,3.0,3.0,67.0,0.558435144,White,Male,Married,,5.0,South,2.0,65+,0.0,0.0,Religious
+715,4334849501,3.0,5.0,3.0,3.0,1.0,3.0,4.0,4.0,76.0,0.79121282,White,Male,Married,Some college/trade/associate,4.0,South,1.0,65+,0.0,1.0,Religious
+716,4334849505,3.0,2.0,3.0,3.0,1.0,0.0,4.0,2.0,62.0,0.600057843,White,Female,Widowed,Postgraduate,5.0,South,1.0,45-64,0.0,0.0,Religious
+717,4334849516,2.0,0.0,4.0,2.0,1.0,4.0,3.0,4.0,35.0,1.484371182,Other,Female,Separated,Some college/trade/associate,4.0,South,2.0,18-44,0.0,1.0,Religious
+718,4334849517,4.0,,4.0,2.0,1.0,0.0,3.0,4.0,87.0,2.161082477,White,Female,Widowed,HS or less,,South,2.0,65+,0.0,0.0,Religious
+719,4334849526,3.0,0.0,3.0,1.0,1.0,2.0,4.0,2.0,64.0,3.760804729,White,Male,Married,HS or less,3.0,South,1.0,45-64,0.0,0.0,Religious
+720,4334849542,3.0,6.0,3.0,4.0,0.0,4.0,3.0,4.0,47.0,1.169532617,White,Male,Widowed,Postgraduate,7.0,South,2.0,45-64,1.0,1.0,Religious
+721,4334849545,3.0,5.0,3.0,4.0,1.0,1.0,2.0,4.0,78.0,0.558435144,White,Male,Married,Postgraduate,5.0,South,3.0,65+,1.0,0.0,Religious
+722,4334849552,4.0,2.0,4.0,3.0,0.0,0.0,4.0,1.0,81.0,0.621725645,White,Female,Married,Some college/trade/associate,4.0,South,1.0,65+,0.0,0.0,Religious
+723,4334849563,4.0,3.0,3.0,3.0,,2.0,2.0,4.0,60.0,1.06833458,Other,Male,Divorced,Some college/trade/associate,3.0,South,3.0,45-64,0.0,0.0,Religious
+724,4334849568,3.0,6.0,3.0,4.0,,4.0,3.0,4.0,50.0,1.657039694,White,Male,Single,Some college/trade/associate,2.0,South,2.0,45-64,1.0,1.0,Religious
+725,4334849577,3.0,5.0,4.0,4.0,0.0,1.0,3.0,2.0,66.0,0.558435144,White,Male,Widowed,Bachelors,4.0,South,2.0,65+,1.0,0.0,Religious
+726,4334849582,2.0,0.0,,2.0,1.0,3.0,4.0,,26.0,4.468918042,White,Female,Single,HS or less,1.0,South,1.0,18-44,0.0,1.0,Religious
+727,4334849591,1.0,0.0,1.0,3.0,1.0,1.0,3.0,3.0,39.0,1.350260032,White,Male,Married,Postgraduate,6.0,South,2.0,18-44,0.0,0.0,Neither
+728,4334849606,3.0,6.0,3.0,4.0,0.0,0.0,2.0,4.0,62.0,0.600057843,White,Female,Widowed,Bachelors,,South,3.0,45-64,1.0,0.0,Religious
+729,4334849607,3.0,2.0,3.0,5.0,0.0,6.0,2.0,2.0,19.0,3.3859251,White,Male,Single,,5.0,South,3.0,18-44,1.0,1.0,Religious
+730,4334849609,3.0,6.0,3.0,3.0,1.0,1.0,2.0,4.0,58.0,0.600057843,White,Female,Married,Bachelors,,South,3.0,45-64,0.0,0.0,Religious
+731,4334849610,4.0,0.0,4.0,3.0,1.0,0.0,1.0,2.0,88.0,0.79121282,White,Male,Married,Some college/trade/associate,3.0,South,4.0,65+,0.0,0.0,Religious
+732,4334849616,4.0,7.0,4.0,3.0,1.0,2.0,3.0,3.0,61.0,2.955195729,White,Female,Married,HS or less,5.0,South,2.0,45-64,0.0,0.0,Religious
+733,4334849620,3.0,5.0,3.0,4.0,0.0,5.0,3.0,4.0,69.0,0.558435144,White,Male,Married,Postgraduate,7.0,South,2.0,65+,1.0,1.0,Religious
+734,4334849626,1.0,0.0,1.0,3.0,0.0,1.0,4.0,3.0,47.0,0.713041361,White,Female,Married,Postgraduate,7.0,Midwest,1.0,45-64,0.0,0.0,Neither
+735,4334849628,3.0,6.0,3.0,5.0,0.0,7.0,2.0,4.0,52.0,0.713041361,White,Female,Married,Bachelors,7.0,Midwest,3.0,45-64,1.0,1.0,Religious
+736,4334849631,3.0,3.0,3.0,5.0,0.0,4.0,3.0,2.0,41.0,1.484345172,White,Male,Single,Some college/trade/associate,6.0,Midwest,2.0,18-44,1.0,1.0,Religious
+737,4334849634,1.0,0.0,1.0,4.0,0.0,2.0,2.0,3.0,48.0,0.9074219,White,Male,Married,Postgraduate,7.0,Midwest,3.0,45-64,1.0,0.0,Neither
+738,4334849638,2.0,1.0,2.0,5.0,0.0,1.0,3.0,4.0,68.0,0.482387116,White,Female,Married,Some college/trade/associate,5.0,Midwest,2.0,65+,1.0,0.0,Religious
+739,4334849645,3.0,2.0,3.0,2.0,0.0,0.0,3.0,3.0,71.0,1.676749786,White,Female,Married,HS or less,,Midwest,2.0,65+,0.0,0.0,Religious
+740,4334849650,4.0,1.0,4.0,3.0,1.0,0.0,3.0,3.0,72.0,1.676749786,White,Female,Married,HS or less,3.0,Midwest,2.0,65+,0.0,0.0,Religious
+741,4334849651,3.0,3.0,3.0,4.0,0.0,1.0,3.0,4.0,92.0,1.676749786,White,Female,Widowed,HS or less,2.0,Midwest,2.0,65+,1.0,0.0,Religious
+742,4334849652,4.0,6.0,4.0,4.0,1.0,0.0,2.0,4.0,73.0,1.676749786,White,Female,Married,HS or less,6.0,Midwest,3.0,65+,1.0,0.0,Religious
+743,4334849657,3.0,5.0,4.0,4.0,0.0,6.0,2.0,4.0,56.0,0.622953232,Hispanic,Female,Married,Bachelors,7.0,Midwest,3.0,45-64,1.0,1.0,Religious
+744,4334849660,1.0,1.0,2.0,4.0,0.0,0.0,1.0,4.0,68.0,0.34046708,White,Female,Divorced,Bachelors,5.0,Midwest,4.0,65+,1.0,0.0,Spiritual
+745,4334849661,1.0,0.0,2.0,5.0,0.0,2.0,3.0,4.0,43.0,0.823227362,White,Female,Married,Bachelors,7.0,Midwest,2.0,18-44,1.0,0.0,Spiritual
+746,4334849662,3.0,6.0,3.0,3.0,0.0,0.0,4.0,3.0,74.0,0.34046708,White,Female,Widowed,Bachelors,5.0,Midwest,1.0,65+,0.0,0.0,Religious
+747,4334849674,3.0,7.0,3.0,4.0,0.0,3.0,3.0,4.0,74.0,2.133844626,White,Male,Married,HS or less,2.0,Midwest,2.0,65+,1.0,1.0,Religious
+748,4334849675,2.0,2.0,2.0,3.0,0.0,1.0,2.0,4.0,61.0,0.46557541,White,Female,Married,Bachelors,5.0,Midwest,3.0,45-64,0.0,0.0,Religious
+749,4334849676,2.0,2.0,2.0,5.0,0.0,0.0,1.0,3.0,69.0,0.61388954,White,Male,Married,Some college/trade/associate,5.0,Midwest,4.0,65+,1.0,0.0,Religious
+750,4334849682,3.0,0.0,3.0,3.0,1.0,0.0,1.0,4.0,79.0,0.61388954,White,Male,Married,Some college/trade/associate,3.0,Midwest,4.0,65+,0.0,0.0,Religious
+751,4334849685,2.0,0.0,2.0,3.0,1.0,0.0,2.0,4.0,59.0,0.839469926,White,Male,Married,Some college/trade/associate,5.0,Midwest,3.0,45-64,0.0,0.0,Religious
+752,4334849692,1.0,0.0,4.0,4.0,0.0,2.0,2.0,3.0,54.0,0.713041361,White,Female,Divorced,Postgraduate,5.0,Midwest,3.0,45-64,1.0,0.0,Spiritual
+753,4334849694,4.0,6.0,4.0,5.0,0.0,3.0,1.0,3.0,53.0,0.9074219,White,Male,Married,Bachelors,7.0,Midwest,4.0,45-64,1.0,1.0,Religious
+754,4334849696,4.0,2.0,4.0,3.0,0.0,2.0,3.0,3.0,55.0,1.012639314,Black,Female,Separated,,5.0,Midwest,2.0,45-64,0.0,0.0,Religious
+755,4334849701,4.0,3.0,4.0,5.0,0.0,5.0,1.0,3.0,65.0,0.61388954,White,Male,Divorced,Some college/trade/associate,5.0,Midwest,4.0,65+,1.0,1.0,Religious
+756,4334849704,2.0,0.0,2.0,3.0,1.0,1.0,2.0,1.0,48.0,0.713041361,White,Female,Married,Bachelors,5.0,Midwest,3.0,45-64,0.0,0.0,Religious
+757,4334849715,2.0,2.0,2.0,5.0,0.0,0.0,1.0,4.0,57.0,0.46557541,White,Female,Married,Bachelors,7.0,Midwest,4.0,45-64,1.0,0.0,Religious
+758,4334849719,2.0,0.0,3.0,3.0,0.0,0.0,3.0,3.0,36.0,4.468918042,White,Male,Married,HS or less,6.0,Midwest,2.0,18-44,0.0,0.0,Religious
+759,4334849725,3.0,6.0,4.0,4.0,1.0,0.0,2.0,1.0,57.0,0.659645506,White,Female,Married,Some college/trade/associate,7.0,Midwest,3.0,45-64,1.0,0.0,Religious
+760,4334849731,2.0,0.0,3.0,2.0,1.0,3.0,3.0,4.0,63.0,0.659645506,White,Female,Divorced,Some college/trade/associate,5.0,Midwest,2.0,45-64,0.0,1.0,Religious
+761,4334849733,1.0,0.0,1.0,4.0,0.0,0.0,4.0,3.0,37.0,1.047645448,White,Male,Divorced,Bachelors,5.0,Midwest,1.0,18-44,1.0,0.0,Neither
+762,4334849737,4.0,6.0,4.0,4.0,0.0,3.0,4.0,2.0,47.0,4.468918042,White,Male,Married,HS or less,5.0,Midwest,1.0,45-64,1.0,1.0,Religious
+763,4334849744,3.0,,3.0,3.0,1.0,0.0,3.0,4.0,77.0,0.482387116,White,Female,Married,Some college/trade/associate,4.0,Midwest,2.0,65+,0.0,0.0,Religious
+764,4334849749,,0.0,,3.0,0.0,0.0,4.0,2.0,65.0,1.676749786,White,Female,Single,HS or less,2.0,Midwest,1.0,65+,0.0,0.0,
+765,4334849750,2.0,1.0,2.0,3.0,1.0,0.0,3.0,3.0,42.0,0.823227362,White,Female,Married,Bachelors,6.0,Midwest,2.0,18-44,0.0,0.0,Religious
+766,4334849761,1.0,0.0,2.0,4.0,1.0,6.0,3.0,4.0,57.0,0.46557541,White,Female,Married,Bachelors,5.0,Midwest,2.0,45-64,1.0,1.0,Spiritual
+767,4334849762,4.0,6.0,4.0,4.0,0.0,0.0,2.0,4.0,66.0,0.34046708,White,Female,Widowed,Postgraduate,3.0,Midwest,3.0,65+,1.0,0.0,Religious
+768,4334849765,3.0,3.0,4.0,3.0,0.0,1.0,3.0,2.0,56.0,0.592494835,White,Male,Divorced,Postgraduate,4.0,Midwest,2.0,45-64,0.0,0.0,Religious
+769,4334849766,2.0,2.0,3.0,3.0,0.0,0.0,3.0,3.0,53.0,0.713041361,White,Female,Single,Bachelors,5.0,Midwest,2.0,45-64,0.0,0.0,Religious
+770,4334849768,1.0,0.0,,3.0,0.0,1.0,3.0,3.0,62.0,0.46557541,White,Female,Married,Postgraduate,7.0,Midwest,2.0,45-64,0.0,0.0,
+771,4334849771,4.0,,4.0,4.0,0.0,3.0,3.0,4.0,83.0,0.740525257,Black,Female,Widowed,Some college/trade/associate,,Midwest,2.0,65+,1.0,1.0,Religious
+772,4334849774,4.0,7.0,4.0,4.0,0.0,0.0,3.0,1.0,61.0,0.46557541,White,Female,Married,Postgraduate,7.0,Midwest,2.0,45-64,1.0,0.0,Religious
+773,4334849776,4.0,6.0,4.0,4.0,0.0,4.0,3.0,4.0,41.0,1.047645448,White,Male,Married,Bachelors,6.0,Midwest,2.0,18-44,1.0,1.0,Religious
+774,4334849784,3.0,6.0,3.0,5.0,0.0,7.0,2.0,3.0,53.0,0.713041361,White,Female,Married,Bachelors,7.0,Midwest,3.0,45-64,1.0,1.0,Religious
+775,4334849786,2.0,2.0,2.0,3.0,0.0,0.0,3.0,3.0,65.0,1.676749786,White,Female,Married,HS or less,6.0,Midwest,2.0,65+,0.0,0.0,Religious
+776,4334849789,3.0,5.0,3.0,4.0,0.0,0.0,2.0,4.0,63.0,2.292889726,White,Female,Married,HS or less,5.0,Midwest,3.0,45-64,1.0,0.0,Religious
+777,4334849793,3.0,2.0,3.0,3.0,1.0,6.0,4.0,3.0,80.0,0.34046708,White,Female,Married,Postgraduate,5.0,Midwest,1.0,65+,0.0,1.0,Religious
+778,4334849809,,6.0,4.0,3.0,0.0,7.0,2.0,4.0,50.0,1.010264974,White,Female,Married,Some college/trade/associate,4.0,Midwest,3.0,45-64,0.0,1.0,
+779,4334849823,3.0,,3.0,3.0,1.0,0.0,3.0,3.0,83.0,0.433281015,White,Male,Widowed,Bachelors,,Midwest,2.0,65+,0.0,0.0,Religious
+780,4334849825,1.0,0.0,1.0,5.0,0.0,2.0,2.0,4.0,76.0,0.34046708,White,Female,Married,Postgraduate,5.0,Midwest,3.0,65+,1.0,0.0,Neither
+781,4334849828,,0.0,,3.0,1.0,1.0,2.0,2.0,40.0,0.823227362,White,Female,Married,Postgraduate,6.0,Midwest,3.0,18-44,0.0,0.0,
+782,4334849833,3.0,1.0,3.0,3.0,0.0,0.0,1.0,3.0,51.0,1.285670947,White,Male,Married,Some college/trade/associate,7.0,Midwest,4.0,45-64,0.0,0.0,Religious
+783,4334849837,4.0,6.0,4.0,4.0,0.0,0.0,4.0,2.0,64.0,0.659645506,White,Female,Married,Some college/trade/associate,4.0,Midwest,1.0,45-64,1.0,0.0,Religious
+784,4334849850,4.0,1.0,2.0,3.0,1.0,6.0,3.0,3.0,60.0,2.917949035,White,Male,Single,HS or less,2.0,Midwest,2.0,45-64,0.0,1.0,Religious
+785,4334849855,2.0,3.0,2.0,4.0,1.0,4.0,2.0,4.0,81.0,0.482387116,White,Female,Widowed,Some college/trade/associate,3.0,Midwest,3.0,65+,1.0,1.0,Religious
+786,4334849857,3.0,6.0,3.0,4.0,0.0,4.0,2.0,4.0,78.0,0.482387116,White,Female,Married,Some college/trade/associate,4.0,Midwest,3.0,65+,1.0,1.0,Religious
+787,4334849862,3.0,2.0,2.0,4.0,0.0,1.0,2.0,3.0,60.0,0.659645506,White,Female,Married,Some college/trade/associate,6.0,Midwest,3.0,45-64,1.0,0.0,Religious
+788,4334849863,3.0,6.0,3.0,2.0,1.0,3.0,2.0,4.0,67.0,0.482387116,White,Female,Married,Some college/trade/associate,4.0,Midwest,3.0,65+,0.0,1.0,Religious
+789,4334849864,4.0,6.0,4.0,4.0,0.0,3.0,2.0,2.0,61.0,0.592494835,White,Male,Married,Bachelors,6.0,Midwest,3.0,45-64,1.0,1.0,Religious
+790,4334849869,3.0,3.0,3.0,4.0,1.0,4.0,2.0,4.0,66.0,0.34046708,White,Female,Married,Bachelors,5.0,Midwest,3.0,65+,1.0,1.0,Religious
+791,4334849873,2.0,1.0,2.0,3.0,0.0,1.0,4.0,3.0,44.0,0.823227362,White,Female,Single,Bachelors,4.0,Midwest,1.0,18-44,0.0,0.0,Religious
+792,4334849876,3.0,6.0,3.0,3.0,1.0,,2.0,4.0,76.0,0.433281015,White,Male,Widowed,Bachelors,5.0,Midwest,3.0,65+,0.0,,Religious
+793,4334849883,4.0,,4.0,2.0,1.0,0.0,3.0,3.0,87.0,2.133844626,White,Male,Married,HS or less,2.0,Midwest,2.0,65+,0.0,0.0,Religious
+794,4334849885,1.0,0.0,4.0,2.0,1.0,3.0,3.0,3.0,50.0,0.9074219,White,Male,Single,Bachelors,5.0,Midwest,2.0,45-64,0.0,1.0,Spiritual
+795,4334849887,3.0,1.0,3.0,3.0,1.0,3.0,3.0,4.0,72.0,0.433281015,White,Male,Married,Bachelors,5.0,Midwest,2.0,65+,0.0,1.0,Religious
+796,4334849892,2.0,3.0,3.0,3.0,0.0,1.0,3.0,2.0,77.0,0.61388954,White,Male,Married,Some college/trade/associate,5.0,Midwest,2.0,65+,0.0,0.0,Religious
+797,4334849894,1.0,0.0,3.0,4.0,0.0,4.0,3.0,3.0,48.0,1.010264974,White,Female,Married,Some college/trade/associate,3.0,Midwest,2.0,45-64,1.0,1.0,Spiritual
+798,4334849900,2.0,1.0,2.0,3.0,0.0,0.0,3.0,2.0,46.0,3.511622768,White,Female,Married,HS or less,5.0,Midwest,2.0,45-64,0.0,0.0,Religious
+799,4334849903,4.0,6.0,4.0,3.0,0.0,3.0,2.0,4.0,52.0,0.9074219,White,Male,Single,Bachelors,3.0,Midwest,3.0,45-64,0.0,1.0,Religious
+800,4334849909,1.0,0.0,2.0,2.0,0.0,0.0,4.0,3.0,60.0,0.46557541,White,Female,Single,Bachelors,4.0,Midwest,1.0,45-64,0.0,0.0,Spiritual
+801,4334849911,1.0,0.0,4.0,4.0,0.0,7.0,1.0,4.0,77.0,0.433281015,White,Male,Married,Postgraduate,6.0,Midwest,4.0,65+,1.0,1.0,Spiritual
+802,4334849914,2.0,3.0,2.0,4.0,0.0,0.0,2.0,4.0,66.0,0.61388954,White,Male,Married,Some college/trade/associate,7.0,Midwest,3.0,65+,1.0,0.0,Religious
+803,4334849918,2.0,2.0,4.0,3.0,0.0,1.0,3.0,3.0,68.0,1.676749786,White,Female,Married,HS or less,5.0,Midwest,2.0,65+,0.0,0.0,Religious
+804,4334849922,2.0,5.0,3.0,5.0,0.0,2.0,3.0,4.0,,1.456998676,,Female,Married,Bachelors,,Midwest,2.0,,1.0,0.0,Religious
+805,4334849927,3.0,6.0,3.0,2.0,1.0,0.0,3.0,4.0,88.0,0.433281015,White,Male,Widowed,Postgraduate,5.0,Midwest,2.0,65+,0.0,0.0,Religious
+806,4334849928,3.0,1.0,3.0,3.0,0.0,4.0,3.0,2.0,38.0,0.823227362,White,Female,Domestic Partnership,Bachelors,6.0,Midwest,2.0,18-44,0.0,1.0,Religious
+807,4334849934,2.0,1.0,3.0,3.0,1.0,4.0,3.0,4.0,54.0,1.010264974,White,Female,Single,Some college/trade/associate,2.0,Midwest,2.0,45-64,0.0,1.0,Religious
+808,4334849936,4.0,6.0,4.0,3.0,1.0,3.0,2.0,4.0,65.0,0.61388954,White,Male,Married,Some college/trade/associate,5.0,Midwest,3.0,65+,0.0,1.0,Religious
+809,4334849940,2.0,,3.0,4.0,1.0,0.0,2.0,4.0,66.0,0.61388954,White,Male,Married,Some college/trade/associate,,Midwest,3.0,65+,1.0,0.0,Religious
+810,4334849944,3.0,6.0,3.0,4.0,0.0,1.0,3.0,4.0,,0.659645506,White,Female,Widowed,Some college/trade/associate,,Midwest,2.0,,1.0,0.0,Religious
+811,4334849946,4.0,6.0,4.0,2.0,0.0,0.0,3.0,3.0,44.0,1.484345172,White,Male,Married,Some college/trade/associate,6.0,Midwest,2.0,18-44,0.0,0.0,Religious
+812,4334849949,2.0,2.0,2.0,3.0,1.0,0.0,3.0,3.0,57.0,2.917949035,White,Male,Divorced,HS or less,2.0,Midwest,2.0,45-64,0.0,0.0,Religious
+813,4334849952,4.0,6.0,4.0,4.0,0.0,6.0,3.0,3.0,59.0,0.46557541,White,Female,Single,Postgraduate,4.0,Midwest,2.0,45-64,1.0,1.0,Religious
+814,4334849953,3.0,0.0,3.0,4.0,0.0,3.0,2.0,4.0,70.0,0.61388954,White,Male,Divorced,Some college/trade/associate,5.0,Midwest,3.0,65+,1.0,1.0,Religious
+815,4334849954,2.0,2.0,2.0,3.0,0.0,1.0,4.0,3.0,23.0,1.85418768,White,Male,Single,Bachelors,4.0,Midwest,1.0,18-44,0.0,0.0,Religious
+816,4334849956,3.0,2.0,3.0,4.0,1.0,0.0,4.0,3.0,58.0,2.292889726,White,Female,Divorced,HS or less,4.0,Midwest,1.0,45-64,1.0,0.0,Religious
+817,4334849961,3.0,1.0,3.0,3.0,1.0,4.0,2.0,4.0,68.0,0.564857063,White,Male,Married,Bachelors,5.0,West,3.0,65+,0.0,1.0,Religious
+818,4334849962,2.0,1.0,2.0,2.0,0.0,0.0,2.0,2.0,76.0,0.628875395,White,Female,Married,Some college/trade/associate,3.0,West,3.0,65+,0.0,0.0,Religious
+819,4334849968,3.0,6.0,,3.0,1.0,,3.0,4.0,61.0,0.839469926,White,Male,Divorced,Some college/trade/associate,3.0,Midwest,2.0,45-64,0.0,,Religious
+820,4334849969,1.0,0.0,3.0,3.0,0.0,0.0,2.0,3.0,76.0,0.433281015,White,Male,Married,Postgraduate,6.0,Midwest,3.0,65+,0.0,0.0,Spiritual
+821,4334849978,3.0,1.0,3.0,3.0,0.0,3.0,1.0,3.0,46.0,1.393007428,Black,Male,Divorced,Postgraduate,7.0,Midwest,4.0,45-64,0.0,1.0,Religious
+822,4334849983,4.0,6.0,3.0,3.0,0.0,2.0,2.0,4.0,49.0,0.9074219,White,Male,Married,Bachelors,6.0,Midwest,3.0,45-64,0.0,0.0,Religious
+823,4334849984,2.0,1.0,2.0,3.0,1.0,7.0,1.0,2.0,48.0,0.9074219,White,Male,Married,Bachelors,6.0,Midwest,4.0,45-64,0.0,1.0,Religious
+824,4334849995,3.0,1.0,3.0,4.0,0.0,3.0,2.0,3.0,65.0,0.61388954,White,Male,Married,Some college/trade/associate,5.0,Midwest,3.0,65+,1.0,1.0,Religious
+825,4334850003,2.0,0.0,2.0,2.0,1.0,1.0,1.0,4.0,75.0,0.336181792,Other,Female,Married,Postgraduate,7.0,Midwest,4.0,65+,0.0,0.0,Religious
+826,4334850011,,7.0,,2.0,1.0,0.0,2.0,1.0,37.0,4.468918042,White,Male,Married,HS or less,5.0,Midwest,3.0,18-44,0.0,0.0,
+827,4334850013,4.0,5.0,4.0,4.0,1.0,0.0,2.0,4.0,84.0,0.61388954,White,Male,Widowed,Some college/trade/associate,4.0,Midwest,3.0,65+,1.0,0.0,Religious
+828,4334850021,4.0,6.0,4.0,2.0,1.0,0.0,4.0,4.0,60.0,0.882624579,,Female,Married,Some college/trade/associate,3.0,Midwest,1.0,45-64,0.0,0.0,Religious
+829,4334850023,1.0,0.0,1.0,2.0,1.0,0.0,4.0,2.0,47.0,0.9074219,White,Male,Married,Postgraduate,5.0,Midwest,1.0,45-64,0.0,0.0,Neither
+830,4334850026,2.0,1.0,2.0,4.0,0.0,0.0,3.0,3.0,34.0,1.456998676,White,Female,Married,Bachelors,5.0,Midwest,2.0,18-44,1.0,0.0,Religious
+831,4334850027,1.0,0.0,3.0,2.0,0.0,0.0,4.0,1.0,64.0,0.839469926,White,Male,Domestic Partnership,Some college/trade/associate,6.0,Midwest,1.0,45-64,0.0,0.0,Spiritual
+832,4334850032,2.0,0.0,3.0,4.0,0.0,0.0,2.0,4.0,44.0,1.151700173,Other,Female,Married,Some college/trade/associate,5.0,Midwest,3.0,18-44,1.0,0.0,Religious
+833,4334850034,3.0,6.0,3.0,3.0,1.0,0.0,3.0,3.0,91.0,0.433281015,White,Male,Married,Bachelors,5.0,Midwest,2.0,65+,0.0,0.0,Religious
+834,4334850035,3.0,2.0,3.0,2.0,0.0,4.0,3.0,3.0,51.0,1.285670947,White,Male,Married,Some college/trade/associate,6.0,Midwest,2.0,45-64,0.0,1.0,Religious
+835,4334850037,4.0,1.0,4.0,3.0,1.0,0.0,3.0,3.0,58.0,0.659645506,White,Female,Married,Some college/trade/associate,2.0,Midwest,2.0,45-64,0.0,0.0,Religious
+836,4334850041,3.0,2.0,3.0,3.0,1.0,1.0,4.0,3.0,69.0,1.676749786,White,Female,Divorced,HS or less,2.0,Midwest,1.0,65+,0.0,0.0,Religious
+837,4334850044,3.0,6.0,3.0,3.0,1.0,0.0,2.0,2.0,87.0,0.433281015,White,Male,Widowed,Bachelors,5.0,Midwest,3.0,65+,0.0,0.0,Religious
+838,4334850049,1.0,0.0,1.0,5.0,0.0,2.0,1.0,4.0,40.0,0.823227362,White,Female,Divorced,Bachelors,2.0,Midwest,4.0,18-44,1.0,0.0,Neither
+839,4334850053,4.0,6.0,4.0,2.0,1.0,1.0,3.0,2.0,83.0,1.676749786,White,Female,Widowed,HS or less,3.0,Midwest,2.0,65+,0.0,0.0,Religious
+840,4334850056,4.0,5.0,4.0,4.0,0.0,2.0,2.0,3.0,38.0,0.823227362,White,Female,Married,Bachelors,6.0,Midwest,3.0,18-44,1.0,0.0,Religious
+841,4334850059,2.0,2.0,4.0,4.0,0.0,2.0,1.0,4.0,55.0,2.917949035,White,Male,Married,HS or less,,Midwest,4.0,45-64,1.0,0.0,Religious
+842,4334850068,3.0,0.0,4.0,4.0,1.0,1.0,3.0,3.0,47.0,0.896000636,Other,Male,Widowed,Postgraduate,3.0,Midwest,2.0,45-64,1.0,0.0,Religious
+843,4334850071,1.0,0.0,1.0,4.0,0.0,3.0,4.0,2.0,42.0,4.468918042,Hispanic,Male,Single,HS or less,5.0,Midwest,1.0,18-44,1.0,1.0,Neither
+844,4334850073,1.0,0.0,2.0,2.0,1.0,0.0,4.0,1.0,39.0,1.166380822,White,Female,Single,Some college/trade/associate,1.0,Midwest,1.0,18-44,0.0,0.0,Spiritual
+845,4334850082,1.0,0.0,2.0,3.0,0.0,1.0,1.0,3.0,71.0,0.34046708,White,Female,Married,Bachelors,4.0,Midwest,4.0,65+,0.0,0.0,Spiritual
+846,4334850090,4.0,,3.0,3.0,1.0,0.0,1.0,,87.0,2.133844626,White,Male,Widowed,HS or less,3.0,Midwest,4.0,65+,0.0,0.0,Religious
+847,4334850091,3.0,4.0,3.0,4.0,0.0,3.0,2.0,4.0,57.0,0.839469926,White,Male,Married,Some college/trade/associate,5.0,Midwest,3.0,45-64,1.0,1.0,Religious
+848,4334850095,1.0,2.0,2.0,3.0,0.0,2.0,1.0,3.0,37.0,1.047645448,White,Male,Married,Bachelors,7.0,Midwest,4.0,18-44,0.0,0.0,Spiritual
+849,4334850104,1.0,1.0,3.0,3.0,0.0,3.0,2.0,2.0,51.0,1.285670947,White,Male,Domestic Partnership,Some college/trade/associate,4.0,Midwest,3.0,45-64,0.0,1.0,Spiritual
+850,4334850113,3.0,6.0,4.0,3.0,1.0,0.0,3.0,4.0,78.0,0.482387116,White,Female,Married,Some college/trade/associate,6.0,Midwest,2.0,65+,0.0,0.0,Religious
+851,4334850116,3.0,1.0,3.0,4.0,0.0,3.0,3.0,3.0,40.0,1.047645448,White,Male,Single,Bachelors,5.0,Midwest,2.0,18-44,1.0,1.0,Religious
+852,4334850119,4.0,6.0,4.0,4.0,0.0,6.0,2.0,4.0,86.0,0.34046708,White,Female,Widowed,Bachelors,1.0,Midwest,3.0,65+,1.0,1.0,Religious
+853,4334850126,2.0,0.0,4.0,2.0,1.0,4.0,1.0,2.0,51.0,0.919004852,White,Female,Widowed,Postgraduate,5.0,South,4.0,45-64,0.0,1.0,Religious
+854,4334850128,2.0,0.0,2.0,4.0,1.0,3.0,1.0,4.0,29.0,4.468918042,White,Male,Married,HS or less,2.0,South,4.0,18-44,1.0,1.0,Religious
+855,4334850131,3.0,2.0,4.0,3.0,1.0,4.0,4.0,3.0,39.0,1.06101831,White,Female,Single,Bachelors,6.0,South,1.0,18-44,0.0,1.0,Religious
+856,4334850134,3.0,5.0,3.0,3.0,0.0,1.0,2.0,3.0,36.0,1.06101831,White,Female,Married,Postgraduate,7.0,South,3.0,18-44,0.0,0.0,Religious
+857,4334850140,4.0,6.0,4.0,4.0,0.0,4.0,3.0,4.0,44.0,1.350260032,White,Male,Separated,Bachelors,7.0,South,2.0,18-44,1.0,1.0,Religious
+858,4334850143,2.0,6.0,2.0,5.0,0.0,2.0,3.0,3.0,37.0,1.06101831,White,Female,Married,Bachelors,5.0,South,2.0,18-44,1.0,0.0,Religious
+859,4334850144,4.0,7.0,4.0,4.0,0.0,1.0,1.0,4.0,39.0,1.06101831,White,Female,Married,Postgraduate,6.0,South,4.0,18-44,1.0,0.0,Religious
+860,4334850146,4.0,,4.0,4.0,0.0,4.0,2.0,3.0,78.0,0.747202216,,Male,Married,Bachelors,,South,3.0,65+,1.0,1.0,Religious
+861,4334850151,4.0,7.0,4.0,4.0,1.0,1.0,3.0,4.0,65.0,0.781254222,Other,Male,Married,Some college/trade/associate,5.0,South,2.0,65+,1.0,0.0,Religious
+862,4334850163,3.0,6.0,4.0,5.0,0.0,5.0,2.0,4.0,44.0,4.468918042,Other,Female,Married,HS or less,6.0,South,3.0,18-44,1.0,1.0,Religious
+863,4334850164,3.0,7.0,4.0,2.0,1.0,5.0,3.0,4.0,62.0,2.955195729,White,Female,Married,HS or less,4.0,South,2.0,45-64,0.0,1.0,Religious
+864,4334850170,3.0,2.0,3.0,3.0,1.0,0.0,3.0,3.0,56.0,1.137572538,Hispanic,Female,Married,Some college/trade/associate,7.0,South,2.0,45-64,0.0,0.0,Religious
+865,4334850171,3.0,5.0,3.0,4.0,0.0,0.0,3.0,3.0,47.0,0.919004852,White,Female,Married,Bachelors,7.0,South,2.0,45-64,1.0,0.0,Religious
+866,4334850180,1.0,2.0,3.0,4.0,0.0,4.0,3.0,3.0,43.0,1.350260032,White,Male,Married,Bachelors,6.0,South,2.0,18-44,1.0,1.0,Spiritual
+867,4334850183,3.0,6.0,3.0,2.0,1.0,0.0,3.0,2.0,63.0,1.081952574,White,Male,Married,Some college/trade/associate,6.0,South,2.0,45-64,0.0,0.0,Religious
+868,4334850188,4.0,6.0,4.0,3.0,,0.0,3.0,4.0,64.0,1.081952574,White,Male,Married,Some college/trade/associate,4.0,South,2.0,45-64,0.0,0.0,Religious
+869,4334850192,3.0,,3.0,5.0,1.0,5.0,1.0,4.0,75.0,0.558435144,White,Male,Married,Postgraduate,5.0,South,4.0,65+,1.0,1.0,Religious
+870,4334850194,1.0,1.0,1.0,3.0,0.0,4.0,3.0,3.0,60.0,0.850185493,White,Female,Divorced,Some college/trade/associate,2.0,South,2.0,45-64,0.0,1.0,Neither
+871,4334850195,3.0,6.0,4.0,4.0,0.0,5.0,3.0,3.0,50.0,1.229654812,Hispanic,Female,Married,Bachelors,7.0,South,2.0,45-64,1.0,1.0,Religious
+872,4334850210,3.0,1.0,4.0,3.0,0.0,0.0,3.0,3.0,61.0,0.850185493,White,Female,Divorced,Some college/trade/associate,1.0,South,2.0,45-64,0.0,0.0,Religious
+873,4334850217,1.0,0.0,3.0,4.0,0.0,1.0,4.0,3.0,30.0,1.877855798,White,Female,Single,Bachelors,4.0,South,1.0,18-44,1.0,0.0,Spiritual
+874,4334850229,4.0,6.0,4.0,4.0,0.0,0.0,3.0,3.0,58.0,3.713469371,Other,Male,Married,HS or less,3.0,South,2.0,45-64,1.0,0.0,Religious
+875,4334850234,1.0,6.0,4.0,5.0,0.0,0.0,2.0,3.0,25.0,2.512624837,Hispanic,Female,Married,Bachelors,6.0,South,3.0,18-44,1.0,0.0,Spiritual
+876,4334850239,4.0,6.0,4.0,4.0,0.0,5.0,2.0,4.0,61.0,0.600057843,White,Female,Married,Bachelors,6.0,South,3.0,45-64,1.0,1.0,Religious
+877,4334850244,4.0,6.0,4.0,4.0,0.0,4.0,3.0,3.0,65.0,0.43881171,White,Female,Married,Postgraduate,6.0,South,2.0,65+,1.0,1.0,Religious
+878,4334850247,,6.0,,3.0,1.0,0.0,2.0,3.0,51.0,4.468918042,White,Female,Married,HS or less,5.0,South,3.0,45-64,0.0,0.0,
+879,4334850248,4.0,6.0,4.0,3.0,1.0,4.0,3.0,4.0,60.0,0.763638209,White,Male,Married,Bachelors,5.0,South,2.0,45-64,0.0,1.0,Religious
+880,4334850253,4.0,7.0,4.0,3.0,1.0,0.0,3.0,3.0,77.0,0.558435144,White,Male,Married,Postgraduate,5.0,South,2.0,65+,0.0,0.0,Religious
+881,4334850254,2.0,2.0,3.0,2.0,1.0,3.0,3.0,3.0,53.0,1.657039694,White,Male,Divorced,Some college/trade/associate,2.0,South,2.0,45-64,0.0,1.0,Religious
+882,4334850261,3.0,0.0,3.0,3.0,0.0,7.0,3.0,4.0,79.0,0.551406402,Other,Male,Married,Postgraduate,6.0,South,2.0,65+,0.0,1.0,Religious
+883,4334850266,2.0,2.0,2.0,3.0,1.0,1.0,2.0,3.0,69.0,0.43881171,White,Female,Divorced,Bachelors,5.0,South,3.0,65+,0.0,0.0,Religious
+884,4334850267,4.0,3.0,4.0,4.0,0.0,3.0,1.0,4.0,62.0,0.763638209,White,Male,Married,Postgraduate,7.0,South,4.0,45-64,1.0,1.0,Religious
+885,4334850276,4.0,6.0,4.0,4.0,0.0,2.0,2.0,3.0,30.0,2.389773678,White,Male,Married,Bachelors,,South,3.0,18-44,1.0,0.0,Religious
+886,4334850299,2.0,0.0,3.0,1.0,1.0,2.0,4.0,2.0,43.0,1.913101386,White,Male,Divorced,Some college/trade/associate,5.0,South,1.0,18-44,0.0,0.0,Religious
+887,4334850309,,0.0,4.0,5.0,0.0,5.0,2.0,3.0,42.0,1.06101831,White,Female,Married,Postgraduate,7.0,South,3.0,18-44,1.0,1.0,
+888,4334850313,3.0,6.0,,4.0,0.0,0.0,4.0,3.0,76.0,0.621725645,White,Female,Divorced,Some college/trade/associate,5.0,South,1.0,65+,1.0,0.0,Religious
+889,4334850324,4.0,6.0,4.0,1.0,1.0,2.0,3.0,2.0,51.0,0.917873197,Other,Female,Married,Postgraduate,7.0,West,2.0,45-64,0.0,0.0,Religious
+890,4334850329,1.0,0.0,2.0,2.0,0.0,2.0,4.0,2.0,49.0,1.317055875,White,Female,Single,Some college/trade/associate,4.0,West,1.0,45-64,0.0,0.0,Spiritual
+891,4334850336,1.0,0.0,3.0,3.0,1.0,1.0,2.0,3.0,44.0,1.059711781,Other,Female,Single,Bachelors,5.0,West,3.0,18-44,0.0,0.0,Spiritual
+892,4334850337,3.0,6.0,3.0,5.0,1.0,3.0,3.0,3.0,57.0,1.094394863,White,Male,Married,Some college/trade/associate,7.0,West,2.0,45-64,1.0,1.0,Religious
+893,4334850341,1.0,0.0,1.0,4.0,0.0,0.0,4.0,2.0,46.0,0.929573268,White,Female,Married,Bachelors,7.0,West,1.0,45-64,1.0,0.0,Neither
+894,4334850344,1.0,0.0,2.0,5.0,0.0,7.0,1.0,4.0,54.0,1.182982064,White,Male,Married,Postgraduate,7.0,West,4.0,45-64,1.0,1.0,Spiritual
+895,4334850345,3.0,0.0,4.0,4.0,0.0,3.0,2.0,4.0,50.0,1.317055875,White,Female,Domestic Partnership,Some college/trade/associate,6.0,West,3.0,45-64,1.0,1.0,Religious
+896,4334850348,3.0,7.0,3.0,2.0,1.0,7.0,1.0,4.0,84.0,1.070839904,Hispanic,Male,Married,Some college/trade/associate,7.0,West,4.0,65+,0.0,1.0,Religious
+897,4334850357,1.0,0.0,1.0,5.0,0.0,,,,74.0,0.564857063,White,Male,Divorced,Postgraduate,7.0,West,,65+,1.0,,Neither
+898,4334850358,1.0,1.0,1.0,4.0,0.0,3.0,2.0,4.0,40.0,1.435998907,Hispanic,Female,Married,Bachelors,5.0,West,3.0,18-44,1.0,1.0,Neither
+899,4334850360,3.0,2.0,3.0,3.0,1.0,0.0,4.0,1.0,45.0,1.182982064,White,Male,Married,Bachelors,6.0,West,1.0,45-64,0.0,0.0,Religious
+900,4334850362,4.0,6.0,4.0,4.0,0.0,1.0,2.0,4.0,80.0,0.564857063,White,Male,Widowed,Postgraduate,3.0,West,3.0,65+,1.0,0.0,Religious
+901,4334850371,4.0,5.0,4.0,2.0,1.0,3.0,4.0,2.0,76.0,0.557747491,Other,Male,Widowed,Bachelors,3.0,West,1.0,65+,0.0,1.0,Religious
+902,4334850373,2.0,3.0,4.0,4.0,0.0,3.0,3.0,4.0,68.0,0.564857063,White,Male,Married,Bachelors,6.0,West,2.0,65+,1.0,1.0,Religious
+903,4334850379,4.0,6.0,3.0,3.0,1.0,3.0,3.0,3.0,73.0,0.564857063,White,Male,Married,Bachelors,5.0,West,2.0,65+,0.0,1.0,Religious
+904,4334850383,4.0,6.0,4.0,5.0,0.0,5.0,2.0,4.0,48.0,1.182982064,White,Male,Married,Bachelors,7.0,West,3.0,45-64,1.0,1.0,Religious
+905,4334850394,4.0,7.0,4.0,4.0,0.0,5.0,3.0,3.0,63.0,0.772419932,White,Male,Divorced,Bachelors,5.0,West,2.0,45-64,1.0,1.0,Religious
+906,4334850395,2.0,0.0,3.0,4.0,0.0,7.0,1.0,4.0,64.0,0.772419932,White,Male,Married,Postgraduate,7.0,West,4.0,45-64,1.0,1.0,Religious
+907,4334850400,3.0,0.0,4.0,2.0,1.0,0.0,2.0,1.0,61.0,0.859962497,White,Female,Divorced,Some college/trade/associate,4.0,West,3.0,45-64,0.0,0.0,Religious
+908,4334850407,3.0,1.0,3.0,3.0,1.0,3.0,4.0,4.0,55.0,0.772419932,White,Male,Married,Bachelors,7.0,West,1.0,45-64,0.0,1.0,Religious
+909,4334850410,1.0,0.0,2.0,4.0,0.0,2.0,3.0,4.0,72.0,0.564857063,White,Male,Married,Bachelors,6.0,West,2.0,65+,1.0,0.0,Spiritual
+910,4334850416,3.0,6.0,3.0,,1.0,4.0,2.0,4.0,79.0,2.185934596,White,Female,Widowed,HS or less,2.0,West,3.0,65+,,1.0,Religious
+911,4334850418,3.0,5.0,3.0,3.0,1.0,1.0,3.0,3.0,79.0,0.628875395,White,Female,Married,Some college/trade/associate,5.0,West,2.0,65+,0.0,0.0,Religious
+912,4334850427,,0.0,4.0,4.0,0.0,4.0,3.0,,79.0,0.564857063,White,Male,Divorced,Postgraduate,4.0,West,2.0,65+,1.0,1.0,
+913,4334850429,4.0,1.0,4.0,5.0,0.0,5.0,3.0,4.0,72.0,0.443857977,White,Female,Widowed,Postgraduate,4.0,West,2.0,65+,1.0,1.0,Religious
+914,4334850437,1.0,0.0,1.0,3.0,0.0,0.0,3.0,3.0,42.0,1.073219859,White,Female,Married,Postgraduate,7.0,West,2.0,18-44,0.0,0.0,Neither
+915,4334850441,2.0,0.0,2.0,4.0,1.0,0.0,2.0,3.0,60.0,0.859962497,White,Female,Domestic Partnership,Some college/trade/associate,7.0,West,3.0,45-64,1.0,0.0,Religious
+916,4334850442,3.0,1.0,3.0,3.0,0.0,0.0,2.0,3.0,44.0,4.468918042,Other,Female,Divorced,HS or less,4.0,West,3.0,18-44,0.0,0.0,Religious
+917,4334850443,3.0,1.0,3.0,3.0,1.0,0.0,2.0,4.0,70.0,0.564857063,White,Male,Married,Postgraduate,7.0,West,3.0,65+,0.0,0.0,Religious
+918,4334850444,3.0,6.0,3.0,3.0,1.0,2.0,4.0,3.0,68.0,0.965403301,Black,Female,Married,Some college/trade/associate,6.0,West,1.0,65+,0.0,0.0,Religious
+919,4334850445,1.0,2.0,2.0,3.0,0.0,0.0,4.0,2.0,38.0,1.520580001,White,Female,Married,Some college/trade/associate,7.0,West,1.0,18-44,0.0,0.0,Spiritual
+920,4334850451,1.0,0.0,2.0,3.0,1.0,2.0,3.0,4.0,69.0,0.628875395,White,Female,Married,Some college/trade/associate,6.0,West,2.0,65+,0.0,0.0,Spiritual
+921,4334850459,2.0,2.0,3.0,3.0,0.0,5.0,2.0,4.0,72.0,0.43827136,Other,Female,Single,Postgraduate,6.0,West,3.0,65+,0.0,1.0,Religious
+922,4334850469,1.0,0.0,3.0,4.0,0.0,4.0,4.0,2.0,55.0,1.094394863,White,Male,Married,Some college/trade/associate,7.0,West,1.0,45-64,1.0,1.0,Spiritual
+923,4334850475,3.0,3.0,2.0,4.0,0.0,3.0,3.0,3.0,41.0,1.435998907,Hispanic,Female,Married,Postgraduate,6.0,West,2.0,18-44,1.0,1.0,Religious
+924,4334850480,4.0,0.0,3.0,2.0,1.0,1.0,4.0,2.0,93.0,0.800311647,White,Male,Married,Some college/trade/associate,5.0,West,1.0,65+,0.0,0.0,Religious
+925,4334850481,2.0,2.0,2.0,4.0,0.0,1.0,3.0,4.0,55.0,0.812127744,Hispanic,Female,Married,Postgraduate,7.0,West,2.0,45-64,1.0,0.0,Religious
+926,4334850482,3.0,3.0,4.0,2.0,1.0,2.0,4.0,4.0,72.0,0.628875395,White,Female,Divorced,Some college/trade/associate,3.0,West,1.0,65+,0.0,0.0,Religious
+927,4334850486,2.0,2.0,2.0,4.0,0.0,6.0,3.0,4.0,42.0,1.073219859,White,Female,Married,Bachelors,,West,2.0,18-44,1.0,1.0,Religious
+928,4334850501,1.0,0.0,3.0,4.0,1.0,2.0,2.0,4.0,85.0,0.443857977,White,Female,Divorced,Bachelors,5.0,West,3.0,65+,1.0,0.0,Spiritual
+929,4334850504,4.0,6.0,4.0,1.0,1.0,0.0,2.0,1.0,85.0,0.628875395,White,Female,Married,Some college/trade/associate,4.0,West,3.0,65+,0.0,0.0,Religious
+930,4334850508,1.0,0.0,4.0,1.0,1.0,1.0,3.0,4.0,72.0,0.564857063,White,Male,Married,Postgraduate,4.0,West,2.0,65+,0.0,0.0,Spiritual
+931,4334850510,4.0,5.0,3.0,3.0,0.0,0.0,2.0,3.0,49.0,1.243795655,Hispanic,Female,Married,Bachelors,6.0,West,3.0,45-64,0.0,0.0,Religious
+932,4334850515,1.0,0.0,3.0,4.0,1.0,0.0,1.0,4.0,79.0,0.564857063,White,Male,Divorced,Postgraduate,4.0,West,4.0,65+,1.0,0.0,Spiritual
+933,4334850522,1.0,0.0,2.0,5.0,0.0,1.0,2.0,4.0,68.0,0.564857063,White,Male,Married,Bachelors,6.0,West,3.0,65+,1.0,0.0,Spiritual
+934,4334850531,3.0,2.0,3.0,3.0,1.0,2.0,2.0,4.0,73.0,0.443857977,White,Female,Divorced,Postgraduate,5.0,West,3.0,65+,0.0,0.0,Religious
+935,4334850532,2.0,0.0,3.0,5.0,0.0,3.0,2.0,4.0,51.0,1.182982064,White,Male,Married,Postgraduate,6.0,West,3.0,45-64,1.0,1.0,Religious
+936,4334850538,3.0,1.0,3.0,3.0,0.0,4.0,2.0,4.0,57.0,1.094394863,,Male,Married,Some college/trade/associate,7.0,West,3.0,45-64,0.0,1.0,Religious
+937,4334850539,3.0,2.0,4.0,2.0,1.0,1.0,3.0,3.0,75.0,0.800311647,White,Male,Married,Some college/trade/associate,6.0,West,2.0,65+,0.0,0.0,Religious
+938,4334850543,1.0,0.0,4.0,4.0,1.0,0.0,2.0,4.0,73.0,0.443857977,White,Female,Married,Bachelors,6.0,West,3.0,65+,1.0,0.0,Spiritual
+939,4334850546,1.0,0.0,3.0,2.0,0.0,3.0,2.0,4.0,67.0,0.564857063,White,Male,Divorced,Postgraduate,5.0,West,3.0,65+,0.0,1.0,Spiritual
+940,4334850549,2.0,2.0,3.0,3.0,,5.0,3.0,4.0,57.0,0.606958417,White,Female,Married,Bachelors,5.0,West,2.0,45-64,0.0,1.0,Religious
+941,4334850550,3.0,2.0,3.0,4.0,1.0,0.0,2.0,4.0,74.0,0.443857977,White,Female,Divorced,Bachelors,3.0,West,3.0,65+,1.0,0.0,Religious
+942,4334850552,3.0,2.0,3.0,3.0,0.0,0.0,2.0,3.0,59.0,0.606958417,White,Female,Married,Postgraduate,7.0,West,3.0,45-64,0.0,0.0,Religious
+943,4334850556,2.0,1.0,2.0,5.0,0.0,3.0,2.0,4.0,51.0,1.182982064,White,Male,Married,Bachelors,7.0,West,3.0,45-64,1.0,1.0,Religious
+944,4334850561,1.0,0.0,1.0,4.0,1.0,5.0,1.0,4.0,76.0,0.557747491,Other,Male,Single,Bachelors,4.0,West,4.0,65+,1.0,1.0,Neither
+945,4334850566,1.0,0.0,,5.0,0.0,7.0,3.0,4.0,30.0,2.417255711,White,Male,Married,Bachelors,7.0,West,2.0,18-44,1.0,1.0,
+946,4334850572,1.0,0.0,1.0,5.0,0.0,4.0,3.0,4.0,36.0,1.073219859,White,Female,Married,Bachelors,7.0,West,2.0,18-44,1.0,1.0,Neither
+947,4334850581,3.0,2.0,4.0,3.0,0.0,0.0,2.0,4.0,43.0,1.365787817,White,Male,Married,Postgraduate,7.0,West,3.0,18-44,0.0,0.0,Religious
+948,4334850583,3.0,3.0,4.0,4.0,0.0,5.0,2.0,4.0,61.0,1.094394863,White,Male,Married,Some college/trade/associate,5.0,West,3.0,45-64,1.0,1.0,Religious
+949,4334850599,3.0,2.0,2.0,3.0,0.0,1.0,2.0,4.0,74.0,0.800311647,White,Male,Married,Some college/trade/associate,5.0,West,3.0,65+,0.0,0.0,Religious
+950,4334850602,2.0,2.0,3.0,1.0,1.0,0.0,2.0,3.0,74.0,0.800311647,White,Male,Divorced,Some college/trade/associate,5.0,West,3.0,65+,0.0,0.0,Religious
+951,4334850607,1.0,2.0,2.0,2.0,0.0,7.0,1.0,4.0,78.0,0.564857063,White,Male,Widowed,Postgraduate,5.0,West,4.0,65+,0.0,1.0,Spiritual
+952,4334850614,3.0,2.0,3.0,4.0,0.0,4.0,2.0,3.0,59.0,1.094394863,,Male,Widowed,Some college/trade/associate,5.0,West,3.0,45-64,1.0,1.0,Religious
+953,4334850618,2.0,0.0,4.0,2.0,,0.0,4.0,3.0,63.0,1.150654449,Hispanic,Female,Married,Some college/trade/associate,4.0,West,1.0,45-64,0.0,0.0,Religious
+954,4334850620,4.0,6.0,4.0,3.0,1.0,2.0,2.0,4.0,70.0,0.593894685,Hispanic,Female,Married,Bachelors,5.0,West,3.0,65+,0.0,0.0,Religious
+955,4334850622,1.0,1.0,1.0,4.0,0.0,3.0,2.0,2.0,42.0,1.365787817,White,Male,Married,Bachelors,6.0,West,3.0,18-44,1.0,1.0,Neither
+956,4334850631,3.0,4.0,1.0,5.0,0.0,2.0,2.0,4.0,69.0,0.564857063,White,Male,Married,Postgraduate,6.0,West,3.0,65+,1.0,0.0,Religious
+957,4334850633,1.0,0.0,1.0,5.0,0.0,7.0,2.0,4.0,65.0,0.564857063,White,Male,Divorced,Postgraduate,3.0,West,3.0,65+,1.0,1.0,Neither
+958,4334850636,3.0,4.0,4.0,4.0,1.0,4.0,2.0,4.0,75.0,0.564857063,White,Male,Divorced,Bachelors,6.0,,3.0,65+,1.0,1.0,Religious
+959,4334850637,1.0,0.0,1.0,1.0,0.0,0.0,4.0,2.0,44.0,1.910745607,Other,Male,Married,Some college/trade/associate,7.0,,1.0,18-44,0.0,0.0,Neither
+960,4334850643,3.0,2.0,4.0,1.0,1.0,0.0,3.0,4.0,71.0,2.185934596,White,Female,Widowed,HS or less,3.0,West,2.0,65+,0.0,0.0,Religious
+961,4334850647,1.0,0.0,1.0,5.0,0.0,0.0,3.0,2.0,70.0,0.564857063,White,Male,Married,Postgraduate,6.0,West,2.0,65+,1.0,0.0,Neither
+962,4334850650,3.0,6.0,4.0,2.0,1.0,2.0,2.0,4.0,68.0,0.564857063,White,Male,Married,Postgraduate,5.0,West,3.0,65+,0.0,0.0,Religious
+963,4334850651,1.0,0.0,2.0,3.0,0.0,3.0,2.0,3.0,43.0,1.073219859,White,Female,Married,Postgraduate,7.0,West,3.0,18-44,0.0,1.0,Spiritual
+964,4334850653,1.0,2.0,1.0,4.0,0.0,2.0,3.0,2.0,70.0,0.564857063,White,Male,Married,Postgraduate,5.0,West,2.0,65+,1.0,0.0,Neither
+965,4334850655,3.0,0.0,3.0,3.0,0.0,4.0,2.0,4.0,61.0,0.812127744,Hispanic,Female,Married,,3.0,West,3.0,45-64,0.0,1.0,Religious
+966,4334850663,2.0,0.0,3.0,3.0,0.0,0.0,2.0,4.0,75.0,0.628875395,White,Female,Married,Some college/trade/associate,4.0,West,3.0,65+,0.0,0.0,Religious
+967,4334850664,3.0,6.0,3.0,3.0,0.0,2.0,3.0,3.0,57.0,1.13617174,Hispanic,Female,Married,Some college/trade/associate,5.0,West,2.0,45-64,0.0,0.0,Religious
+968,4334850666,,0.0,,3.0,1.0,2.0,1.0,4.0,71.0,0.800311647,White,Male,Married,Some college/trade/associate,1.0,West,4.0,65+,0.0,0.0,
+969,4334850670,2.0,6.0,4.0,4.0,0.0,0.0,2.0,4.0,58.0,1.094394863,White,Male,Married,Some college/trade/associate,5.0,West,3.0,45-64,1.0,0.0,Religious
+970,4334850671,4.0,0.0,4.0,3.0,1.0,2.0,2.0,2.0,41.0,1.073219859,White,Female,Married,Postgraduate,,West,3.0,18-44,0.0,0.0,Religious
+971,4334850677,2.0,1.0,2.0,4.0,0.0,6.0,4.0,3.0,56.0,1.094394863,White,Male,Married,Some college/trade/associate,7.0,West,1.0,45-64,1.0,1.0,Religious
+972,4334850690,,1.0,4.0,3.0,0.0,1.0,2.0,3.0,40.0,1.073219859,White,Female,Widowed,Bachelors,5.0,West,3.0,18-44,0.0,0.0,
+973,4334850691,1.0,0.0,1.0,2.0,0.0,4.0,3.0,3.0,56.0,0.772419932,White,Male,Single,Bachelors,6.0,West,2.0,45-64,0.0,1.0,Neither
+974,4334850697,3.0,2.0,4.0,3.0,0.0,6.0,3.0,3.0,54.0,1.427012582,Black,Female,Separated,Bachelors,6.0,West,2.0,45-64,0.0,1.0,Religious
+975,4334850700,3.0,2.0,3.0,3.0,1.0,0.0,3.0,3.0,55.0,1.094394863,White,Male,Married,Some college/trade/associate,7.0,West,2.0,45-64,0.0,0.0,Religious
+976,4334850701,3.0,6.0,3.0,4.0,1.0,5.0,1.0,4.0,71.0,0.564857063,White,Male,Married,Postgraduate,7.0,West,4.0,65+,1.0,1.0,Religious
+977,4334850703,1.0,0.0,2.0,2.0,0.0,2.0,2.0,3.0,28.0,1.899450853,White,Female,Divorced,Bachelors,5.0,West,3.0,18-44,0.0,0.0,Spiritual
+978,4334850714,4.0,6.0,4.0,4.0,0.0,3.0,2.0,4.0,60.0,0.606958417,White,Female,Married,Postgraduate,6.0,West,3.0,45-64,1.0,1.0,Religious
+979,4334850717,2.0,0.0,3.0,3.0,0.0,4.0,3.0,3.0,,2.334282693,Black,Female,Married,Some college/trade/associate,4.0,West,2.0,,0.0,1.0,Religious
+980,4334850720,1.0,0.0,,3.0,0.0,0.0,2.0,4.0,53.0,1.676095398,White,Male,Single,Some college/trade/associate,3.0,West,3.0,45-64,0.0,0.0,
+981,4334850723,2.0,6.0,2.0,3.0,1.0,7.0,3.0,2.0,74.0,0.564857063,White,Male,Married,Bachelors,7.0,West,2.0,65+,0.0,1.0,Religious
+982,4334850728,4.0,2.0,3.0,3.0,1.0,0.0,4.0,2.0,60.0,1.789715069,White,Female,Married,HS or less,7.0,Northeast,1.0,45-64,0.0,0.0,Religious
+983,4334850736,3.0,6.0,3.0,3.0,1.0,6.0,4.0,4.0,70.0,0.267753466,White,Female,Married,Bachelors,4.0,Northeast,1.0,65+,0.0,1.0,Religious
+984,4334850754,4.0,7.0,4.0,5.0,0.0,2.0,1.0,4.0,45.0,1.45485452,Hispanic,Male,Divorced,Bachelors,5.0,Northeast,4.0,45-64,1.0,0.0,Religious
+985,4334850761,2.0,0.0,1.0,5.0,0.0,3.0,3.0,3.0,30.0,1.137260313,White,Female,Single,Postgraduate,5.0,Northeast,2.0,18-44,1.0,1.0,Religious
+986,4334850762,,3.0,4.0,3.0,0.0,3.0,3.0,4.0,67.0,0.479171479,White,Male,Divorced,Some college/trade/associate,2.0,Northeast,2.0,65+,0.0,1.0,
+987,4334850767,1.0,0.0,3.0,2.0,0.0,0.0,3.0,4.0,57.0,0.363404885,White,Female,Divorced,Bachelors,7.0,Northeast,2.0,45-64,0.0,0.0,Spiritual
+988,4334850780,4.0,0.0,3.0,4.0,,7.0,2.0,4.0,58.0,2.277605111,White,Male,Separated,HS or less,2.0,Northeast,3.0,45-64,1.0,1.0,Religious
+989,4334850783,2.0,6.0,2.0,4.0,0.0,2.0,2.0,4.0,60.0,0.655248248,White,Male,Married,Some college/trade/associate,5.0,Northeast,3.0,45-64,1.0,0.0,Religious
+990,4334850786,1.0,0.0,4.0,3.0,1.0,0.0,1.0,4.0,79.0,0.267753466,White,Female,Widowed,Postgraduate,2.0,Northeast,4.0,65+,0.0,0.0,Spiritual
+991,4334850790,4.0,,4.0,4.0,0.0,1.0,3.0,,70.0,2.556864398,Black,,Separated,HS or less,1.0,Northeast,2.0,65+,1.0,0.0,Religious
+992,4334850792,3.0,2.0,4.0,4.0,0.0,3.0,2.0,3.0,68.0,0.479171479,White,Male,Married,Some college/trade/associate,6.0,Northeast,3.0,65+,1.0,1.0,Religious
+993,4334850797,2.0,1.0,3.0,2.0,0.0,3.0,3.0,4.0,51.0,0.556564432,White,Female,Married,Bachelors,7.0,Northeast,2.0,45-64,0.0,1.0,Religious
+994,4334850798,3.0,2.0,3.0,2.0,1.0,0.0,3.0,4.0,86.0,0.479171479,White,Male,Married,Some college/trade/associate,4.0,Northeast,2.0,65+,0.0,0.0,Religious
+995,4334850803,3.0,0.0,,4.0,1.0,0.0,4.0,1.0,56.0,1.789715069,White,Female,Married,HS or less,1.0,Northeast,1.0,45-64,1.0,0.0,Religious
+996,4334850804,2.0,1.0,1.0,2.0,0.0,7.0,2.0,3.0,78.0,0.338197495,White,Male,Married,Postgraduate,6.0,Northeast,3.0,65+,0.0,1.0,Religious
+997,4334850805,3.0,0.0,2.0,4.0,0.0,5.0,1.0,1.0,32.0,4.468918042,White,Male,Divorced,HS or less,5.0,Northeast,4.0,18-44,1.0,1.0,Religious
+998,4334850807,1.0,0.0,3.0,3.0,0.0,7.0,2.0,4.0,69.0,0.267753466,White,Female,Married,Postgraduate,4.0,Northeast,3.0,65+,0.0,1.0,Spiritual
+999,4334850828,1.0,0.0,,4.0,1.0,4.0,2.0,4.0,70.0,1.308787041,White,Female,Divorced,HS or less,3.0,Northeast,3.0,65+,1.0,1.0,
+1000,4334850836,2.0,0.0,2.0,3.0,0.0,0.0,2.0,3.0,75.0,0.338197495,White,Male,Widowed,Bachelors,3.0,Northeast,3.0,65+,0.0,0.0,Religious
+1001,4334850838,2.0,1.0,4.0,4.0,,0.0,4.0,1.0,49.0,2.740997141,White,Female,Single,HS or less,4.0,Northeast,1.0,45-64,1.0,0.0,Religious
+1002,4334850839,1.0,0.0,3.0,4.0,0.0,5.0,3.0,3.0,65.0,0.267753466,White,Female,Married,Postgraduate,5.0,Northeast,2.0,65+,1.0,1.0,Spiritual
+1003,4334850844,4.0,5.0,3.0,4.0,0.0,2.0,2.0,3.0,68.0,0.735588847,Black,Male,Married,Some college/trade/associate,7.0,Northeast,3.0,65+,1.0,0.0,Religious
+1004,4334850847,1.0,0.0,1.0,5.0,0.0,4.0,1.0,4.0,29.0,1.137260313,White,Female,Married,Postgraduate,7.0,Northeast,4.0,18-44,1.0,1.0,Neither
+1005,4334850848,1.0,0.0,1.0,4.0,0.0,0.0,3.0,3.0,31.0,1.447286188,White,Male,Single,Bachelors,6.0,Northeast,2.0,18-44,1.0,0.0,Neither
+1006,4334850859,1.0,0.0,,3.0,0.0,3.0,2.0,3.0,71.0,0.338197495,White,Male,Married,Postgraduate,7.0,Northeast,3.0,65+,0.0,1.0,
+1007,4334850860,2.0,4.0,3.0,3.0,1.0,0.0,1.0,3.0,49.0,0.708288161,White,Male,Married,Bachelors,7.0,Northeast,4.0,45-64,0.0,0.0,Religious
+1008,4334850866,3.0,6.0,3.0,2.0,0.0,,3.0,2.0,66.0,0.479171479,White,Male,Married,Some college/trade/associate,7.0,Northeast,2.0,65+,0.0,,Religious
+1009,4334850883,2.0,0.0,2.0,2.0,1.0,0.0,3.0,3.0,48.0,0.854396823,Black,Female,Single,Postgraduate,3.0,Northeast,2.0,45-64,0.0,0.0,Religious
+1010,4334850888,3.0,0.0,3.0,3.0,0.0,5.0,3.0,3.0,64.0,0.508405683,Other,Female,Widowed,Some college/trade/associate,4.0,Northeast,2.0,45-64,0.0,1.0,Religious
+1011,4334850889,2.0,3.0,3.0,3.0,1.0,2.0,2.0,3.0,74.0,0.338197495,White,Male,Married,Postgraduate,6.0,Northeast,3.0,65+,0.0,0.0,Religious
+1012,4334850903,2.0,0.0,2.0,3.0,1.0,2.0,1.0,4.0,57.0,0.655248248,White,Male,Divorced,Some college/trade/associate,4.0,Northeast,4.0,45-64,0.0,0.0,Religious
+1013,4334850904,1.0,0.0,1.0,5.0,0.0,0.0,1.0,4.0,64.0,0.462471841,White,Male,Married,Bachelors,7.0,Northeast,4.0,45-64,1.0,0.0,Neither
+1014,4334850911,3.0,6.0,4.0,5.0,0.0,1.0,1.0,4.0,57.0,0.462471841,White,Male,Married,Postgraduate,6.0,Northeast,4.0,45-64,1.0,0.0,Religious
+1015,4334850940,1.0,0.0,2.0,3.0,0.0,4.0,2.0,3.0,39.0,0.817739652,White,Male,Married,Bachelors,7.0,Northeast,3.0,18-44,0.0,1.0,Spiritual
+1016,4334850942,2.0,5.0,4.0,2.0,1.0,0.0,3.0,2.0,40.0,0.642570115,White,Female,Married,Postgraduate,5.0,Northeast,2.0,18-44,0.0,0.0,Religious
+1017,4334850943,1.0,2.0,1.0,4.0,0.0,4.0,4.0,2.0,49.0,1.003530454,White,Male,Single,Some college/trade/associate,4.0,Northeast,1.0,45-64,1.0,1.0,Neither
+1018,4334850968,1.0,0.0,2.0,4.0,0.0,6.0,3.0,2.0,43.0,1.144022833,Other,Male,Married,Some college/trade/associate,7.0,Northeast,2.0,18-44,1.0,1.0,Spiritual
+1019,4334850969,3.0,3.0,1.0,4.0,0.0,0.0,2.0,3.0,27.0,1.137260313,White,Female,Married,Postgraduate,7.0,Northeast,3.0,18-44,1.0,0.0,Religious
+1020,4334851001,,3.0,3.0,3.0,1.0,0.0,4.0,3.0,72.0,0.376527262,White,Female,Single,Some college/trade/associate,3.0,Northeast,1.0,65+,0.0,0.0,
+1021,4334851008,1.0,0.0,3.0,4.0,0.0,2.0,3.0,4.0,26.0,1.122946189,Other,Female,Single,Bachelors,5.0,Northeast,2.0,18-44,1.0,0.0,Spiritual
+1022,4334851011,1.0,0.0,2.0,4.0,0.0,5.0,4.0,2.0,69.0,0.267753466,White,Female,Single,Bachelors,5.0,Northeast,1.0,65+,1.0,1.0,Spiritual
+1023,4334851032,1.0,0.0,4.0,4.0,0.0,4.0,3.0,3.0,62.0,0.514886298,White,Female,Divorced,Some college/trade/associate,4.0,Northeast,2.0,45-64,1.0,1.0,Spiritual
+1024,4334851040,2.0,0.0,2.0,4.0,1.0,2.0,3.0,3.0,62.0,0.514886298,White,Female,Single,Some college/trade/associate,2.0,Northeast,2.0,45-64,1.0,0.0,Religious
+1025,4334851044,3.0,4.0,3.0,4.0,0.0,3.0,2.0,4.0,66.0,0.479171479,White,Male,Single,Some college/trade/associate,3.0,Northeast,3.0,65+,1.0,1.0,Religious
+1026,4334851045,1.0,0.0,1.0,5.0,0.0,2.0,4.0,2.0,59.0,0.363404885,White,Female,Married,Postgraduate,7.0,Northeast,1.0,45-64,1.0,0.0,Neither
+1027,4334851073,2.0,0.0,3.0,3.0,0.0,0.0,3.0,2.0,33.0,2.155985652,Hispanic,Female,Divorced,Some college/trade/associate,4.0,Northeast,2.0,18-44,0.0,0.0,Religious
+1028,4334851079,,5.0,4.0,5.0,1.0,0.0,2.0,3.0,66.0,0.376527262,White,Female,Divorced,Some college/trade/associate,3.0,Northeast,3.0,65+,1.0,0.0,
+1029,4334851086,3.0,6.0,3.0,3.0,0.0,0.0,2.0,3.0,69.0,0.338197495,White,Male,Single,Bachelors,3.0,Northeast,3.0,65+,0.0,0.0,Religious
+1030,4334851088,1.0,4.0,1.0,3.0,1.0,6.0,4.0,4.0,52.0,2.740997141,,Female,Married,HS or less,1.0,Northeast,1.0,45-64,0.0,1.0,Neither
+1031,4334851095,1.0,0.0,1.0,4.0,0.0,0.0,4.0,1.0,34.0,1.447286188,White,Male,Domestic Partnership,Bachelors,2.0,Northeast,1.0,18-44,1.0,0.0,Neither
+1032,4334851100,2.0,0.0,2.0,2.0,1.0,0.0,3.0,3.0,63.0,0.514886298,White,Female,Divorced,Some college/trade/associate,2.0,Northeast,2.0,45-64,0.0,0.0,Religious
+1033,4334851114,2.0,1.0,3.0,4.0,0.0,6.0,3.0,4.0,65.0,0.479171479,White,Male,Married,Some college/trade/associate,5.0,Northeast,2.0,65+,1.0,1.0,Religious
+1034,4334851119,3.0,0.0,4.0,3.0,0.0,0.0,3.0,3.0,63.0,0.655248248,White,Male,Divorced,Some college/trade/associate,3.0,Northeast,2.0,45-64,0.0,0.0,Religious
+1035,4334851129,3.0,0.0,4.0,2.0,1.0,1.0,3.0,1.0,47.0,2.740997141,White,Female,Domestic Partnership,HS or less,2.0,Northeast,2.0,45-64,0.0,0.0,Religious
+1036,4334851157,1.0,0.0,1.0,3.0,1.0,3.0,3.0,3.0,53.0,1.45485452,Hispanic,Male,Married,Postgraduate,7.0,Northeast,2.0,45-64,0.0,1.0,Neither
+1037,4334851161,3.0,2.0,2.0,4.0,0.0,2.0,3.0,3.0,65.0,0.479171479,White,Male,Married,Some college/trade/associate,5.0,Northeast,2.0,65+,1.0,0.0,Religious
+1038,4334851171,2.0,1.0,4.0,2.0,0.0,1.0,2.0,3.0,42.0,0.634482408,Other,Female,Domestic Partnership,Postgraduate,7.0,Northeast,3.0,18-44,0.0,0.0,Religious
+1039,4334851185,1.0,0.0,1.0,4.0,0.0,5.0,3.0,3.0,27.0,1.447286188,White,Male,Single,Bachelors,4.0,Northeast,2.0,18-44,1.0,1.0,Neither
+1040,4334851195,3.0,1.0,4.0,3.0,0.0,7.0,2.0,4.0,53.0,3.44430957,Other,Male,Domestic Partnership,HS or less,5.0,Northeast,3.0,45-64,0.0,1.0,Religious
+1041,4334851215,3.0,0.0,3.0,4.0,1.0,0.0,4.0,2.0,36.0,0.834416443,White,Male,Married,Postgraduate,7.0,South,1.0,18-44,1.0,0.0,Religious
+1042,4334851224,3.0,3.0,2.0,4.0,0.0,1.0,2.0,4.0,67.0,0.488943589,White,Male,Married,Some college/trade/associate,6.0,South,3.0,65+,1.0,0.0,Religious
+1043,4334851251,3.0,6.0,3.0,3.0,0.0,2.0,3.0,3.0,73.0,0.271171254,White,Female,Married,Postgraduate,6.0,South,2.0,65+,0.0,0.0,Religious
+1044,4334851271,2.0,2.0,2.0,5.0,0.0,4.0,3.0,4.0,25.0,1.160453333,White,Female,Single,Bachelors,5.0,South,2.0,18-44,1.0,1.0,Religious
+1045,4334851275,4.0,3.0,3.0,4.0,1.0,,3.0,2.0,67.0,0.488943589,White,Male,Divorced,,4.0,South,2.0,65+,1.0,,Religious
+1046,4334851290,1.0,6.0,1.0,5.0,0.0,6.0,2.0,4.0,26.0,1.476801804,White,Male,Married,Postgraduate,6.0,South,3.0,18-44,1.0,1.0,Neither
+1047,4334851292,3.0,2.0,4.0,3.0,1.0,0.0,1.0,4.0,78.0,0.384206071,White,Female,Divorced,Some college/trade/associate,3.0,South,4.0,65+,0.0,0.0,Religious
+1048,4334851298,2.0,1.0,3.0,3.0,0.0,1.0,2.0,4.0,62.0,0.724431402,Black,Male,Married,Bachelors,5.0,South,3.0,45-64,0.0,0.0,Religious
+1049,4334851315,2.0,7.0,2.0,2.0,0.0,0.0,4.0,2.0,18.0,4.468918042,Hispanic,Female,Single,HS or less,2.0,South,1.0,18-44,0.0,0.0,Religious
+1050,4334851320,1.0,0.0,4.0,1.0,1.0,0.0,2.0,4.0,63.0,0.471903384,White,Male,Divorced,Bachelors,4.0,South,3.0,45-64,0.0,0.0,Spiritual
+1051,4334851349,2.0,3.0,2.0,4.0,0.0,4.0,3.0,3.0,57.0,0.471903384,White,Male,Married,Bachelors,6.0,South,2.0,45-64,1.0,1.0,Religious
+1052,4334851357,3.0,2.0,3.0,4.0,0.0,5.0,2.0,4.0,56.0,0.370816079,White,Female,Married,Bachelors,7.0,South,3.0,45-64,1.0,1.0,Religious
+1053,4334851367,3.0,3.0,3.0,5.0,0.0,6.0,3.0,2.0,26.0,1.476801804,White,Male,Single,Bachelors,5.0,South,2.0,18-44,1.0,1.0,Religious
+1054,4334851396,4.0,6.0,3.0,3.0,1.0,0.0,2.0,3.0,72.0,0.750590274,Black,Male,Divorced,Some college/trade/associate,,South,3.0,65+,0.0,0.0,Religious
+1055,4334851410,4.0,5.0,4.0,3.0,1.0,5.0,2.0,4.0,57.0,0.471903384,White,Male,Married,Postgraduate,6.0,South,3.0,45-64,0.0,1.0,Religious
+1056,4334851423,4.0,7.0,4.0,4.0,0.0,2.0,1.0,1.0,70.0,0.345094615,White,Male,Married,Bachelors,5.0,South,4.0,65+,1.0,0.0,Religious
+1057,4334851425,4.0,0.0,4.0,3.0,1.0,3.0,4.0,3.0,62.0,0.370816079,White,Female,Divorced,Bachelors,4.0,South,1.0,45-64,0.0,1.0,Religious
+1058,4334851426,3.0,6.0,3.0,4.0,0.0,6.0,2.0,4.0,68.0,0.345094615,White,Male,Single,Postgraduate,4.0,South,3.0,65+,1.0,1.0,Religious
+1059,4334851455,2.0,0.0,2.0,3.0,0.0,1.0,2.0,3.0,59.0,0.525386768,White,Female,Divorced,Some college/trade/associate,4.0,South,3.0,45-64,0.0,0.0,Religious
+1060,4334851502,3.0,3.0,3.0,5.0,0.0,2.0,2.0,4.0,35.0,0.647421893,Other,Female,Married,,7.0,South,3.0,18-44,1.0,0.0,Religious
+1061,4334851507,4.0,6.0,4.0,4.0,0.0,3.0,3.0,4.0,59.0,0.370816079,White,Female,Divorced,Bachelors,2.0,South,2.0,45-64,1.0,1.0,Religious
+1062,4334851545,1.0,0.0,2.0,4.0,0.0,5.0,3.0,4.0,36.0,0.655674539,White,Female,Single,Postgraduate,2.0,South,2.0,18-44,1.0,1.0,Spiritual
+1063,4334851553,4.0,7.0,4.0,5.0,0.0,5.0,3.0,2.0,56.0,0.370816079,White,Female,Married,Postgraduate,7.0,South,2.0,45-64,1.0,1.0,Religious
+1064,4334851563,3.0,6.0,3.0,3.0,0.0,1.0,2.0,,83.0,0.345094615,White,Male,Married,Bachelors,,South,3.0,65+,0.0,0.0,Religious
+1065,4334851573,2.0,1.0,4.0,3.0,1.0,3.0,3.0,3.0,60.0,0.471903384,White,Male,Married,Bachelors,7.0,South,2.0,45-64,0.0,1.0,Religious
+1066,4334851584,3.0,6.0,3.0,2.0,1.0,1.0,2.0,4.0,,4.468918042,White,Female,Widowed,HS or less,,South,3.0,,0.0,0.0,Religious
+1067,4334851587,3.0,0.0,3.0,3.0,,0.0,1.0,2.0,61.0,0.668611227,White,Male,Married,Some college/trade/associate,3.0,South,4.0,45-64,0.0,0.0,Religious
+1068,4334851622,1.0,0.0,4.0,3.0,0.0,4.0,3.0,3.0,47.0,0.567914877,White,Female,Single,Bachelors,5.0,South,2.0,45-64,0.0,1.0,Spiritual
+1069,4334851630,2.0,4.0,2.0,4.0,1.0,2.0,3.0,2.0,61.0,0.471903384,White,Male,Married,Bachelors,6.0,South,2.0,45-64,1.0,0.0,Religious
+1070,4334851672,4.0,6.0,4.0,4.0,0.0,3.0,2.0,3.0,84.0,0.345094615,White,Male,Married,Postgraduate,5.0,South,3.0,65+,1.0,1.0,Religious
+1071,4334851677,2.0,1.0,4.0,4.0,1.0,5.0,2.0,4.0,65.0,0.345094615,White,Male,Married,Postgraduate,7.0,South,3.0,65+,1.0,1.0,Religious
+1072,4334851709,2.0,0.0,3.0,3.0,1.0,7.0,4.0,3.0,45.0,1.023996219,White,Male,Single,Some college/trade/associate,3.0,South,1.0,45-64,0.0,1.0,Religious
+1073,4334851740,3.0,6.0,4.0,4.0,0.0,1.0,2.0,3.0,60.0,0.471903384,White,Male,Married,Postgraduate,7.0,South,3.0,45-64,1.0,0.0,Religious
+1074,4334851746,1.0,2.0,1.0,4.0,0.0,1.0,3.0,3.0,59.0,0.370816079,White,Female,Married,Bachelors,7.0,South,2.0,45-64,1.0,0.0,Neither
+1075,4334851760,4.0,2.0,4.0,3.0,1.0,0.0,2.0,2.0,66.0,0.271171254,White,Female,Divorced,Postgraduate,6.0,South,3.0,65+,0.0,0.0,Religious
+1076,4334851764,4.0,7.0,4.0,1.0,1.0,3.0,1.0,3.0,83.0,0.271171254,White,Female,Widowed,Bachelors,3.0,South,4.0,65+,0.0,1.0,Religious
+1077,4334851774,1.0,0.0,4.0,5.0,0.0,5.0,2.0,4.0,76.0,0.345094615,White,Male,Married,Postgraduate,4.0,South,3.0,65+,1.0,1.0,Spiritual
+1078,4334851780,4.0,7.0,4.0,3.0,0.0,4.0,1.0,4.0,79.0,0.488943589,White,Male,Widowed,Some college/trade/associate,4.0,South,4.0,65+,0.0,1.0,Religious
+1079,4334851795,3.0,6.0,3.0,2.0,1.0,0.0,4.0,4.0,79.0,1.335478137,White,Female,Widowed,HS or less,2.0,South,1.0,65+,0.0,0.0,Religious
+1080,4334851801,2.0,1.0,2.0,2.0,1.0,0.0,4.0,1.0,57.0,0.370816079,White,Female,Married,Postgraduate,5.0,South,1.0,45-64,0.0,0.0,Religious
+1081,4334851815,3.0,0.0,3.0,3.0,0.0,0.0,2.0,3.0,65.0,0.384206071,White,Female,Married,Some college/trade/associate,3.0,South,3.0,65+,0.0,0.0,Religious
+1082,4334851847,2.0,0.0,2.0,2.0,1.0,0.0,4.0,2.0,38.0,0.92898541,White,Female,Divorced,Some college/trade/associate,2.0,South,1.0,18-44,0.0,0.0,Religious
+1083,4334851863,4.0,6.0,4.0,2.0,,0.0,3.0,,98.0,1.335478137,,Female,Widowed,HS or less,,South,2.0,65+,0.0,0.0,Religious
+1084,4334851877,2.0,1.0,2.0,2.0,1.0,3.0,3.0,2.0,67.0,1.036176409,White,Female,Separated,HS or less,2.0,Midwest,2.0,65+,0.0,1.0,Religious
+1085,4334851884,4.0,7.0,4.0,4.0,0.0,6.0,3.0,3.0,59.0,0.512235466,Other,Male,Married,Some college/trade/associate,4.0,Midwest,2.0,45-64,1.0,1.0,Religious
+1086,4334851902,3.0,6.0,3.0,4.0,0.0,2.0,1.0,4.0,33.0,1.145827212,White,Male,Single,Postgraduate,6.0,Midwest,4.0,18-44,1.0,0.0,Religious
+1087,4334851911,3.0,6.0,3.0,3.0,1.0,0.0,3.0,4.0,70.0,1.036176409,White,Female,Married,HS or less,3.0,Midwest,2.0,65+,0.0,0.0,Religious
+1088,4334851912,2.0,2.0,2.0,3.0,0.0,3.0,4.0,2.0,34.0,1.259633591,Other,Female,Domestic Partnership,Some college/trade/associate,4.0,Midwest,1.0,18-44,0.0,1.0,Religious
+1089,4334851929,3.0,0.0,3.0,4.0,0.0,3.0,1.0,4.0,67.0,1.318646038,White,Male,Married,HS or less,5.0,Midwest,4.0,65+,1.0,1.0,Religious
+1090,4334851940,3.0,6.0,3.0,4.0,0.0,7.0,2.0,4.0,73.0,1.318646038,White,Male,Married,HS or less,4.0,Midwest,3.0,65+,1.0,1.0,Religious
+1091,4334851941,3.0,2.0,2.0,5.0,0.0,3.0,2.0,3.0,25.0,0.900377426,White,Female,Single,Postgraduate,5.0,Midwest,3.0,18-44,1.0,1.0,Religious
+1092,4334851942,2.0,0.0,2.0,2.0,1.0,0.0,2.0,4.0,86.0,0.267753466,White,Male,Single,Postgraduate,5.0,Midwest,3.0,65+,0.0,0.0,Religious
+1093,4334851949,3.0,3.0,3.0,5.0,0.0,3.0,1.0,4.0,54.0,0.44063619,White,Female,Married,Bachelors,7.0,Midwest,4.0,45-64,1.0,1.0,Religious
+1094,4334851956,3.0,2.0,3.0,3.0,1.0,0.0,3.0,3.0,22.0,1.95834565,Black,Female,Domestic Partnership,Some college/trade/associate,2.0,Midwest,2.0,18-44,0.0,0.0,Religious
+1095,4334851957,1.0,0.0,1.0,2.0,0.0,0.0,3.0,1.0,28.0,1.145827212,White,Male,Single,Bachelors,5.0,Midwest,2.0,18-44,0.0,0.0,Neither
+1096,4334851964,1.0,0.0,3.0,4.0,0.0,3.0,3.0,3.0,38.0,0.720785118,White,Female,Divorced,Some college/trade/associate,2.0,Midwest,2.0,18-44,1.0,1.0,Spiritual
+1097,4334851980,4.0,6.0,,3.0,0.0,,4.0,2.0,23.0,0.900377426,White,Female,Single,Bachelors,5.0,Midwest,1.0,18-44,0.0,,Religious
+1098,4334851990,3.0,1.0,3.0,4.0,0.0,1.0,2.0,4.0,66.0,1.318646038,White,Male,Single,HS or less,2.0,Midwest,3.0,65+,1.0,0.0,Religious
+1099,4334852000,2.0,2.0,2.0,3.0,0.0,0.0,1.0,3.0,40.0,3.188400768,White,Male,Married,HS or less,5.0,Midwest,4.0,18-44,0.0,0.0,Religious
+1100,4334852035,3.0,6.0,3.0,3.0,0.0,4.0,2.0,3.0,72.0,0.379363614,White,Male,Married,Some college/trade/associate,2.0,Midwest,3.0,65+,0.0,1.0,Religious
+1101,4334852037,1.0,0.0,1.0,3.0,0.0,1.0,3.0,2.0,21.0,1.27569006,White,Female,Domestic Partnership,Some college/trade/associate,5.0,Midwest,2.0,18-44,0.0,0.0,Neither
+1102,4334852046,3.0,5.0,4.0,4.0,0.0,4.0,3.0,3.0,63.0,0.407639302,White,Female,Divorced,Some college/trade/associate,3.0,Midwest,2.0,45-64,1.0,1.0,Religious
+1103,4334852048,3.0,5.0,3.0,4.0,0.0,0.0,3.0,3.0,45.0,0.794502505,White,Male,Married,Some college/trade/associate,7.0,Midwest,2.0,45-64,1.0,0.0,Religious
+1104,4334852053,1.0,0.0,1.0,1.0,1.0,0.0,4.0,2.0,65.0,0.379363614,White,Male,Divorced,Some college/trade/associate,1.0,Midwest,1.0,65+,0.0,0.0,Neither
+1105,4334852072,,0.0,4.0,2.0,1.0,2.0,2.0,4.0,64.0,1.78050093,Other,Other,Domestic Partnership,HS or less,3.0,Midwest,3.0,45-64,0.0,0.0,
+1106,4334852074,1.0,0.0,2.0,3.0,0.0,1.0,2.0,4.0,34.0,1.27569006,White,Female,Domestic Partnership,Some college/trade/associate,4.0,Midwest,3.0,18-44,0.0,0.0,Spiritual
+1107,4334852075,3.0,5.0,3.0,4.0,0.0,0.0,3.0,2.0,24.0,1.145827212,White,Male,Single,Postgraduate,5.0,Midwest,2.0,18-44,1.0,0.0,Religious
+1108,4334852085,3.0,5.0,4.0,3.0,1.0,0.0,2.0,3.0,74.0,0.379363614,White,Male,Divorced,,2.0,Midwest,3.0,65+,0.0,0.0,Religious
+1109,4334852087,1.0,0.0,1.0,5.0,0.0,2.0,3.0,3.0,,2.142754218,Other,Female,Single,HS or less,3.0,Midwest,2.0,,1.0,0.0,Neither
+1110,4334852110,3.0,6.0,4.0,4.0,0.0,6.0,1.0,3.0,54.0,0.589583841,Hispanic,Female,Married,Bachelors,7.0,Midwest,4.0,45-64,1.0,1.0,Religious
+1111,4334852118,4.0,6.0,4.0,4.0,0.0,7.0,2.0,3.0,50.0,0.794502505,White,Male,Divorced,Some college/trade/associate,5.0,Midwest,3.0,45-64,1.0,1.0,Religious
+1112,4334852125,1.0,0.0,1.0,2.0,1.0,1.0,3.0,3.0,28.0,1.145827212,White,Other,Single,Bachelors,4.0,Midwest,2.0,18-44,0.0,0.0,Neither
+1113,4334852126,1.0,1.0,2.0,2.0,1.0,0.0,2.0,2.0,19.0,1.27569006,White,Female,Single,Some college/trade/associate,5.0,Midwest,3.0,18-44,0.0,0.0,Spiritual
+1114,4334852129,1.0,0.0,1.0,4.0,0.0,3.0,4.0,2.0,34.0,1.27569006,White,Female,Divorced,Some college/trade/associate,3.0,Midwest,1.0,18-44,1.0,1.0,Neither
+1115,4334852144,3.0,0.0,3.0,2.0,1.0,0.0,3.0,2.0,74.0,0.379363614,White,Male,Separated,Some college/trade/associate,3.0,Midwest,2.0,65+,0.0,0.0,Religious
+1116,4334852147,2.0,4.0,2.0,3.0,0.0,2.0,4.0,2.0,29.0,4.434225057,White,Female,Single,HS or less,3.0,Midwest,1.0,18-44,0.0,0.0,Religious
+1117,4334852152,2.0,1.0,3.0,3.0,0.0,0.0,3.0,3.0,64.0,0.518764899,White,Male,,Some college/trade/associate,6.0,Midwest,2.0,45-64,0.0,0.0,Religious
+1118,4334852155,4.0,7.0,4.0,4.0,0.0,3.0,2.0,4.0,23.0,4.468918042,White,Male,Married,HS or less,3.0,Midwest,3.0,18-44,1.0,1.0,Religious
+1119,4334852159,2.0,,3.0,4.0,0.0,3.0,4.0,2.0,33.0,1.27569006,White,Female,Married,Some college/trade/associate,4.0,Midwest,1.0,18-44,1.0,1.0,Religious
+1120,4334852180,2.0,0.0,2.0,5.0,0.0,5.0,2.0,4.0,36.0,0.855350753,Hispanic,Male,Married,Bachelors,6.0,Midwest,3.0,18-44,1.0,1.0,Religious
+1121,4334852184,3.0,3.0,3.0,3.0,0.0,2.0,2.0,3.0,,0.366142388,,Male,Married,Bachelors,5.0,Midwest,3.0,,0.0,0.0,Religious
+1122,4334852189,1.0,2.0,1.0,3.0,1.0,0.0,3.0,1.0,48.0,0.560756992,White,Male,Domestic Partnership,Bachelors,7.0,Midwest,2.0,45-64,0.0,0.0,Neither
+1123,4334852193,3.0,6.0,,2.0,0.0,0.0,3.0,2.0,56.0,0.407639302,White,Female,Married,Some college/trade/associate,,Midwest,2.0,45-64,0.0,0.0,Religious
+1124,4334852195,3.0,6.0,3.0,3.0,1.0,2.0,3.0,4.0,84.0,0.379363614,White,Male,Widowed,Some college/trade/associate,4.0,Midwest,2.0,65+,0.0,0.0,Religious
+1125,4334852201,4.0,6.0,3.0,2.0,1.0,0.0,3.0,4.0,78.0,0.267753466,White,Male,Single,Bachelors,1.0,Midwest,2.0,65+,0.0,0.0,Religious
+1126,4334852203,3.0,0.0,4.0,3.0,0.0,0.0,2.0,3.0,62.0,0.407639302,White,Female,Divorced,Some college/trade/associate,5.0,Midwest,3.0,45-64,0.0,0.0,Religious
+1127,4334852204,3.0,5.0,3.0,3.0,1.0,0.0,1.0,3.0,40.0,0.508727527,White,Female,Married,Bachelors,5.0,Midwest,4.0,18-44,0.0,0.0,Religious
+1128,4334852211,3.0,2.0,4.0,4.0,0.0,1.0,3.0,3.0,68.0,0.267753466,White,Male,Single,Postgraduate,3.0,Midwest,2.0,65+,1.0,0.0,Religious
+1129,4334852221,,0.0,4.0,3.0,0.0,0.0,4.0,3.0,21.0,1.27569006,White,Female,Domestic Partnership,Some college/trade/associate,3.0,Midwest,1.0,18-44,0.0,0.0,
+1130,4334852230,3.0,1.0,3.0,2.0,1.0,0.0,3.0,3.0,71.0,1.719084158,White,Male,Married,HS or less,5.0,West,2.0,65+,0.0,0.0,Religious
+1131,4334852231,3.0,,4.0,3.0,0.0,0.0,3.0,4.0,67.0,0.494566366,,Male,Single,Some college/trade/associate,,West,2.0,65+,0.0,0.0,Religious
+1132,4334852237,3.0,2.0,3.0,2.0,1.0,0.0,3.0,3.0,73.0,0.494566366,White,Male,Single,Some college/trade/associate,1.0,West,2.0,65+,0.0,0.0,Religious
+1133,4334852244,2.0,2.0,2.0,4.0,0.0,4.0,2.0,3.0,60.0,0.366142388,White,Male,Divorced,Bachelors,7.0,Midwest,3.0,45-64,1.0,1.0,Religious
+1134,4334852264,3.0,2.0,3.0,4.0,0.0,7.0,4.0,3.0,51.0,0.560756992,White,Male,Divorced,Bachelors,5.0,Midwest,1.0,45-64,1.0,1.0,Religious
+1135,4334852269,4.0,6.0,4.0,4.0,0.0,2.0,2.0,4.0,47.0,0.44063619,White,Female,Married,Bachelors,5.0,Midwest,3.0,45-64,1.0,0.0,Religious
+1136,4334852272,3.0,3.0,3.0,4.0,0.0,0.0,3.0,4.0,59.0,0.366142388,White,Male,Divorced,Postgraduate,5.0,Midwest,2.0,45-64,1.0,0.0,Religious
+1137,4334852277,1.0,0.0,2.0,5.0,0.0,2.0,1.0,3.0,29.0,1.145827212,White,Male,Married,Postgraduate,5.0,Midwest,4.0,18-44,1.0,0.0,Spiritual
+1138,4334852282,1.0,0.0,2.0,3.0,0.0,6.0,3.0,2.0,60.0,0.518764899,White,Male,Single,Some college/trade/associate,5.0,Midwest,2.0,45-64,0.0,1.0,Spiritual
+1139,4334852301,2.0,2.0,2.0,2.0,1.0,1.0,4.0,3.0,68.0,0.379363614,White,Male,Separated,Some college/trade/associate,2.0,Midwest,1.0,65+,0.0,0.0,Religious
+1140,4334852311,1.0,0.0,2.0,4.0,1.0,0.0,3.0,4.0,64.0,1.803196862,White,Male,Widowed,HS or less,3.0,Midwest,2.0,45-64,1.0,0.0,Spiritual
+1141,4334852312,4.0,6.0,4.0,4.0,1.0,1.0,1.0,3.0,92.0,0.379363614,White,Male,Widowed,Some college/trade/associate,4.0,Midwest,4.0,65+,1.0,0.0,Religious
+1142,4334852317,1.0,0.0,1.0,4.0,0.0,0.0,4.0,2.0,20.0,1.623452946,White,Male,Single,Some college/trade/associate,1.0,Midwest,1.0,18-44,1.0,0.0,Neither
+1143,4334852326,2.0,2.0,3.0,3.0,0.0,4.0,3.0,3.0,32.0,1.623452946,White,Male,Single,Some college/trade/associate,5.0,Midwest,2.0,18-44,0.0,1.0,Religious
+1144,4334852330,1.0,0.0,1.0,5.0,0.0,0.0,3.0,4.0,79.0,1.036176409,White,Female,Widowed,HS or less,2.0,Midwest,2.0,65+,1.0,0.0,Neither
+1145,4334852337,4.0,,4.0,3.0,0.0,0.0,2.0,2.0,69.0,0.298099426,White,Female,Married,Some college/trade/associate,3.0,Midwest,3.0,65+,0.0,0.0,Religious
+1146,4334852339,,0.0,,4.0,1.0,4.0,3.0,4.0,77.0,0.379363614,White,Male,Widowed,Some college/trade/associate,3.0,Midwest,2.0,65+,1.0,1.0,
+1147,4334852355,4.0,6.0,4.0,2.0,1.0,4.0,3.0,3.0,50.0,2.761644873,White,Male,Married,HS or less,3.0,Midwest,2.0,45-64,0.0,1.0,Religious
+1148,4334852367,2.0,3.0,3.0,4.0,1.0,2.0,2.0,4.0,50.0,0.616452756,Other,Female,Divorced,Some college/trade/associate,1.0,Midwest,3.0,45-64,1.0,0.0,Religious
+1149,4334852377,3.0,6.0,3.0,4.0,0.0,1.0,2.0,2.0,25.0,1.131405261,Other,Male,Single,Bachelors,4.0,Midwest,3.0,18-44,1.0,0.0,Religious
+1150,4334852378,3.0,6.0,3.0,4.0,1.0,0.0,2.0,3.0,53.0,0.44063619,White,Female,Married,Bachelors,5.0,Midwest,3.0,45-64,1.0,0.0,Religious
+1151,4334852389,3.0,0.0,4.0,3.0,1.0,2.0,4.0,2.0,74.0,0.298099426,White,Female,Divorced,Some college/trade/associate,3.0,Midwest,1.0,65+,0.0,0.0,Religious
+1152,4334852429,1.0,0.0,1.0,3.0,1.0,3.0,2.0,3.0,54.0,0.567914877,White,Female,Single,Bachelors,6.0,South,3.0,45-64,0.0,1.0,Neither
+1153,4334852446,3.0,7.0,4.0,3.0,1.0,0.0,3.0,2.0,72.0,0.379370262,Other,Female,Married,Some college/trade/associate,5.0,South,2.0,65+,0.0,0.0,Religious
+1154,4334852464,3.0,4.0,3.0,3.0,1.0,0.0,4.0,1.0,38.0,1.814878698,Black,Male,Single,Some college/trade/associate,3.0,South,1.0,18-44,0.0,0.0,Religious
+1155,4334852497,1.0,0.0,2.0,3.0,1.0,2.0,2.0,4.0,65.0,0.488943589,White,Male,Single,Some college/trade/associate,3.0,South,3.0,65+,0.0,0.0,Spiritual
+1156,4334852503,4.0,6.0,4.0,3.0,1.0,0.0,4.0,1.0,60.0,1.826214098,White,Female,Married,HS or less,5.0,South,1.0,45-64,0.0,0.0,Religious
+1157,4334852514,4.0,0.0,3.0,4.0,0.0,1.0,2.0,3.0,81.0,1.69953971,White,Male,Married,HS or less,3.0,South,3.0,65+,1.0,0.0,Religious
+1158,4334852529,4.0,6.0,4.0,3.0,0.0,1.0,2.0,4.0,58.0,0.660195754,Other,Male,Married,Some college/trade/associate,4.0,South,3.0,45-64,0.0,0.0,Religious
+1159,4334852539,1.0,1.0,4.0,4.0,0.0,4.0,3.0,4.0,39.0,0.647421893,Other,Female,Married,Bachelors,6.0,South,2.0,18-44,1.0,1.0,Spiritual
+1160,4334852561,3.0,5.0,3.0,4.0,0.0,1.0,3.0,4.0,81.0,0.384206071,White,Female,Domestic Partnership,Some college/trade/associate,4.0,South,2.0,65+,1.0,0.0,Religious
+1161,4334852567,2.0,3.0,3.0,2.0,1.0,6.0,3.0,4.0,22.0,1.458214042,Other,Male,Domestic Partnership,Bachelors,7.0,South,2.0,18-44,0.0,1.0,Religious
+1162,4334852569,2.0,0.0,1.0,3.0,0.0,1.0,4.0,2.0,21.0,1.644175808,White,Female,Single,Some college/trade/associate,3.0,South,1.0,18-44,0.0,0.0,Religious
+1163,4334852596,3.0,0.0,4.0,1.0,1.0,0.0,4.0,1.0,58.0,1.826214098,White,Female,Divorced,HS or less,3.0,South,1.0,45-64,0.0,0.0,Religious
+1164,4334852598,2.0,1.0,2.0,3.0,1.0,0.0,4.0,2.0,23.0,1.53317649,Hispanic,Female,Single,Postgraduate,3.0,South,1.0,18-44,0.0,0.0,Religious
+1165,4334852613,3.0,1.0,3.0,4.0,0.0,1.0,3.0,3.0,76.0,0.271171254,White,Female,Divorced,Postgraduate,2.0,South,2.0,65+,1.0,0.0,Religious
+1166,4334852642,3.0,4.0,3.0,4.0,0.0,0.0,2.0,4.0,35.0,4.468918042,Hispanic,Male,Married,HS or less,5.0,South,3.0,18-44,1.0,0.0,Religious
+1167,4334852665,1.0,0.0,1.0,4.0,0.0,0.0,3.0,4.0,39.0,1.182233951,White,Male,Married,Some college/trade/associate,7.0,South,2.0,18-44,1.0,0.0,Neither
+1168,4334852672,4.0,0.0,4.0,2.0,1.0,1.0,4.0,3.0,70.0,0.384206071,White,Female,Divorced,Some college/trade/associate,2.0,South,1.0,65+,0.0,0.0,Religious
+1169,4334852675,3.0,6.0,2.0,4.0,0.0,3.0,1.0,3.0,43.0,1.116473097,Hispanic,Male,Married,Postgraduate,7.0,South,4.0,18-44,1.0,1.0,Religious
+1170,4334852697,1.0,0.0,3.0,4.0,0.0,6.0,1.0,3.0,53.0,0.567914877,White,Female,Married,Postgraduate,7.0,South,4.0,45-64,1.0,1.0,Spiritual
+1171,4334852706,3.0,2.0,3.0,2.0,1.0,0.0,3.0,3.0,65.0,0.274289682,White,Female,Married,Bachelors,5.0,West,2.0,65+,0.0,0.0,Religious
+1172,4334852721,2.0,1.0,3.0,5.0,0.0,5.0,2.0,4.0,49.0,0.965846414,Hispanic,Male,Married,Bachelors,6.0,West,3.0,45-64,1.0,1.0,Religious
+1173,4334852727,,6.0,,5.0,0.0,4.0,2.0,4.0,85.0,0.274289682,White,Female,Widowed,Bachelors,3.0,West,3.0,65+,1.0,1.0,
+1174,4334852729,3.0,1.0,3.0,4.0,0.0,2.0,,4.0,61.0,0.375080408,White,Female,Married,Bachelors,6.0,West,,45-64,1.0,0.0,Religious
+1175,4334852743,3.0,2.0,4.0,2.0,1.0,0.0,1.0,4.0,81.0,1.350835932,White,Female,Married,HS or less,7.0,West,4.0,65+,0.0,0.0,Religious
+1176,4334852745,,7.0,,3.0,0.0,0.0,3.0,3.0,40.0,0.833388948,Other,Male,Married,Bachelors,5.0,West,2.0,18-44,0.0,0.0,
+1177,4334852747,2.0,0.0,2.0,5.0,1.0,6.0,4.0,2.0,30.0,1.663083579,White,Female,Single,Some college/trade/associate,4.0,West,1.0,18-44,1.0,1.0,Religious
+1178,4334852750,4.0,7.0,4.0,1.0,1.0,6.0,4.0,1.0,38.0,0.844012105,White,Male,Married,Postgraduate,5.0,West,1.0,18-44,0.0,1.0,Religious
+1179,4334852751,4.0,6.0,3.0,4.0,1.0,0.0,1.0,3.0,89.0,0.349063151,White,Male,Widowed,Postgraduate,4.0,West,4.0,65+,1.0,0.0,Religious
+1180,4334852756,,3.0,,3.0,1.0,2.0,2.0,3.0,80.0,0.388624382,White,Female,Married,Some college/trade/associate,3.0,West,3.0,65+,0.0,0.0,
+1181,4334852761,4.0,6.0,4.0,5.0,0.0,0.0,2.0,4.0,61.0,0.676300155,White,Male,Separated,Some college/trade/associate,2.0,West,3.0,45-64,1.0,0.0,Religious
+1182,4334852762,1.0,0.0,2.0,4.0,0.0,7.0,3.0,3.0,40.0,1.195829461,White,Male,Single,Some college/trade/associate,1.0,West,2.0,18-44,1.0,1.0,Spiritual
+1183,4334852773,2.0,3.0,2.0,4.0,0.0,1.0,4.0,2.0,23.0,1.173798369,White,Female,Single,Bachelors,3.0,West,1.0,18-44,1.0,0.0,Religious
+1184,4334852774,1.0,0.0,,1.0,1.0,0.0,4.0,1.0,37.0,3.266233847,White,Female,Domestic Partnership,HS or less,2.0,West,1.0,18-44,0.0,0.0,
+1185,4334852785,1.0,0.0,1.0,4.0,0.0,1.0,4.0,2.0,64.0,0.477330201,,Male,Divorced,Bachelors,3.0,West,1.0,45-64,1.0,0.0,Neither
+1186,4334852787,3.0,4.0,3.0,3.0,0.0,0.0,4.0,2.0,,1.719084158,White,Male,Single,HS or less,2.0,West,1.0,,0.0,0.0,Religious
+1187,4334852791,3.0,0.0,4.0,4.0,0.0,0.0,3.0,4.0,71.0,0.388624382,White,Female,Married,Some college/trade/associate,4.0,West,2.0,65+,1.0,0.0,Religious
+1188,4334852801,4.0,7.0,4.0,4.0,0.0,3.0,1.0,4.0,30.0,1.173798369,White,Female,Single,Bachelors,2.0,West,4.0,18-44,1.0,1.0,Religious
+1189,4334852805,1.0,0.0,1.0,4.0,0.0,0.0,1.0,2.0,27.0,2.116452907,White,Male,Domestic Partnership,Some college/trade/associate,5.0,West,4.0,18-44,1.0,0.0,Neither
+1190,4334852813,1.0,1.0,1.0,3.0,0.0,7.0,2.0,3.0,65.0,0.344669668,Other,Male,Married,Postgraduate,6.0,West,3.0,65+,0.0,1.0,Neither
+1191,4334852816,1.0,1.0,4.0,5.0,0.0,3.0,2.0,4.0,60.0,0.477330201,White,Male,Married,Bachelors,7.0,West,3.0,45-64,1.0,1.0,Spiritual
+1192,4334852817,3.0,2.0,2.0,4.0,0.0,3.0,2.0,4.0,77.0,0.349063151,White,Male,Married,Postgraduate,5.0,West,3.0,65+,1.0,1.0,Religious
+1193,4334852828,2.0,1.0,1.0,3.0,0.0,1.0,1.0,3.0,,0.519990553,Hispanic,Female,Divorced,,,West,4.0,,0.0,0.0,Religious
+1194,4334852855,2.0,1.0,4.0,4.0,0.0,3.0,1.0,4.0,68.0,0.388624382,White,Female,Divorced,Some college/trade/associate,5.0,West,4.0,65+,1.0,1.0,Religious
+1195,4334852879,2.0,1.0,3.0,3.0,0.0,4.0,2.0,2.0,37.0,0.927841464,Other,Female,Married,Some college/trade/associate,4.0,West,3.0,18-44,0.0,1.0,Religious
+1196,4334852880,3.0,2.0,4.0,3.0,1.0,1.0,2.0,4.0,82.0,0.349063151,White,Male,Domestic Partnership,Postgraduate,4.0,West,3.0,65+,0.0,0.0,Religious
+1197,4334852910,1.0,0.0,1.0,4.0,0.0,4.0,1.0,4.0,30.0,1.474983281,Other,Male,Married,Postgraduate,6.0,West,4.0,18-44,1.0,1.0,Neither
+1198,4334852913,3.0,5.0,4.0,4.0,0.0,5.0,1.0,4.0,61.0,0.375080408,White,Female,Single,Bachelors,5.0,West,4.0,45-64,1.0,1.0,Religious
+1199,4334852918,1.0,1.0,2.0,5.0,0.0,7.0,1.0,4.0,70.0,0.274289682,White,Female,Married,Postgraduate,7.0,West,4.0,65+,1.0,1.0,Spiritual
+1200,4334852930,4.0,7.0,,5.0,0.0,4.0,2.0,4.0,46.0,0.731044141,,Male,,Bachelors,7.0,West,3.0,45-64,1.0,1.0,Religious
+1201,4334852943,1.0,0.0,2.0,5.0,0.0,5.0,3.0,4.0,36.0,0.887400257,Hispanic,,Single,Postgraduate,7.0,West,2.0,18-44,1.0,1.0,Spiritual
+1202,4334852945,4.0,6.0,4.0,4.0,0.0,6.0,3.0,4.0,30.0,1.474983281,Other,Male,Married,Postgraduate,7.0,West,2.0,18-44,1.0,1.0,Religious
+1203,4334852958,1.0,0.0,3.0,3.0,0.0,2.0,1.0,2.0,46.0,0.731044141,White,Male,Single,Bachelors,6.0,West,4.0,45-64,0.0,0.0,Spiritual
+1204,4334852975,1.0,1.0,4.0,3.0,0.0,4.0,3.0,4.0,63.0,0.375080408,,Female,Domestic Partnership,Bachelors,5.0,West,2.0,45-64,0.0,1.0,Spiritual
+1205,4334852977,3.0,1.0,2.0,4.0,0.0,4.0,2.0,4.0,35.0,1.257303498,Hispanic,Female,Divorced,Some college/trade/associate,4.0,West,3.0,18-44,1.0,1.0,Religious
+1206,4334852991,1.0,,4.0,3.0,0.0,1.0,3.0,3.0,87.0,0.383732962,Other,Female,Divorced,Some college/trade/associate,3.0,West,2.0,65+,0.0,0.0,Spiritual
+1207,4334852992,2.0,1.0,2.0,4.0,0.0,,,,80.0,0.388624382,White,Female,Widowed,Some college/trade/associate,4.0,West,,65+,1.0,,Religious
+1208,4334852995,2.0,1.0,3.0,5.0,0.0,6.0,2.0,4.0,66.0,0.388624382,White,Female,Married,Some college/trade/associate,7.0,West,3.0,65+,1.0,1.0,Religious
+1209,4334853001,1.0,0.0,1.0,5.0,0.0,2.0,3.0,2.0,34.0,1.159024359,Other,Female,Single,Postgraduate,7.0,West,2.0,18-44,1.0,0.0,Neither
+1210,4334853009,3.0,3.0,4.0,4.0,0.0,7.0,2.0,2.0,29.0,1.642151182,Other,Female,Married,Some college/trade/associate,5.0,West,3.0,18-44,1.0,1.0,Religious
+1211,4334853011,2.0,0.0,2.0,5.0,0.0,4.0,2.0,3.0,21.0,1.642151182,Other,Female,Single,Some college/trade/associate,5.0,West,3.0,18-44,1.0,1.0,Religious
+1212,4334853013,2.0,3.0,3.0,4.0,1.0,2.0,2.0,3.0,28.0,1.493784799,White,Male,Single,Postgraduate,4.0,West,3.0,18-44,1.0,0.0,Religious
+1213,4334853022,4.0,6.0,4.0,4.0,0.0,7.0,2.0,4.0,46.0,0.731044141,,Male,Married,Postgraduate,7.0,West,3.0,45-64,1.0,1.0,Religious
+1214,4334853032,1.0,0.0,2.0,5.0,0.0,3.0,4.0,2.0,26.0,1.159024359,Other,Female,Domestic Partnership,Bachelors,7.0,West,1.0,18-44,1.0,1.0,Spiritual
+1215,4334853038,1.0,0.0,1.0,5.0,0.0,7.0,1.0,4.0,62.0,0.477330201,White,Male,Married,Postgraduate,7.0,West,4.0,45-64,1.0,1.0,Neither
+1216,4334853056,1.0,,1.0,2.0,0.0,0.0,2.0,3.0,31.0,1.474983281,Other,Male,Single,Bachelors,2.0,West,3.0,18-44,0.0,0.0,Neither
+1217,4334853075,,,4.0,3.0,,4.0,1.0,3.0,67.0,0.519990553,Hispanic,Female,Married,Some college/trade/associate,7.0,West,4.0,65+,0.0,1.0,
+1218,4334853094,2.0,0.0,2.0,2.0,1.0,2.0,3.0,4.0,69.0,0.349063151,White,Male,Widowed,Postgraduate,4.0,West,2.0,65+,0.0,0.0,Religious
+1219,4334853108,1.0,0.0,3.0,5.0,0.0,4.0,3.0,4.0,58.0,0.676300155,White,Other,Domestic Partnership,Some college/trade/associate,2.0,West,2.0,45-64,1.0,1.0,Spiritual
+1220,4334853112,,0.0,,2.0,1.0,0.0,3.0,3.0,86.0,0.494566366,White,Male,Widowed,Some college/trade/associate,5.0,West,2.0,65+,0.0,0.0,
+1221,4334853113,1.0,0.0,1.0,2.0,1.0,0.0,2.0,4.0,98.0,0.274289682,White,Female,Divorced,Postgraduate,4.0,West,3.0,65+,0.0,0.0,Neither
+1222,4334853117,3.0,2.0,4.0,3.0,0.0,2.0,4.0,3.0,61.0,1.038206307,Black,Male,Divorced,Some college/trade/associate,5.0,West,1.0,45-64,0.0,0.0,Religious
+1223,4334853121,1.0,0.0,1.0,3.0,0.0,0.0,3.0,2.0,27.0,4.468918042,White,Female,Domestic Partnership,HS or less,5.0,West,2.0,18-44,0.0,0.0,Neither
+1224,4334853126,3.0,1.0,4.0,3.0,1.0,0.0,3.0,3.0,63.0,0.531428636,White,Female,Divorced,Some college/trade/associate,2.0,West,2.0,45-64,0.0,0.0,Religious
+1225,4334853128,1.0,0.0,2.0,4.0,1.0,0.0,3.0,4.0,84.0,0.349063151,White,Male,Divorced,Bachelors,3.0,West,2.0,65+,1.0,0.0,Spiritual
+1226,4334853135,3.0,1.0,3.0,4.0,0.0,4.0,1.0,4.0,31.0,1.159024359,Other,Female,Married,Postgraduate,5.0,,4.0,18-44,1.0,1.0,Religious
+1227,4334853141,4.0,3.0,3.0,4.0,0.0,7.0,4.0,2.0,66.0,0.383732962,Other,Female,Widowed,Some college/trade/associate,,,1.0,65+,1.0,1.0,Religious
+1228,4334853143,,2.0,3.0,4.0,0.0,7.0,1.0,3.0,50.0,0.574445811,White,Female,Married,Postgraduate,,,4.0,45-64,1.0,1.0,
+1229,4334853145,3.0,3.0,2.0,4.0,0.0,3.0,4.0,2.0,34.0,1.173798369,White,Female,Married,,6.0,,1.0,18-44,1.0,1.0,Religious
+1230,4334853147,1.0,0.0,1.0,3.0,0.0,0.0,1.0,4.0,72.0,0.488341508,Other,Male,Married,Some college/trade/associate,6.0,,4.0,65+,0.0,0.0,Neither
+1231,4334853153,2.0,0.0,4.0,3.0,1.0,2.0,4.0,1.0,43.0,0.9396686,White,Female,Married,Some college/trade/associate,5.0,West,1.0,18-44,0.0,0.0,Religious
+1232,4334853157,2.0,3.0,,4.0,0.0,2.0,3.0,3.0,80.0,0.388624382,White,Female,Divorced,Some college/trade/associate,3.0,West,2.0,65+,1.0,0.0,Religious
+1233,4334853164,2.0,,,1.0,1.0,,3.0,,58.0,0.375080408,,Female,Single,Bachelors,1.0,West,2.0,45-64,0.0,,Religious
+1234,4334853172,4.0,3.0,4.0,4.0,0.0,1.0,4.0,3.0,77.0,0.388624382,White,Female,Divorced,Some college/trade/associate,3.0,West,1.0,65+,1.0,0.0,Religious
+1235,4334853183,1.0,0.0,2.0,3.0,0.0,5.0,2.0,2.0,30.0,1.493784799,White,Male,Single,Postgraduate,4.0,West,3.0,18-44,0.0,1.0,Spiritual
+1236,4334853185,2.0,2.0,2.0,5.0,0.0,,,,59.0,0.676300155,White,Male,Single,Some college/trade/associate,2.0,West,,45-64,1.0,,Religious
+1237,4334853194,1.0,0.0,2.0,3.0,0.0,0.0,2.0,2.0,39.0,1.129312367,Hispanic,Male,Married,Bachelors,6.0,West,3.0,18-44,0.0,0.0,Spiritual
+1238,4334853202,1.0,0.0,4.0,3.0,0.0,0.0,4.0,3.0,26.0,1.159024359,Other,Female,Single,Bachelors,4.0,West,1.0,18-44,0.0,0.0,Spiritual
+1239,4334853203,3.0,6.0,3.0,4.0,0.0,2.0,2.0,3.0,43.0,1.129312367,Hispanic,Male,Married,Bachelors,5.0,West,3.0,18-44,1.0,0.0,Religious
+1240,4334853207,3.0,0.0,4.0,4.0,1.0,2.0,3.0,3.0,48.0,0.731044141,White,Male,Single,Bachelors,3.0,West,2.0,45-64,1.0,0.0,Religious
+1241,4334853217,3.0,6.0,3.0,2.0,1.0,2.0,4.0,4.0,34.0,4.468918042,White,Male,Domestic Partnership,HS or less,3.0,West,1.0,18-44,0.0,0.0,Religious
+1242,4334853228,4.0,2.0,4.0,5.0,0.0,5.0,2.0,4.0,60.0,0.676300155,White,Male,Married,Some college/trade/associate,5.0,West,3.0,45-64,1.0,1.0,Religious
+1243,4334853233,1.0,0.0,2.0,2.0,0.0,3.0,3.0,2.0,50.0,0.731044141,White,Male,Single,Bachelors,3.0,West,2.0,45-64,0.0,1.0,Spiritual
+1244,4334853239,3.0,6.0,3.0,3.0,1.0,0.0,4.0,3.0,74.0,0.494566366,White,Male,Married,Some college/trade/associate,5.0,West,1.0,65+,0.0,0.0,Religious
+1245,4334853241,1.0,0.0,2.0,3.0,0.0,2.0,2.0,4.0,68.0,1.350835932,White,Female,Married,HS or less,5.0,West,3.0,65+,0.0,0.0,Spiritual
+1246,4334853242,,4.0,4.0,2.0,1.0,2.0,4.0,2.0,67.0,0.274289682,White,Female,Single,Postgraduate,2.0,West,1.0,65+,0.0,0.0,
+1247,4334853247,4.0,7.0,,5.0,0.0,1.0,1.0,3.0,54.0,0.731044141,White,Male,Married,Postgraduate,2.0,West,4.0,45-64,1.0,0.0,Religious
